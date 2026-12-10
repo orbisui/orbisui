@@ -146,15 +146,15 @@ importers:
       next:
         specifier: ^16.0.0
         version: 16.4.6(@babel/core@8.1.0)(@playwright/test@1.65.1)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)
+      orbisui:
+        specifier: workspace:*
+        version: link:../../packages/orbisui
       react:
         specifier: 'catalog:'
         version: 19.3.1
       react-dom:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
-      orbisui:
-        specifier: workspace:*
-        version: link:../../packages/orbisui
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -279,14 +279,14 @@ importers:
   examples/solid:
     dependencies:
       '@solidjs/web':
-        specifier: ^2.0.0
-        version: 2.0.4(solid-js@2.0.4)
+        specifier: ^2.0.5
+        version: 2.0.5(solid-js@2.0.4)
       '@ui-sdk/core':
         specifier: 'catalog:'
         version: 0.1.0-beta.23
       '@ui-sdk/solid':
         specifier: 'catalog:'
-        version: 0.1.0-beta.23(@solidjs/web@2.0.4(solid-js@2.0.4))(@ui-sdk/core@0.1.0-beta.23)(solid-js@2.0.4)
+        version: 0.1.0-beta.23(@solidjs/web@2.0.5(solid-js@2.0.4))(@ui-sdk/core@0.1.0-beta.23)(solid-js@2.0.4)
       solid-js:
         specifier: 'catalog:'
         version: 2.0.4
@@ -305,7 +305,7 @@ importers:
         version: 8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1)
       vite-plugin-solid:
         specifier: 3.0.0-next.27
-        version: 3.0.0-next.27(@babel/core@8.1.0)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))
+        version: 3.0.0-next.27(@babel/core@8.1.0)(@solidjs/web@2.0.5(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))
 
   examples/svelte:
     dependencies:
@@ -2743,11 +2743,11 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  '@solidjs/web@2.0.4':
-    resolution: {integrity: sha512-E7bEnI/+z5Lj8fthibMbud8zXbdn5fc0/QJpC4kruxmVIwj/FyrkgiMVqfBmILjaYtKXD3QNEZCKyTV3agbH5A==}
+  '@solidjs/web@2.0.5':
+    resolution: {integrity: sha512-Ko6SGud0TeytNFpho1jw4O86cUjZkSUdOqY8OR150LSzqTu8e5CsA1fWZdcSwrH9hmqM3Ky9wRr/E+yG+LiDrg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      solid-js: ^2.0.4
+      solid-js: ^2.0.5
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -4631,8 +4631,18 @@ packages:
     peerDependencies:
       seroval: ^1.8.0
 
+  seroval-plugins@1.9.0:
+    resolution: {integrity: sha512-ddtf+2TXibqr8vjqbRCgszdiXrP8Zj1J6Xp+oyJHSIAv2ug66FCjBlJfjYYZEs3UUn9J4QuKxlGMpaFS9+YsEg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      seroval: ^1.8.0
+
   seroval@1.8.2:
     resolution: {integrity: sha512-zmMxi/9MdLK1MKazLmIP6Rk39RuK0Xydd+QHeOYntS37olJeTjB3+nwVj4ce/ZWiZJeRhcO5htfxt0mUzQBscQ==}
+    engines: {node: '>=20'}
+
+  seroval@1.9.0:
+    resolution: {integrity: sha512-i/AC8EzI3LzDwAsFSZagNXviWzaOu3WXm9s740209cC1QMURLgfu0FCDhzgY2M6IExuMgjBJJDvd9IxLL5BSiA==}
     engines: {node: '>=20'}
 
   sharp@0.35.6:
@@ -6926,11 +6936,11 @@ snapshots:
 
   '@solidjs/signals@2.0.4': {}
 
-  '@solidjs/vite-plugin@3.0.1(@babel/core@8.1.0)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))':
+  '@solidjs/vite-plugin@3.0.1(@babel/core@8.1.0)(@solidjs/web@2.0.5(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@solidjs/compiler': 2.0.3
-      '@solidjs/web': 2.0.4(solid-js@2.0.4)
+      '@solidjs/web': 2.0.5(solid-js@2.0.4)
       magic-string: 0.30.21
       merge-anything: 5.1.7
       solid-js: 2.0.4
@@ -6939,11 +6949,11 @@ snapshots:
     optionalDependencies:
       '@babel/core': 8.1.0
 
-  '@solidjs/web@2.0.4(solid-js@2.0.4)':
+  '@solidjs/web@2.0.5(solid-js@2.0.4)':
     dependencies:
       csstype: 3.2.4
-      seroval: 1.8.2
-      seroval-plugins: 1.8.0(seroval@1.8.2)
+      seroval: 1.9.0
+      seroval-plugins: 1.9.0(seroval@1.9.0)
       solid-js: 2.0.4
 
   '@standard-schema/spec@1.1.0': {}
@@ -7127,9 +7137,9 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@ui-sdk/solid@0.1.0-beta.23(@solidjs/web@2.0.4(solid-js@2.0.4))(@ui-sdk/core@0.1.0-beta.23)(solid-js@2.0.4)':
+  '@ui-sdk/solid@0.1.0-beta.23(@solidjs/web@2.0.5(solid-js@2.0.4))(@ui-sdk/core@0.1.0-beta.23)(solid-js@2.0.4)':
     dependencies:
-      '@solidjs/web': 2.0.4(solid-js@2.0.4)
+      '@solidjs/web': 2.0.5(solid-js@2.0.4)
       '@ui-sdk/core': 0.1.0-beta.23
       solid-js: 2.0.4
 
@@ -9072,7 +9082,13 @@ snapshots:
     dependencies:
       seroval: 1.8.2
 
+  seroval-plugins@1.9.0(seroval@1.9.0):
+    dependencies:
+      seroval: 1.9.0
+
   seroval@1.8.2: {}
+
+  seroval@1.9.0: {}
 
   sharp@0.35.6(@types/node@24.19.4):
     dependencies:
@@ -9369,9 +9385,9 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-plugin-solid@3.0.0-next.27(@babel/core@8.1.0)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1)):
+  vite-plugin-solid@3.0.0-next.27(@babel/core@8.1.0)(@solidjs/web@2.0.5(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1)):
     dependencies:
-      '@solidjs/vite-plugin': 3.0.1(@babel/core@8.1.0)(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))
+      '@solidjs/vite-plugin': 3.0.1(@babel/core@8.1.0)(@solidjs/web@2.0.5(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@babel/core'
       - '@solidjs/babel-plugin'
