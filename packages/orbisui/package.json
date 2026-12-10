@@ -1,6 +1,6 @@
 {
   "name": "orbisui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "The Tailwind CSS v4 plugin that styles UI SDK like shadcn/ui, in React, Vue, Svelte, Solid, Angular and Web Components.",
   "license": "MIT",
   "author": "OrbisUI contributors",
