@@ -8,7 +8,7 @@
     "preview": "vite preview --port 5104 --strictPort"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.0",
+    "@solidjs/web": "^2.0.5",
     "@ui-sdk/core": "catalog:",
     "@ui-sdk/solid": "catalog:",
     "solid-js": "catalog:"
