@@ -1,0 +1,174 @@
+/*
+ * Icons UI SDK parts show when you give them none of your own. Each part sets --slot-icon
+ * to one of the --ui-icon-* values (tokens/bridge.css); the icon is a mask painted in currentColor.
+ *   Triggers (select, accordion, ...) get a trailing chevron unless they hold an <svg>.
+ *   Indicators, steppers and icon buttons draw only when empty: put text or an <svg>
+ *   inside and yours is shown instead.
+ */
+[data-slot="select-trigger"]:not(:has(> svg))::after,
+[data-slot="combobox-trigger"]:not(:has(> svg))::after,
+[data-slot="accordion-trigger"]:not(:has(> svg))::after,
+[data-slot="collapsible-trigger"]:not(:has(> svg))::after,
+[data-slot="navigation-menu-trigger"]:not(:has(> svg))::after,
+[data-slot="checkbox-indicator"]:empty::before,
+[data-slot="select-item-indicator"]:empty::before,
+[data-slot="combobox-item-indicator"]:empty::before,
+[data-slot="listbox-item-indicator"]:empty::before,
+[data-slot="menu-item-indicator"]:empty::before,
+[data-slot="number-input-decrement"]:empty::before,
+[data-slot="number-input-increment"]:empty::before,
+[data-slot="password-input-toggle"]:empty::before,
+[data-slot="toast-close"]:empty::before,
+[data-slot="calendar-previous"]:empty::before,
+[data-slot="calendar-next"]:empty::before,
+[data-slot="carousel-previous"]:empty::before,
+[data-slot="carousel-next"]:empty::before,
+[data-slot="pagination-previous"]:empty::before,
+[data-slot="pagination-next"]:empty::before,
+[data-slot="date-picker-trigger"]:empty::before,
+[data-slot="date-picker-clear"]:empty::before,
+[data-slot="file-input-item-remove"]:empty::before,
+[data-slot="token-input-token-remove"]:empty::before,
+[data-slot="color-picker-eye-dropper"]:empty::before,
+[data-slot="tree-indicator"]:empty::before,
+[data-slot="waterfall-indicator"]:empty::before,
+[data-slot="otp-input-separator"]:empty::before {
+  content: "";
+  flex-shrink: 0;
+  width: var(--slot-icon-size, 1rem);
+  height: var(--slot-icon-size, 1rem);
+  background-color: currentcolor;
+  mask: var(--slot-icon) center / contain no-repeat;
+}
+
+[data-slot="select-trigger"],
+[data-slot="combobox-trigger"],
+[data-slot="accordion-trigger"],
+[data-slot="collapsible-trigger"],
+[data-slot="navigation-menu-trigger"] {
+  --slot-icon: var(--ui-icon-chevron);
+
+  &::after {
+    opacity: 0.6;
+    transition: rotate var(--default-transition-duration, 150ms)
+      var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1));
+  }
+
+  &[data-open]::after {
+    rotate: 180deg;
+  }
+}
+
+[data-slot="checkbox-indicator"],
+[data-slot="select-item-indicator"],
+[data-slot="combobox-item-indicator"],
+[data-slot="listbox-item-indicator"],
+[data-slot="menu-item-indicator"] {
+  --slot-icon: var(--ui-icon-check);
+}
+
+[data-slot="checkbox-indicator"][data-indeterminate],
+[data-slot="number-input-decrement"] {
+  --slot-icon: var(--ui-icon-minus);
+}
+
+[data-slot="number-input-increment"] {
+  --slot-icon: var(--ui-icon-plus);
+}
+
+[data-slot="password-input-toggle"] {
+  --slot-icon: var(--ui-icon-eye);
+
+  &[data-visible] {
+    --slot-icon: var(--ui-icon-eye-off);
+  }
+}
+
+[data-slot="toast-close"],
+[data-slot="date-picker-clear"],
+[data-slot="file-input-item-remove"],
+[data-slot="token-input-token-remove"] {
+  --slot-icon: var(--ui-icon-x);
+}
+
+[data-slot="calendar-previous"],
+[data-slot="calendar-next"],
+[data-slot="carousel-previous"],
+[data-slot="carousel-next"],
+[data-slot="pagination-previous"],
+[data-slot="pagination-next"],
+[data-slot="tree-indicator"],
+[data-slot="waterfall-indicator"] {
+  --slot-icon: var(--ui-icon-chevron);
+}
+
+/* The one chevron, turned to point back or forward, and mirrored right-to-left. */
+[data-slot="calendar-previous"]:empty::before,
+[data-slot="carousel-previous"]:empty::before,
+[data-slot="pagination-previous"]:empty::before {
+  rotate: 90deg;
+}
+
+[data-slot="calendar-next"]:empty::before,
+[data-slot="carousel-next"]:empty::before,
+[data-slot="pagination-next"]:empty::before {
+  rotate: -90deg;
+}
+
+[data-slot="calendar-previous"]:empty:dir(rtl)::before,
+[data-slot="carousel-previous"]:empty:dir(rtl)::before,
+[data-slot="pagination-previous"]:empty:dir(rtl)::before {
+  rotate: -90deg;
+}
+
+[data-slot="calendar-next"]:empty:dir(rtl)::before,
+[data-slot="carousel-next"]:empty:dir(rtl)::before,
+[data-slot="pagination-next"]:empty:dir(rtl)::before {
+  rotate: 90deg;
+}
+
+[data-slot="date-picker-trigger"] {
+  --slot-icon: var(--ui-icon-calendar);
+}
+
+[data-slot="color-picker-eye-dropper"] {
+  --slot-icon: var(--ui-icon-pipette);
+}
+
+[data-slot="otp-input-separator"] {
+  --slot-icon: var(--ui-icon-minus);
+}
+
+/* Unchecked indicators keep their space so labels don't jump. */
+[data-slot="checkbox-indicator"][data-unchecked],
+[data-slot="radio-indicator"][data-unchecked],
+[data-slot="menu-item-indicator"][data-unchecked],
+[data-slot="select-item-indicator"][data-unchecked],
+[data-slot="combobox-item-indicator"][data-unchecked],
+[data-slot="listbox-item-indicator"][data-unchecked] {
+  visibility: hidden;
+}
+
+/* Icon wrappers parts render around your own icons. */
+[data-slot="select-item-icon"],
+[data-slot="select-value-icon"],
+[data-slot="combobox-item-icon"],
+[data-slot="combobox-value-icon"],
+[data-slot="autocomplete-item-icon"],
+[data-slot="listbox-item-icon"],
+[data-slot="menu-item-icon"],
+[data-slot="tabs-tab-icon"],
+[data-slot="toggle-icon"],
+[data-slot="command-item-icon"],
+[data-slot="trigger-menu-item-icon"],
+[data-slot="navigation-menu-link-icon"] {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  & svg {
+    width: 1rem;
+    height: 1rem;
+  }
+}

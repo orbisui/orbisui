@@ -1,0 +1,5 @@
+/* shadcn/ui marks the selected tab itself (a fill, or a line under it), so UI SDK's sliding
+   indicator isn't shown. */
+[data-slot="tabs-indicator"] {
+  display: none;
+}

@@ -1,0 +1,93 @@
+/*
+ * UI SDK's carousel puts previous and next beside the viewport, not over it as shadcn/ui's
+ * does, so they sit in a grid. Indicators are UI SDK's; shadcn/ui has none.
+ */
+[data-slot="carousel"] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem 0.5rem;
+  width: 100%;
+
+  & > * {
+    grid-column: 1 / -1;
+  }
+
+  & > [data-slot="carousel-viewport"] {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  & > [data-slot="carousel-previous"] {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  & > [data-slot="carousel-next"] {
+    grid-row: 1;
+    grid-column: 3;
+  }
+
+  & > [data-slot="carousel-indicator-group"] {
+    grid-column: 2;
+  }
+
+  &[data-orientation="vertical"] {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+
+    & > * {
+      grid-row: auto;
+      grid-column: 1;
+    }
+
+    & > [data-slot="carousel-viewport"] {
+      justify-self: stretch;
+    }
+
+    & > :is([data-slot="carousel-previous"], [data-slot="carousel-next"]) {
+      rotate: 90deg;
+    }
+  }
+}
+
+[data-slot="carousel-viewport"] {
+  scrollbar-width: none;
+}
+
+[data-slot="carousel-content"] {
+  gap: 1rem;
+
+  &[data-orientation="vertical"] {
+    flex-direction: column;
+    height: 100%;
+  }
+}
+
+[data-slot="carousel-indicator-group"] {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+[data-slot="carousel-indicator"] {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background-color: var(--muted);
+  cursor: pointer;
+
+  &[data-selected] {
+    background-color: var(--primary);
+  }
+
+  @media (forced-colors: active) {
+    border: 1px solid CanvasText;
+
+    &[data-selected] {
+      background-color: Highlight;
+    }
+  }
+}

@@ -1,0 +1,25 @@
+---
+title: Elements overview
+description: Plain HTML with classes, for the things UI SDK has no behavior for.
+---
+
+Elements are the class-based half of OrbisUI. UI SDK has no primitive for a card, a badge or a table, because they need no behavior, so OrbisUI styles them with classes instead:
+
+```html
+<div class="card">
+  <span class="badge badge-secondary">Active</span>
+</div>
+```
+
+They work in any framework, Tailwind emits only the classes you use, and they follow the theme like everything else. Variants use the same vocabulary as components: `-primary`, `-destructive`, `-soft`, `-outline`, `-sm`, `-lg`.
+
+<Catalog kind="elements" />
+
+## How elements relate to the rest
+
+| Layer | Applied with | Examples |
+| --- | --- | --- |
+| [Foundations](/docs/tokens) | CSS variables | `--primary`, `--radius` |
+| [Components](/docs/components) | Automatic, from UI SDK's `data-slot` | Button, Dialog, Select |
+| Elements | Classes on your own HTML | `card`, `badge`, `table` |
+| [Utilities](/docs/utilities) | Tailwind utilities from the tokens | `bg-primary`, `rounded-xl`, `text-muted-foreground` |

@@ -1,0 +1,177 @@
+---
+title: Dialog
+description: A centered, elevated surface over a dimmed page.
+---
+
+<Preview name="DialogDemo" />
+
+## Usage
+
+<Tabs groupId="framework" persist items={["React", "Vue", "Svelte", "Solid", "Angular", "Web Components"]}>
+<Tab value="React">
+```tsx
+import {
+  Dialog, DialogBackdrop, DialogClose, DialogContent,
+  DialogDescription, DialogTitle, DialogTrigger,
+} from "@ui-sdk/react/dialog"
+
+<Dialog>
+  <DialogTrigger>Share</DialogTrigger>
+  <DialogBackdrop />
+  <DialogContent>
+    <div data-slot="stack">
+      <DialogTitle>Share link</DialogTitle>
+      <DialogDescription>Anyone with the link can view this.</DialogDescription>
+    </div>
+    <div data-slot="row">
+      <DialogClose data-variant="solid">Done</DialogClose>
+    </div>
+    <DialogClose aria-label="Close"><XIcon /></DialogClose>
+  </DialogContent>
+</Dialog>
+```
+</Tab>
+<Tab value="Vue">
+```vue
+<script setup lang="ts">
+import {
+  Dialog, DialogBackdrop, DialogClose, DialogContent,
+  DialogDescription, DialogTitle, DialogTrigger,
+} from "@ui-sdk/vue/dialog"
+</script>
+
+<template>
+  <Dialog>
+    <DialogTrigger>Share</DialogTrigger>
+    <DialogBackdrop />
+    <DialogContent>
+      <div data-slot="stack">
+        <DialogTitle>Share link</DialogTitle>
+        <DialogDescription>Anyone with the link can view this.</DialogDescription>
+      </div>
+      <div data-slot="row">
+        <DialogClose data-variant="solid">Done</DialogClose>
+      </div>
+      <DialogClose aria-label="Close"><XIcon /></DialogClose>
+    </DialogContent>
+  </Dialog>
+</template>
+```
+</Tab>
+<Tab value="Svelte">
+```svelte
+<script lang="ts">
+  import {
+    Dialog, DialogBackdrop, DialogClose, DialogContent,
+    DialogDescription, DialogTitle, DialogTrigger,
+  } from "@ui-sdk/svelte/dialog"
+</script>
+
+<Dialog>
+  <DialogTrigger>Share</DialogTrigger>
+  <DialogBackdrop />
+  <DialogContent>
+    <div data-slot="stack">
+      <DialogTitle>Share link</DialogTitle>
+      <DialogDescription>Anyone with the link can view this.</DialogDescription>
+    </div>
+    <div data-slot="row">
+      <DialogClose data-variant="solid">Done</DialogClose>
+    </div>
+    <DialogClose aria-label="Close"><XIcon /></DialogClose>
+  </DialogContent>
+</Dialog>
+```
+</Tab>
+<Tab value="Solid">
+```tsx
+import {
+  Dialog, DialogBackdrop, DialogClose, DialogContent,
+  DialogDescription, DialogTitle, DialogTrigger,
+} from "@ui-sdk/solid/dialog"
+
+<Dialog>
+  <DialogTrigger>Share</DialogTrigger>
+  <DialogBackdrop />
+  <DialogContent>
+    <div data-slot="stack">
+      <DialogTitle>Share link</DialogTitle>
+      <DialogDescription>Anyone with the link can view this.</DialogDescription>
+    </div>
+    <div data-slot="row">
+      <DialogClose data-variant="solid">Done</DialogClose>
+    </div>
+    <DialogClose aria-label="Close"><XIcon /></DialogClose>
+  </DialogContent>
+</Dialog>
+```
+</Tab>
+<Tab value="Angular">
+```angular-ts
+import { Component } from "@angular/core"
+import {
+  Dialog, DialogBackdrop, DialogClose, DialogContent,
+  DialogDescription, DialogTitle, DialogTrigger,
+} from "@ui-sdk/angular/dialog"
+
+@Component({
+  imports: [Dialog, DialogBackdrop, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger],
+  template: `
+    <ng-container uiDialog>
+      <button uiDialogTrigger>Share</button>
+      <div *uiDialogBackdrop></div>
+      <div *uiDialogContent>
+        <div data-slot="stack">
+          <h2 uiDialogTitle>Share link</h2>
+          <p uiDialogDescription>Anyone with the link can view this.</p>
+        </div>
+        <div data-slot="row">
+          <button uiDialogClose data-variant="solid">Done</button>
+        </div>
+      </div>
+    </ng-container>
+  `,
+})
+class Example {}
+```
+</Tab>
+<Tab value="Web Components">
+```html
+<script type="module">
+  import "@ui-sdk/web/dialog"
+</script>
+
+<ui-dialog>
+  <ui-dialog-trigger><button>Share</button></ui-dialog-trigger>
+  <ui-dialog-backdrop hidden></ui-dialog-backdrop>
+  <ui-dialog-content hidden>
+    <div data-slot="stack">
+      <ui-dialog-title>Share link</ui-dialog-title>
+      <ui-dialog-description>Anyone with the link can view this.</ui-dialog-description>
+    </div>
+    <div data-slot="row">
+      <ui-dialog-close><button data-variant="solid">Done</button></ui-dialog-close>
+    </div>
+  </ui-dialog-content>
+</ui-dialog>
+```
+</Tab>
+</Tabs>
+
+- `data-slot="stack"` and `data-slot="row"` are the layout helpers UI SDK's own examples use; OrbisUI styles them too.
+- An icon-only close button with an `aria-label`, placed directly in the content, sits in the top corner.
+- The backdrop is optional. Without it, the content's `::backdrop` dims the page.
+- On small screens UI SDK can present a dialog as a bottom sheet (`data-presentation="sheet"`), and it slides up.
+
+## Alert Dialog
+
+[Alert Dialog](/docs/components/alert-dialog) uses the same surface and motion.
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `dialog-content` `alert-dialog-content` | `data-open` `data-starting-style` `data-ending-style` `data-presentation` |
+| `dialog-backdrop` `alert-dialog-backdrop` | `data-open` `data-starting-style` `data-ending-style` |
+| `dialog-title` `dialog-description` | |
+| `dialog-trigger` `dialog-close` | Button look, outline by default |

@@ -1,0 +1,4 @@
+/* Drawn as shadcn/ui's Tabs: the checked item is filled, so UI SDK's indicator isn't shown. */
+[data-slot="segmented-control-indicator"] {
+  display: none;
+}

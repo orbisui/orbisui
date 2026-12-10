@@ -1,0 +1,20 @@
+---
+title: Avatar
+description: An image with a text fallback.
+---
+
+<Preview name="AvatarDemo" />
+
+## Usage
+
+<Usage component="avatar" />
+
+Round by default, with initials while the image loads or if it fails. Set `data-size="sm"` or `"lg"` for shadcn/ui's sizes. A wrapper with `data-slot="avatar-group"` overlaps a row of avatars, and `data-slot="avatar-group-count"` adds a "+4" at the end, as shadcn/ui's AvatarGroup does.
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `avatar` | `data-loading-status` |
+| `avatar-image` | `data-loading-status` |
+| `avatar-fallback` | `data-loading-status` |

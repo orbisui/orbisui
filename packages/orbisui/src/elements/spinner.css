@@ -1,0 +1,19 @@
+/*
+ * shadcn/ui's Spinner is lucide's loader-circle at size-4, spinning. As a class it's drawn
+ * with a mask, so it takes the text color like the icon would.
+ */
+:where(.spinner) {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  background-color: currentcolor;
+  mask: var(--ui-icon-loader) center / contain no-repeat;
+  animation: orbisui-spin 1s linear infinite;
+}
+
+@keyframes orbisui-spin {
+  to {
+    rotate: 360deg;
+  }
+}

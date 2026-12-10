@@ -1,0 +1,54 @@
+/*
+ * shadcn/ui's global base styles, then the rules every UI SDK part needs.
+ */
+* {
+  border-color: var(--border);
+  outline-color: color-mix(in oklab, var(--ring) 50%, transparent);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/*
+ * Closed content keeps UI SDK's `hidden` even before UI SDK's runtime CSS loads (SSR).
+ */
+[data-slot][hidden]:not([hidden="until-found"]) {
+  display: none !important;
+}
+
+[data-slot] {
+  box-sizing: border-box;
+}
+
+[data-slot]:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent);
+  outline-offset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot],
+  [data-slot]::backdrop {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}
+
+/*
+ * Layout helpers UI SDK's own examples use (`<div data-slot="stack">`, `<div data-slot="row">`),
+ * so examples copied from the UI SDK docs look right without extra CSS.
+ */
+[data-slot="stack"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+[data-slot="row"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}

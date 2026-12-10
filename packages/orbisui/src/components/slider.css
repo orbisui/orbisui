@@ -1,0 +1,15 @@
+[data-slot="slider-control"][data-orientation="vertical"] {
+  min-height: 10rem;
+}
+
+[data-slot="slider-thumb"] {
+  cursor: grab;
+
+  &[data-dragging] {
+    cursor: grabbing;
+  }
+}
+
+[data-slot="slider-value"] {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,31 @@
+---
+title: Toggle
+description: A button that stays pressed, alone or in a group.
+---
+
+<Preview name="ToggleDemo" />
+
+## Usage
+
+<Usage component="toggle" />
+
+A toggle looks like shadcn/ui's Toggle: quiet until pressed, then filled with the accent color. `toggle-outline` adds a border, and `toggle-sm` and `toggle-lg` set its size.
+
+## Toggle group
+
+Put toggles in a `ToggleGroup` to share a value. Set `multiple` to let several stay pressed.
+
+<Preview name="ToggleGroupDemo" />
+
+## Reference
+
+| Class | |
+| --- | --- |
+| `toggle-outline` | Adds a border |
+| `btn-xs` | Size, from Button |
+
+| Slot | States |
+| --- | --- |
+| `toggle` | `data-pressed` `data-disabled` |
+| `toggle-group` | `data-orientation` |
+| `toggle-icon` |  |

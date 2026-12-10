@@ -1,0 +1,57 @@
+/*
+ * What UI SDK's parts need that shadcn/ui's classes don't say, because shadcn/ui's React
+ * components handle it: top-layer resets, hidden parts and the submenu chevron.
+ */
+
+/* UI SDK renders popups in the top layer; drop the user agent's popover margin. */
+[data-slot="menu-content"],
+[data-slot="select-content"],
+[data-slot="combobox-content"],
+[data-slot="autocomplete-content"],
+[data-slot="popover-content"],
+[data-slot="hover-card-content"],
+[data-slot="tooltip-content"],
+[data-slot="date-picker-content"],
+[data-slot="trigger-menu-content"],
+[data-slot="navigation-menu-viewport"],
+[data-slot="navigation-menu-content"][popover] {
+  margin: 0;
+}
+
+[data-slot="dialog-backdrop"],
+[data-slot="alert-dialog-backdrop"],
+[data-slot="drawer-backdrop"] {
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  &[data-hidden] {
+    display: none;
+  }
+}
+
+/* Empty-state parts are always rendered; they show only with something to say. */
+[data-slot="combobox-empty"]:empty,
+[data-slot="autocomplete-empty"]:empty,
+[data-slot="select-empty"]:empty,
+[data-slot="command-empty"]:empty,
+[data-slot="trigger-menu-empty"]:empty {
+  display: none;
+}
+
+/* A submenu's trigger is a menu-trigger inside a menu: shadcn/ui's sub-trigger chevron. */
+[data-slot="menu-content"] [data-slot="menu-trigger"] {
+  &:not(:has(> svg))::after {
+    content: "";
+    width: 1rem;
+    height: 1rem;
+    margin-inline-start: auto;
+    background-color: currentcolor;
+    mask: var(--ui-icon-chevron) center / contain no-repeat;
+    rotate: -90deg;
+  }
+
+  &:dir(rtl)::after {
+    rotate: 90deg;
+  }
+}

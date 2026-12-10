@@ -1,0 +1,37 @@
+/* Date input. The box is the field look (primitives/field.css); each unit is its own segment. */
+[data-slot="date-input"] {
+  align-items: center;
+  width: fit-content;
+  min-width: 9rem;
+  font-variant-numeric: tabular-nums;
+  cursor: text;
+}
+
+[data-slot="date-input-segment"] {
+  padding-inline: 0.125rem;
+  border-radius: var(--radius-sm);
+  caret-color: transparent;
+  outline: none;
+
+  &:focus,
+  &:focus-visible {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+    outline: none;
+  }
+
+  &[data-empty] {
+    color: var(--muted-foreground);
+  }
+
+  &[data-type="literal"] {
+    padding-inline: 0;
+    color: var(--muted-foreground);
+  }
+
+  @media (forced-colors: active) {
+    &:focus {
+      outline: 1px solid Highlight;
+    }
+  }
+}

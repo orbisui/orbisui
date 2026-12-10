@@ -1,0 +1,3 @@
+[data-slot="trigger-menu-content"][aria-busy="true"] {
+  opacity: 0.6;
+}

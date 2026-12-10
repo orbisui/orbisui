@@ -1,0 +1,100 @@
+/*
+ * Color picker. UI SDK paints the area and sliders through CSS variables and places the thumbs
+ * inline; this sizes them. Transparent colors sit on a checkerboard.
+ */
+[data-slot="color-picker"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 16rem;
+  max-width: 100%;
+  font-size: var(--text-sm, 0.875rem);
+
+  &[data-disabled] {
+    opacity: 0.5;
+  }
+}
+
+[data-slot="color-picker-area"] {
+  position: relative;
+  height: 10rem;
+  border-radius: var(--radius-md);
+  background: var(--color-area-background);
+  touch-action: none;
+}
+
+[data-slot="color-picker-slider"] {
+  position: relative;
+  height: 0.75rem;
+  border-radius: 9999px;
+  background: var(--color-slider-background);
+  touch-action: none;
+
+  &[data-channel="alpha"] {
+    background:
+      var(--color-slider-background),
+      repeating-conic-gradient(var(--muted) 0 25%, var(--background) 0 50%) 0 0 / 8px 8px;
+  }
+
+  &[data-orientation="vertical"] {
+    width: 0.75rem;
+    height: 10rem;
+  }
+}
+
+[data-slot="color-picker-area-thumb"],
+[data-slot="color-picker-slider-thumb"] {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid oklch(1 0 0);
+  border-radius: 9999px;
+  background: var(--color-picker-color);
+  box-shadow:
+    0 0 0 1px oklch(0 0 0 / 0.2),
+    var(--shadow-sm);
+  translate: -50% -50%;
+
+  /* UI SDK flags a color the display can't show; its thumb gets a dashed ring. */
+  &[data-out-of-gamut] {
+    border-style: dashed;
+  }
+
+  @media (forced-colors: active) {
+    forced-color-adjust: none;
+  }
+}
+
+[data-slot="color-picker-swatch"],
+[data-slot="color-picker-swatch-item"] {
+  flex-shrink: 0;
+  width: calc(var(--spacing, 0.25rem) * 8);
+  height: calc(var(--spacing, 0.25rem) * 8);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(var(--color-picker-color), var(--color-picker-color)),
+    repeating-conic-gradient(var(--muted) 0 25%, var(--background) 0 50%) 0 0 / 8px 8px;
+
+  @media (forced-colors: active) {
+    forced-color-adjust: none;
+  }
+}
+
+[data-slot="color-picker-swatches"] {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.5rem;
+}
+
+[data-slot="color-picker-swatch-item"] {
+  width: auto;
+  height: auto;
+  aspect-ratio: 1;
+  cursor: pointer;
+
+  &[data-selected] {
+    outline: 2px solid var(--foreground);
+    outline-offset: 2px;
+  }
+}

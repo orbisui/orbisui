@@ -1,0 +1,76 @@
+---
+title: Input
+description: A text field, styled like shadcn/ui's Input.
+---
+
+<Preview name="InputDemo" />
+
+## Usage
+
+<Tabs groupId="framework" persist items={["React", "Vue", "Svelte", "Solid", "Angular", "Web Components"]}>
+<Tab value="React">
+```tsx
+import { Input } from "@ui-sdk/react/input"
+
+<Input placeholder="you@example.com" />
+```
+</Tab>
+<Tab value="Vue">
+```vue
+<script setup lang="ts">
+import { Input } from "@ui-sdk/vue/input"
+</script>
+
+<template>
+  <Input placeholder="you@example.com" />
+</template>
+```
+</Tab>
+<Tab value="Svelte">
+```svelte
+<script lang="ts">
+  import { Input } from "@ui-sdk/svelte/input"
+</script>
+
+<Input placeholder="you@example.com" />
+```
+</Tab>
+<Tab value="Solid">
+```tsx
+import { Input } from "@ui-sdk/solid/input"
+
+<Input placeholder="you@example.com" />
+```
+</Tab>
+<Tab value="Angular">
+```angular-ts
+import { Component } from "@angular/core"
+import { Input } from "@ui-sdk/angular/input"
+
+@Component({
+  imports: [Input],
+  template: `<input uiInput placeholder="you@example.com" />`,
+})
+class Example {}
+```
+</Tab>
+<Tab value="Web Components">
+```html
+<script type="module">
+  import "@ui-sdk/web/input"
+</script>
+
+<ui-input><input placeholder="you@example.com" /></ui-input>
+```
+</Tab>
+</Tabs>
+
+Put an input in a [Field](/docs/components/field) to give it a label, a description and an error.
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `input` | `data-filled` `data-disabled` `data-readonly` `data-invalid` (from Field) |
+| `input-group` | Draws the field; the input inside it goes borderless |
+| `input-clear` | A small ghost button |

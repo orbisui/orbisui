@@ -1,0 +1,11 @@
+/* UI SDK measures the panel into --collapsible-panel-height; this animates it. shadcn/ui's
+   Collapsible has no look of its own. */
+[data-slot="collapsible-panel"] {
+  height: var(--collapsible-panel-height, auto);
+  overflow: hidden;
+  transition: height 200ms ease-out;
+
+  &:is([data-starting-style], [data-ending-style]) {
+    height: 0;
+  }
+}

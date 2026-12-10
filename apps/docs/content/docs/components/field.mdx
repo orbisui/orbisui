@@ -1,0 +1,117 @@
+---
+title: Field
+description: Label, control, description and error, spaced and colored consistently.
+---
+
+<Preview name="FieldDemo" />
+
+## Usage
+
+<Tabs groupId="framework" persist items={["React", "Vue", "Svelte", "Solid", "Angular", "Web Components"]}>
+<Tab value="React">
+```tsx
+import { Field, FieldDescription, FieldError, FieldLabel } from "@ui-sdk/react/field"
+import { Input } from "@ui-sdk/react/input"
+
+<Field invalid={!!error}>
+  <FieldLabel>Username</FieldLabel>
+  <Input />
+  <FieldDescription>Letters and numbers.</FieldDescription>
+  <FieldError match>{error}</FieldError>
+</Field>
+```
+</Tab>
+<Tab value="Vue">
+```vue
+<script setup lang="ts">
+import { Field, FieldDescription, FieldError, FieldLabel } from "@ui-sdk/vue/field"
+import { Input } from "@ui-sdk/vue/input"
+</script>
+
+<template>
+  <Field :invalid="!!error">
+    <FieldLabel>Username</FieldLabel>
+    <Input />
+    <FieldDescription>Letters and numbers.</FieldDescription>
+    <FieldError match>{{ error }}</FieldError>
+  </Field>
+</template>
+```
+</Tab>
+<Tab value="Svelte">
+```svelte
+<script lang="ts">
+  import { Field, FieldDescription, FieldError, FieldLabel } from "@ui-sdk/svelte/field"
+  import { Input } from "@ui-sdk/svelte/input"
+</script>
+
+<Field invalid={!!error}>
+  <FieldLabel>Username</FieldLabel>
+  <Input />
+  <FieldDescription>Letters and numbers.</FieldDescription>
+  <FieldError match>{error}</FieldError>
+</Field>
+```
+</Tab>
+<Tab value="Solid">
+```tsx
+import { Field, FieldDescription, FieldError, FieldLabel } from "@ui-sdk/solid/field"
+import { Input } from "@ui-sdk/solid/input"
+
+<Field invalid={!!error()}>
+  <FieldLabel>Username</FieldLabel>
+  <Input />
+  <FieldDescription>Letters and numbers.</FieldDescription>
+  <FieldError match>{error()}</FieldError>
+</Field>
+```
+</Tab>
+<Tab value="Angular">
+```angular-ts
+import { Component } from "@angular/core"
+import { Field, FieldDescription, FieldLabel } from "@ui-sdk/angular/field"
+import { Input } from "@ui-sdk/angular/input"
+
+@Component({
+  imports: [Field, FieldDescription, FieldLabel, Input],
+  template: `
+    <div uiField>
+      <label uiFieldLabel>Username</label>
+      <input uiInput />
+      <p uiFieldDescription>Letters and numbers.</p>
+    </div>
+  `,
+})
+class Example {}
+```
+</Tab>
+<Tab value="Web Components">
+```html
+<script type="module">
+  import "@ui-sdk/web/field"
+  import "@ui-sdk/web/input"
+</script>
+
+<ui-field>
+  <ui-field-label>Username</ui-field-label>
+  <ui-input><input /></ui-input>
+  <ui-field-description>Letters and numbers.</ui-field-description>
+</ui-field>
+```
+</Tab>
+</Tabs>
+
+Every part of a field gets the field's `data-invalid` and `data-disabled`, so the label, the control and the error change together.
+
+## Reference
+
+| Class | |
+| --- | --- |
+| `field-horizontal` | Label beside the control |
+
+| Slot | |
+| --- | --- |
+| `field` `field-set` `field-group` | Stacks with consistent gaps |
+| `field-label` `field-legend` | Medium weight; destructive when invalid |
+| `field-description` | Muted |
+| `field-error` | Destructive |

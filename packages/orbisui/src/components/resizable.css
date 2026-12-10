@@ -1,0 +1,13 @@
+[data-slot="resizable"] [data-slot="resizable"] {
+  height: 100%;
+}
+
+[data-slot="resizable-panel"] {
+  overflow: hidden;
+}
+
+[data-slot="resizable-handle"] {
+  z-index: 1;
+  flex-shrink: 0;
+  touch-action: none;
+}

@@ -1,0 +1,117 @@
+---
+title: Button
+description: Styles UI SDK's Button, and every trigger and close button that renders like one.
+---
+
+<Preview name="ButtonDemo" />
+
+## Usage
+
+Render UI SDK's Button. It's styled as soon as it renders.
+
+<Tabs groupId="framework" persist items={["React", "Vue", "Svelte", "Solid", "Angular", "Web Components"]}>
+<Tab value="React">
+```tsx
+import { Button } from "@ui-sdk/react/button"
+
+<Button>Save</Button>
+<Button className="btn-outline">Cancel</Button>
+```
+</Tab>
+<Tab value="Vue">
+```vue
+<script setup lang="ts">
+import { Button } from "@ui-sdk/vue/button"
+</script>
+
+<template>
+  <Button>Save</Button>
+  <Button class="btn-outline">Cancel</Button>
+</template>
+```
+</Tab>
+<Tab value="Svelte">
+```svelte
+<script lang="ts">
+  import { Button } from "@ui-sdk/svelte/button"
+</script>
+
+<Button>Save</Button>
+<Button class="btn-outline">Cancel</Button>
+```
+</Tab>
+<Tab value="Solid">
+```tsx
+import { Button } from "@ui-sdk/solid/button"
+
+<Button>Save</Button>
+<Button class="btn-outline">Cancel</Button>
+```
+</Tab>
+<Tab value="Angular">
+```angular-ts
+import { Component } from "@angular/core"
+import { Button } from "@ui-sdk/angular/button"
+
+@Component({
+  imports: [Button],
+  template: `
+    <button uiButton>Save</button>
+    <button uiButton class="btn-outline">Cancel</button>
+  `,
+})
+class Example {}
+```
+</Tab>
+<Tab value="Web Components">
+```html
+<script type="module">
+  import "@ui-sdk/web/button"
+</script>
+
+<ui-button><button>Save</button></ui-button>
+<ui-button><button class="btn-outline">Cancel</button></ui-button>
+```
+</Tab>
+</Tabs>
+
+The same look applies to UI SDK's dialog and alert-dialog triggers and close buttons, which default to the outline variant, as shadcn/ui's do. For a plain element that should look like a button, use the `btn` class: `<a class="btn" href="…">`.
+
+## Variants
+
+shadcn/ui's six variants. With no class, a button is `default`.
+
+<Preview name="ButtonVariantsDemo" />
+
+## Sizes
+
+shadcn/ui's sizes. Prefixes work: `md:btn-lg`.
+
+<Preview name="ButtonSizesDemo" />
+
+## Icons
+
+`btn-icon` and its sizes make a square icon button. An icon-only button with an `aria-label` and nothing but an `<svg>` is square without a class.
+
+<Preview name="ButtonIconDemo" />
+
+## States
+
+Disabled and pending come from UI SDK: `data-disabled` and `data-pending`. Press the second button to see it pending for two seconds.
+
+<Preview name="ButtonStatesDemo" />
+
+## Reference
+
+| Class | shadcn/ui |
+| --- | --- |
+| `btn-default` `btn-secondary` `btn-destructive` `btn-outline` `btn-ghost` `btn-link` | `variant` |
+| `btn-xs` `btn-sm` `btn-lg` | `size` |
+| `btn-icon` `btn-icon-xs` `btn-icon-sm` `btn-icon-lg` | `size="icon"` … |
+| `btn` | `buttonVariants()`, for elements that aren't UI SDK parts |
+
+UI SDK's own `data-variant="solid"` and `data-variant="destructive"` also work, so examples copied from UI SDK's docs look right.
+
+| Slot | States |
+| --- | --- |
+| `button` | `data-disabled` `data-pending` |

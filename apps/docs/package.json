@@ -1,0 +1,37 @@
+{
+  "name": "docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/demo-source.mjs && next dev --port 3100",
+    "build": "node scripts/demo-source.mjs && next build",
+    "start": "next start --port 3100",
+    "postinstall": "fumadocs-mdx",
+    "usage": "node scripts/usage.mjs",
+    "demo-source": "node scripts/demo-source.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "catalog:",
+    "@ui-sdk/react": "catalog:",
+    "fumadocs-core": "^16.0.0",
+    "fumadocs-mdx": "^15.0.0",
+    "fumadocs-ui": "^16.0.0",
+    "geist": "^1.9.0",
+    "next": "^16.0.0",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "orbisui": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "catalog:",
+    "@types/mdx": "^2.0.13",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.10",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "catalog:",
+    "tailwindcss": "catalog:",
+    "typescript": "catalog:"
+  }
+}

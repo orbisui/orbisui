@@ -1,0 +1,67 @@
+---
+title: Installation
+description: OrbisUI is a Tailwind CSS v4 plugin. Three lines of CSS, or one prompt for your coding agent.
+---
+
+## Tailwind CSS v4
+
+<Steps>
+<Step>
+
+### Install
+
+```bash
+npm install orbisui
+```
+
+</Step>
+<Step>
+
+### Add it to your global CSS
+
+```css title="app.css"
+@layer ui-sdk;
+@import "tailwindcss";
+@plugin "orbisui";
+```
+
+</Step>
+<Step>
+
+### Remove UI SDK's default stylesheet
+
+If your app imports `@ui-sdk/core/web.css`, delete that import. OrbisUI replaces it.
+
+</Step>
+</Steps>
+
+<Callout type="warn" title="Why @layer UI SDK comes first">
+  UI SDK adds a small stylesheet at runtime, in a cascade layer named `ui-sdk`. Naming that layer before Tailwind keeps it below everything else, so it can't override OrbisUI or your utilities.
+</Callout>
+
+## With a coding agent
+
+Paste this into Claude Code, Cursor or any other coding agent:
+
+```text
+Set up OrbisUI (https://github.com/orbisui/orbisui) in this project:
+1. Install the `orbisui` package with this project's package manager.
+2. Find the global CSS file that imports Tailwind CSS v4 (`@import "tailwindcss"`).
+   Put `@layer ui-sdk;` on the line before that import, and `@plugin "orbisui";` after it.
+   If the project has no Tailwind CSS v4 yet, set it up first with its official guide for this framework.
+3. Remove any import of `@ui-sdk/core/web.css`.
+4. Optional: list only the UI SDK components this project imports (the `@ui-sdk/<framework>/<component>`
+   import paths) in the plugin: `@plugin "orbisui" { include: button, dialog, input; }`.
+Don't add wrapper components: OrbisUI styles UI SDK's parts directly.
+```
+
+Agents can also read these docs as plain text at [/llms.txt](/llms.txt) and [/llms-full.txt](/llms-full.txt).
+
+## Requirements
+
+OrbisUI needs **Tailwind CSS v4.1 or newer**, set up the usual way for your framework (`@tailwindcss/vite`, `@tailwindcss/postcss` or the Tailwind CLI). It ships no prebuilt stylesheet: Tailwind compiles it into your CSS, with only the variant classes you use.
+
+## Next
+
+- [Plugin options](/docs/plugin): style, base color, theme, `include`, `exclude` and a class prefix.
+- [Theming](/docs/theming): built-in themes, dark mode and your own colors.

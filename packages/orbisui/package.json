@@ -1,0 +1,66 @@
+{
+  "name": "orbisui",
+  "version": "0.0.0",
+  "description": "The Tailwind CSS v4 plugin that styles UI SDK like shadcn/ui, in React, Vue, Svelte, Solid, Angular and Web Components.",
+  "license": "MIT",
+  "author": "OrbisUI contributors",
+  "homepage": "https://github.com/orbisui/orbisui#readme",
+  "bugs": {
+    "url": "https://github.com/orbisui/orbisui/issues"
+  },
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ui-sdk",
+    "shadcn",
+    "shadcn-ui",
+    "tailwindcss",
+    "tailwindcss-plugin",
+    "tailwind-plugin",
+    "components",
+    "theme",
+    "design-system"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orbisui/orbisui.git",
+    "directory": "packages/orbisui"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./metadata.json": "./dist/metadata.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "test": "vitest run",
+    "sync:shadcn": "node scripts/sync-shadcn.ts"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^4.1.0",
+    "@ui-sdk/core": ">=0.1.0-beta.23"
+  },
+  "peerDependenciesMeta": {
+    "@ui-sdk/core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@tailwindcss/node": "catalog:",
+    "postcss": "catalog:",
+    "postcss-js": "catalog:",
+    "tailwindcss": "catalog:",
+    "vitest": "catalog:"
+  }
+}

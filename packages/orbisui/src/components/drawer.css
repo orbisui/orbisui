@@ -1,0 +1,93 @@
+/*
+ * UI SDK's drawer: the viewport places the content on its side; the content keeps a strip of
+ * its own background past the edge, so an overscrolling drag never shows the page.
+ */
+[data-slot="drawer-viewport"] {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  pointer-events: none;
+
+  &[data-side="top"] {
+    justify-content: flex-start;
+  }
+
+  &:is([data-side="left"], [data-side="right"]) {
+    flex-direction: row;
+  }
+
+  /* data-side is physical in UI SDK, so these are too. */
+  /* stylelint-disable property-disallowed-list */
+  &[data-side="left"] > * {
+    margin-right: auto;
+  }
+
+  &[data-side="right"] > * {
+    margin-left: auto;
+  }
+  /* stylelint-enable property-disallowed-list */
+
+  & > * {
+    pointer-events: auto;
+  }
+}
+
+[data-slot="drawer-content"] {
+  position: relative;
+  width: 100%;
+
+  /* shadcn/ui: data-[swipe-axis=y]:[--drawer-content-max-height:calc(100dvh-6rem)] */
+  max-height: calc(100dvh - 6rem);
+
+  &::after {
+    position: absolute;
+    background: inherit;
+    content: "";
+  }
+
+  &:is([data-side="bottom"], [data-side="top"]) {
+    height: fit-content;
+
+    &::after {
+      inset-inline: 0;
+      height: 6rem;
+    }
+  }
+
+  &[data-side="bottom"]::after {
+    inset-block-start: 100%;
+  }
+
+  &[data-side="top"]::after {
+    inset-block-end: 100%;
+  }
+
+  &:is([data-side="left"], [data-side="right"]) {
+    /* shadcn/ui: w-3/4 sm:max-w-sm */
+    width: 75%;
+    height: 100%;
+    max-height: none;
+
+    @media (width >= 40rem) {
+      max-width: 24rem;
+    }
+
+    &::after {
+      inset-block: 0;
+      width: 6rem;
+    }
+  }
+
+  /* stylelint-disable property-disallowed-list */
+  &[data-side="left"]::after {
+    right: 100%;
+  }
+
+  &[data-side="right"]::after {
+    left: 100%;
+  }
+  /* stylelint-enable property-disallowed-list */
+}

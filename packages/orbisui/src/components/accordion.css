@@ -1,0 +1,15 @@
+/* UI SDK measures the panel into --accordion-panel-height; this animates it, as shadcn/ui does. */
+[data-slot="accordion-panel"] {
+  height: var(--accordion-panel-height, auto);
+  transition: height 200ms ease-out;
+
+  &:is([data-starting-style], [data-ending-style]) {
+    height: 0;
+  }
+}
+
+[data-slot="accordion-trigger"]:not(:has(> svg))::after {
+  pointer-events: none;
+  flex-shrink: 0;
+  translate: 0 0.125rem;
+}

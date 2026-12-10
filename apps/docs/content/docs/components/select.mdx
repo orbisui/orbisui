@@ -1,0 +1,23 @@
+---
+title: Select
+description: Pick one value from a popup list.
+---
+
+<Preview name="SelectDemo" />
+
+## Usage
+
+<Usage component="select" />
+
+The trigger shares the field look and draws a chevron unless it holds an `<svg>`. The list is a floating surface that opens from the trigger, at least as wide as it. Leave `SelectItemIndicator` empty and the selected option gets a check.
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `select-trigger` | `data-open` `data-disabled` `data-invalid` |
+| `select-value` | `data-placeholder` |
+| `select-content` | `data-open` `data-side` `data-starting-style` `data-ending-style` |
+| `select-item` | `data-highlighted` `data-selected` `data-disabled` |
+| `select-item-indicator` | `data-unchecked` |
+| `select-label` |  |

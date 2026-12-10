@@ -1,0 +1,22 @@
+{
+  "name": "example-svelte",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5103 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5103 --strictPort"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "catalog:",
+    "@ui-sdk/svelte": "catalog:",
+    "svelte": "catalog:"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "catalog:",
+    "@tailwindcss/vite": "catalog:",
+    "orbisui": "workspace:*",
+    "tailwindcss": "catalog:",
+    "vite": "catalog:"
+  }
+}

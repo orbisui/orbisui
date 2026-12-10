@@ -1,0 +1,51 @@
+---
+title: Utilities
+description: The Tailwind utilities OrbisUI's tokens add, and the layout helpers UI SDK examples use.
+---
+
+With the Tailwind plugin, every OrbisUI token becomes a Tailwind utility, so your own markup matches the components around it. Like all Tailwind utilities, they're emitted only when you use them, and they follow the active theme.
+
+## Colors
+
+Every [color token](/docs/tokens#color-tokens) is a Tailwind color, with every color utility and opacity modifier:
+
+| Color | Example utilities |
+| --- | --- |
+| `background`, `foreground` | `bg-background`, `text-foreground` |
+| `card`, `popover` (+ `-foreground`) | `bg-card`, `text-popover-foreground` |
+| `primary`, `secondary`, `accent`, `muted` (+ `-foreground`) | `bg-primary`, `text-muted-foreground`, `hover:bg-accent` |
+| `destructive` | `text-destructive`, `bg-destructive/15`, `border-destructive` |
+| `border`, `input`, `ring` | `border-border`, `border-input`, `ring-ring/50` |
+| `chart-1` … `chart-5`, `sidebar-*` | `fill-chart-1`, `bg-sidebar` |
+
+## Radii
+
+`rounded-sm` to `rounded-4xl` follow `--radius` on shadcn/ui's scale, and components use the same scale:
+
+| Utility | Value | Components |
+| --- | --- | --- |
+| `rounded-sm` | `--radius × 0.6` | Checkboxes, badges, kbd, menu items, tooltips |
+| `rounded-md` | `--radius × 0.8` | Buttons, inputs, select triggers |
+| `rounded-lg` | `--radius` | Menus, popovers, select lists |
+| `rounded-xl` | `--radius × 1.4` | Cards, dialogs, drawers, toasts |
+| `rounded-2xl` … `rounded-4xl` | `× 1.8`, `× 2.2`, `× 2.6` | |
+
+Your own `@theme` values win, and components follow them too: set `--radius-md` and buttons change along with `rounded-md`.
+
+## Overriding components with utilities
+
+OrbisUI's component rules have zero specificity and sit in an earlier cascade layer, so any utility on a UI SDK part wins without `!important`:
+
+```tsx
+<Button className="rounded-full bg-chart-2">Rounded</Button>
+<Input className="h-12 text-base" />
+```
+
+## Layout helpers
+
+UI SDK's own examples wrap controls in `<div data-slot="stack">` and `<div data-slot="row">`. OrbisUI styles both, so examples copied from the UI SDK docs look right:
+
+| Slot | Layout |
+| --- | --- |
+| `data-slot="stack"` | A vertical flex column with a `0.5rem` gap |
+| `data-slot="row"` | A wrapping row, aligned to the end, with a `0.5rem` gap |

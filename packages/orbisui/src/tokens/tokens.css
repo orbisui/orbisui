@@ -1,0 +1,8 @@
+/*
+ * The one non-color token, as in shadcn/ui. Colors live in themes. Sizes, shadows, text and
+ * transitions come from Tailwind's own theme, as shadcn/ui's components use it.
+ */
+:root,
+:host {
+  --radius: 0.625rem;
+}

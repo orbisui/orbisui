@@ -1,0 +1,7 @@
+/*
+ * Docs only, loaded with the Styles demo: every shadcn/ui style but vega, under [data-style].
+ * Kept out of global.css because it's about 2 MB; the layers are declared there first.
+ */
+@import "tailwindcss/utilities" layer(utilities) source(none);
+@source "./styles.tsx";
+@plugin "../../lib/styles-plugin.mjs";

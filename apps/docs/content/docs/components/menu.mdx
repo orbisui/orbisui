@@ -1,0 +1,26 @@
+---
+title: Menu
+description: A list of actions in a popup.
+---
+
+<Preview name="MenuDemo" />
+
+## Usage
+
+<Usage component="menu" />
+
+Items get a highlight as you move through them with the keyboard or pointer. Give an item UI SDK's `destructive` option to tint it red. `MenuShortcut` sits at the row's end, checkbox and radio items keep their check in a start column, and a submenu trigger shows a chevron.
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `menu-trigger` | `data-open` |
+| `menu-content` | `data-open` `data-side` `data-starting-style` `data-ending-style` |
+| `menu-item` | `data-highlighted` `data-disabled` `data-destructive` |
+| `menu-checkbox-item` | `data-checked` `data-highlighted` |
+| `menu-radio-item` | `data-checked` `data-highlighted` |
+| `menu-item-indicator` | `data-unchecked` |
+| `menu-group-label` |  |
+| `menu-separator` |  |
+| `menu-shortcut` |  |

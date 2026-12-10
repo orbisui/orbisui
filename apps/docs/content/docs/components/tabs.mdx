@@ -1,0 +1,28 @@
+---
+title: Tabs
+description: Switch between panels, with an indicator that slides.
+---
+
+<Preview name="TabsDemo" />
+
+## Usage
+
+<Usage component="tabs" />
+
+Add `TabsIndicator` inside the list: UI SDK measures the selected tab and OrbisUI slides an underline to it. Without an indicator the selected tab marks itself.
+
+## Line
+
+shadcn/ui's `variant="line"`: set `data-variant="line"` on the list.
+
+<Preview name="TabsLineDemo" />
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `tabs` | `data-orientation` |
+| `tabs-list` | `data-orientation` |
+| `tabs-tab` | `data-selected` `data-disabled` `data-orientation` |
+| `tabs-indicator` | `data-visible` `data-orientation` |
+| `tabs-panel` | `data-orientation` |

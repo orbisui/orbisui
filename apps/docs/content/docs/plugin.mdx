@@ -1,0 +1,55 @@
+---
+title: Plugin options
+description: One plugin, configured in your CSS.
+---
+
+`@plugin "orbisui"` with no options styles every UI SDK component the way `npx shadcn create` sets up a project by default: the `vega` style and the `neutral` base color, light on `:root` and dark on `.dark`. Options make the same choices shadcn/ui's create page does, in the CSS file that imports Tailwind. There is no config file and no JavaScript.
+
+## All options
+
+```css title="app.css"
+@layer ui-sdk;
+@import "tailwindcss";
+
+@plugin "orbisui" {
+  style: vega;
+  baseColor: neutral;
+  theme: blue;
+  include: button, dialog, input, field;
+  exclude: toast;
+  prefix: ui-;
+}
+```
+
+| Option | Default | |
+| --- | --- | --- |
+| `style` | `vega` | One of shadcn/ui's styles: `vega` `nova` `maia` `lyra` `mira` `luma` `sera` `rhea`. See [Styles](/docs/styles). |
+| `baseColor` | `neutral` | shadcn/ui's base color, the grays: `neutral` `zinc` `stone` `mauve` `olive` `mist` `taupe`. See [Theming](/docs/theming). |
+| `theme` | none | A shadcn/ui theme on top of the base color, which swaps the primary and chart colors: `amber` `blue` `cyan` `emerald` `fuchsia` `green` `indigo` `lime` `orange` `pink` `purple` `red` `rose` `sky` `teal` `violet` `yellow`. |
+| `include` | every component | Emit only these components and [elements](/docs/elements). |
+| `exclude` | none | Skip these components and elements. |
+| `prefix` | none | Prefix OrbisUI's classes: `ui-` gives `ui-btn-sm` and `ui-card`. Useful when `.card` or `.table` already mean something in your CSS. Slot styles are unaffected. |
+
+Colors and radius beyond the built-in themes are CSS variables, set after the plugin: see [Theming](/docs/theming#your-own-colors).
+
+## Only what you use
+
+Tailwind already drops every variant class you don't use. `include` goes further and drops whole components:
+
+```css
+@plugin "orbisui" {
+  include: button, input, field, dialog;
+}
+```
+
+Names are UI SDK's component names (`alert-dialog`, `number-input`) and OrbisUI's element names (`card`, `badge`). Everything, with every class used, is about 19 kB compressed; `include: button` alone is about 4 kB, tokens and theme included. A component built from another brings it along: `include: date-picker` adds `calendar`, `include: menubar` adds `menu`, and a component whose parts are buttons (a dialog's trigger, a calendar's arrows) adds `button`.
+
+## Tailwind variants work
+
+Variant classes are Tailwind classes, so every Tailwind variant applies:
+
+```html
+<button class="btn-outline md:btn-lg dark:btn-secondary">…</button>
+```
+
+Theme colors and radii are Tailwind utilities too: `bg-primary`, `text-muted-foreground`, `border-border`, `rounded-md`, `rounded-xl`. See [Utilities](/docs/utilities).

@@ -1,0 +1,19 @@
+---
+title: Spinner
+description: An indeterminate loading ring.
+---
+
+<Preview name="SpinnerDemo" />
+
+UI SDK has no spinner primitive, so this one is plain HTML with classes. It works in any framework, ships only if you use it, and follows the theme. It takes the current text color. Give a standalone spinner `role="status"` and an `aria-label`; inside a button, hide it with `aria-hidden` and let the label speak.
+
+```html
+<span class="spinner" role="status" aria-label="Loading"></span>
+```
+
+## Reference
+
+| Class | |
+| --- | --- |
+| `spinner` | The ring |
+

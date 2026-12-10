@@ -1,0 +1,26 @@
+/* UI SDK's indeterminate progress has no value to fill; the indicator sweeps instead. */
+[data-slot="progress-track"] {
+  position: relative;
+}
+
+[data-slot="progress-indicator"][data-indeterminate] {
+  position: absolute;
+  inset-block: 0;
+  width: 40%;
+  animation: orbisui-progress-sweep 1.4s ease-in-out infinite;
+}
+
+@keyframes orbisui-progress-sweep {
+  from {
+    translate: -100% 0;
+  }
+
+  to {
+    translate: 250% 0;
+  }
+}
+
+[data-slot="progress-value"],
+[data-slot="meter-value"] {
+  font-variant-numeric: tabular-nums;
+}

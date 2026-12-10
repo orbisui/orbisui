@@ -1,0 +1,62 @@
+/*
+ * UI SDK's calendar puts previous, heading and next in one row above the grid; shadcn/ui's
+ * classes (src/parts.js) give the look. The grid can be a table or plain elements.
+ */
+[data-slot="calendar"] {
+  display: inline-grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem 0;
+
+  & > * {
+    grid-column: 1 / -1;
+  }
+
+  &
+    > :is(
+      [data-slot="calendar-previous"],
+      [data-slot="calendar-heading"],
+      [data-slot="calendar-next"]
+    ) {
+    grid-row: 1;
+  }
+
+  & > [data-slot="calendar-previous"] {
+    grid-column: 1;
+  }
+
+  & > [data-slot="calendar-heading"] {
+    grid-column: 2;
+    text-align: center;
+  }
+
+  & > [data-slot="calendar-next"] {
+    grid-column: 3;
+  }
+
+  & > [data-slot="row"] {
+    justify-content: space-between;
+  }
+
+  & > [data-slot="row"]:has(> [data-slot="calendar-grid"]) {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+[data-slot="calendar-weekdays"]:not(tr),
+[data-slot="calendar-week"]:not(tr) {
+  display: flex;
+}
+
+[data-slot="calendar-weekday"] {
+  padding: 0;
+  text-align: center;
+}
+
+:not(tr) > [data-slot="calendar-weekday"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--cell-size);
+}

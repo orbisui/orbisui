@@ -1,0 +1,94 @@
+/*
+ * Number input: − and + buttons joined to the value inside one field box.
+ * The scrub area turns its label into a drag handle for the value.
+ */
+[data-slot="number-input"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+[data-slot="number-input-group"] {
+  align-items: stretch;
+  padding: 0;
+  overflow: hidden;
+}
+
+[data-slot="number-input-control"] {
+  flex: 1;
+  min-width: 3rem;
+  height: 100%;
+  padding-inline: 0.5rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  /* stylelint-disable-next-line property-disallowed-list -- centered reads the same in RTL */
+  text-align: center;
+  outline: none;
+}
+
+[data-slot="number-input-decrement"],
+[data-slot="number-input-increment"] {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing, 0.25rem) * 9);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+  transition: background-color var(--default-transition-duration, 150ms)
+    var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1));
+
+  &:hover:not([data-disabled]) {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  & svg {
+    width: 1rem;
+    height: 1rem;
+  }
+}
+
+[data-slot="number-input-decrement"] {
+  border-inline-end: 1px solid var(--input);
+}
+
+[data-slot="number-input-increment"] {
+  border-inline-start: 1px solid var(--input);
+}
+
+[data-slot="number-input-scrub-area"] {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: ew-resize;
+
+  &[data-orientation="vertical"] {
+    cursor: ns-resize;
+  }
+
+  & [data-slot="field-label"] {
+    cursor: inherit;
+  }
+}
+
+[data-slot="number-input-scrub-area-cursor"] {
+  color: var(--foreground);
+
+  & > svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}

@@ -1,0 +1,52 @@
+packages:
+  - packages/*
+  - apps/*
+  - examples/*
+  - tests
+
+# Supply-chain delay: don't install versions published less than 48h ago.
+minimumReleaseAge: 2880
+# ui-sdk is the upstream we style; we track its betas on purpose.
+minimumReleaseAgeExclude:
+  - "@ui-sdk/*"
+
+catalog:
+  "@biomejs/biome": ^2.0.0
+  "@changesets/cli": ^3.0.0
+  "@playwright/test": ^1.0.0
+  "@tailwindcss/cli": ^4.0.0
+  "@tailwindcss/node": ^4.0.0
+  "@tailwindcss/postcss": ^4.0.0
+  "@tailwindcss/vite": ^4.0.0
+  "@ui-sdk/angular": 0.1.0-beta.23
+  "@ui-sdk/core": 0.1.0-beta.23
+  "@ui-sdk/react": 0.1.0-beta.23
+  "@ui-sdk/solid": 0.1.0-beta.23
+  "@ui-sdk/svelte": 0.1.0-beta.23
+  "@ui-sdk/vue": 0.1.0-beta.23
+  "@ui-sdk/web": 0.1.0-beta.23
+  "@vitejs/plugin-react": ^6.0.0
+  "@vitejs/plugin-vue": ^6.0.0
+  "@sveltejs/vite-plugin-svelte": ^7.0.0
+  postcss: ^8.0.0
+  postcss-js: ^5.0.0
+  react: ^19.0.0
+  react-dom: ^19.0.0
+  solid-js: ^2.0.0
+  stylelint: ^18.0.0
+  stylelint-config-standard: ^41.0.0
+  svelte: ^5.0.0
+  tailwindcss: ^4.0.0
+  turbo: ^2.0.0
+  typescript: ~6.0.0
+  vite: ^8.0.0
+  vite-plugin-solid: ^2.0.0
+  vitest: ^5.0.0
+  vue: ^3.0.0
+
+# Dependency install scripts stay off. These ship prebuilt binaries and work without them.
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: false
+  lmdb: false
+  msgpackr-extract: false

@@ -1,0 +1,33 @@
+---
+title: Card
+description: A surface for grouped content.
+---
+
+<Preview name="CardDemo" />
+
+UI SDK has no card primitive, so this one is plain HTML with classes. It works in any framework, ships only if you use it, and follows the theme.
+
+```html
+<div class="card">
+  <div class="card-header">
+    <h3 class="card-title">Upgrade to Pro</h3>
+    <p class="card-description">Unlimited projects and priority support.</p>
+  </div>
+  <div class="card-content">…</div>
+  <div class="card-footer">…</div>
+</div>
+```
+
+## Small
+
+shadcn/ui's `size="sm"`: set `data-size="sm"` on the card.
+
+<Preview name="CardSmallDemo" />
+
+## Reference
+
+| Class | shadcn/ui |
+| --- | --- |
+| `card` | `Card` |
+| `card-header` `card-title` `card-description` `card-action` | `CardHeader` `CardTitle` `CardDescription` `CardAction` |
+| `card-content` `card-footer` | `CardContent` `CardFooter` |

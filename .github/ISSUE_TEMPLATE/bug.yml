@@ -1,0 +1,31 @@
+name: Bug report
+description: A component looks or behaves wrong with OrbisUI
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: "orbisui, tailwindcss and the @ui-sdk package"
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework
+      options: [React, Vue, Svelte, Solid, Angular, Web Components]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Your `@plugin` setup and the smallest markup that shows it
+    validations:
+      required: true

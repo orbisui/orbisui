@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  pull_request:
+  # Pushes to main run these checks from release.yml, which publishes only if they pass.
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm build
+      # After the build, which generates the docs' MDX types and next-env.d.ts.
+      - run: pnpm typecheck
+      - run: pnpm test
+
+  frameworks:
+    name: Six frameworks, one look
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter orbisui build
+      - run: pnpm --filter orbisui-tests exec playwright install --with-deps chromium
+      - run: pnpm test:visual
+        env:
+          CI: "true"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-results
+          path: tests/test-results

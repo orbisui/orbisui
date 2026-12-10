@@ -1,0 +1,95 @@
+/* UI SDK's toast region and list: where toasts stack and how they enter, leave and swipe. */
+[data-slot="toast-region"] {
+  position: fixed;
+  inset: auto;
+  z-index: 60;
+  width: 22rem;
+  max-width: calc(100vw - 2rem);
+  margin: 1rem;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+
+  &[data-side="bottom"] {
+    inset-block-end: 0;
+  }
+
+  &[data-side="top"] {
+    inset-block-start: 0;
+  }
+
+  &[data-align="end"] {
+    inset-inline-end: 0;
+  }
+
+  &[data-align="start"] {
+    inset-inline-start: 0;
+  }
+
+  &[data-align="center"] {
+    inset-inline: 0;
+    margin-inline: auto;
+  }
+}
+
+[data-slot="toast-list"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  [data-side="bottom"] > & {
+    flex-direction: column-reverse;
+  }
+}
+
+[data-slot="toast"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  padding: 1rem;
+  translate: var(--toast-swipe-x, 0) var(--toast-swipe-y, 0);
+  transition-property: opacity, translate, scale;
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+  &[data-swiping] {
+    transition: none;
+  }
+
+  &:is([data-starting-style], [data-ending-style]) {
+    opacity: 0;
+  }
+
+  [data-side="bottom"] &:is([data-starting-style], [data-ending-style]) {
+    translate: 0 150%;
+  }
+
+  [data-side="top"] &:is([data-starting-style], [data-ending-style]) {
+    translate: 0 -150%;
+  }
+}
+
+[data-slot="toast-title"] {
+  flex: 1 1 60%;
+}
+
+[data-slot="toast-description"] {
+  flex: 1 1 100%;
+  order: 1;
+}
+
+[data-slot="toast-close"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}

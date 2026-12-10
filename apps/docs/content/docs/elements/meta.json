@@ -1,0 +1,4 @@
+{
+  "title": "Elements",
+  "pages": ["index", "alert", "badge", "card", "kbd", "skeleton", "spinner", "table"]
+}

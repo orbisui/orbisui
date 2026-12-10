@@ -1,0 +1,1406 @@
+{
+  "accordion": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Accordion,\n  AccordionHeader,\n  AccordionItem,\n  AccordionPanel,\n  AccordionTrigger,\n} from \"@ui-sdk/react/accordion\"\n\nfunction Example() {\n  return (\n    <Accordion>\n      <AccordionItem value=\"shipping\">\n        <AccordionHeader>\n          <AccordionTrigger>Shipping</AccordionTrigger>\n        </AccordionHeader>\n        <AccordionPanel>Orders arrive in five to seven days.</AccordionPanel>\n      </AccordionItem>\n    </Accordion>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Accordion,\n  AccordionHeader,\n  AccordionItem,\n  AccordionPanel,\n  AccordionTrigger,\n} from \"@ui-sdk/vue/accordion\"\n</script>\n\n<template>\n  <Accordion>\n    <AccordionItem value=\"shipping\">\n      <AccordionHeader>\n        <AccordionTrigger>Shipping</AccordionTrigger>\n      </AccordionHeader>\n      <AccordionPanel>Orders arrive in five to seven days.</AccordionPanel>\n    </AccordionItem>\n  </Accordion>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Accordion,\n    AccordionHeader,\n    AccordionItem,\n    AccordionPanel,\n    AccordionTrigger,\n  } from \"@ui-sdk/svelte/accordion\"\n</script>\n\n<Accordion>\n  <AccordionItem value=\"shipping\">\n    <AccordionHeader>\n      <AccordionTrigger>Shipping</AccordionTrigger>\n    </AccordionHeader>\n    <AccordionPanel>Orders arrive in five to seven days.</AccordionPanel>\n  </AccordionItem>\n</Accordion>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Accordion,\n  AccordionHeader,\n  AccordionItem,\n  AccordionPanel,\n  AccordionTrigger,\n} from \"@ui-sdk/solid/accordion\"\n\nfunction Example() {\n  return (\n    <Accordion>\n      <AccordionItem value=\"shipping\">\n        <AccordionHeader>\n          <AccordionTrigger>Shipping</AccordionTrigger>\n        </AccordionHeader>\n        <AccordionPanel>Orders arrive in five to seven days.</AccordionPanel>\n      </AccordionItem>\n    </Accordion>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Accordion,\n  AccordionHeader,\n  AccordionItem,\n  AccordionPanel,\n  AccordionTrigger,\n} from \"@ui-sdk/angular/accordion\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Accordion,\n    AccordionHeader,\n    AccordionItem,\n    AccordionPanel,\n    AccordionTrigger,\n  ],\n  template: `\n    <div uiAccordion>\n      <div uiAccordionItem value=\"shipping\">\n        <h3 uiAccordionHeader>\n          <button uiAccordionTrigger>Shipping</button>\n        </h3>\n        <div uiAccordionPanel>Orders arrive in five to seven days.</div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/accordion\"\n</script>\n\n<ui-accordion>\n  <ui-accordion-item value=\"shipping\">\n    <ui-accordion-header>\n      <h3>\n        <ui-accordion-trigger><button>Shipping</button></ui-accordion-trigger>\n      </h3>\n    </ui-accordion-header>\n    <ui-accordion-panel hidden\n      >Orders arrive in five to seven days.</ui-accordion-panel\n    >\n  </ui-accordion-item>\n</ui-accordion>"
+    }
+  },
+  "alert-dialog": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  AlertDialog,\n  AlertDialogClose,\n  AlertDialogContent,\n  AlertDialogDescription,\n  AlertDialogTitle,\n  AlertDialogTrigger,\n} from \"@ui-sdk/react/alert-dialog\"\n\nfunction Example() {\n  return (\n    <AlertDialog>\n      <AlertDialogTrigger>Delete Project</AlertDialogTrigger>\n      <AlertDialogContent>\n        <AlertDialogTitle>Delete this project?</AlertDialogTitle>\n        <AlertDialogDescription>\n          The project and its files will be deleted for everyone.\n        </AlertDialogDescription>\n        <AlertDialogClose>Cancel</AlertDialogClose>\n        <AlertDialogClose value=\"confirm\">Delete</AlertDialogClose>\n      </AlertDialogContent>\n    </AlertDialog>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  AlertDialog,\n  AlertDialogClose,\n  AlertDialogContent,\n  AlertDialogDescription,\n  AlertDialogTitle,\n  AlertDialogTrigger,\n} from \"@ui-sdk/vue/alert-dialog\"\n</script>\n\n<template>\n  <AlertDialog>\n    <AlertDialogTrigger>Delete Project</AlertDialogTrigger>\n    <AlertDialogContent>\n      <AlertDialogTitle>Delete this project?</AlertDialogTitle>\n      <AlertDialogDescription\n        >The project and its files will be deleted for\n        everyone.</AlertDialogDescription\n      >\n      <AlertDialogClose>Cancel</AlertDialogClose>\n      <AlertDialogClose value=\"confirm\">Delete</AlertDialogClose>\n    </AlertDialogContent>\n  </AlertDialog>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    AlertDialog,\n    AlertDialogClose,\n    AlertDialogContent,\n    AlertDialogDescription,\n    AlertDialogTitle,\n    AlertDialogTrigger,\n  } from \"@ui-sdk/svelte/alert-dialog\"\n</script>\n\n<AlertDialog>\n  <AlertDialogTrigger>Delete Project</AlertDialogTrigger>\n  <AlertDialogContent>\n    <AlertDialogTitle>Delete this project?</AlertDialogTitle>\n    <AlertDialogDescription\n      >The project and its files will be deleted for everyone.</AlertDialogDescription\n    >\n    <AlertDialogClose>Cancel</AlertDialogClose>\n    <AlertDialogClose value=\"confirm\">Delete</AlertDialogClose>\n  </AlertDialogContent>\n</AlertDialog>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  AlertDialog,\n  AlertDialogClose,\n  AlertDialogContent,\n  AlertDialogDescription,\n  AlertDialogTitle,\n  AlertDialogTrigger,\n} from \"@ui-sdk/solid/alert-dialog\"\n\nfunction Example() {\n  return (\n    <AlertDialog>\n      <AlertDialogTrigger>Delete Project</AlertDialogTrigger>\n      <AlertDialogContent>\n        <AlertDialogTitle>Delete this project?</AlertDialogTitle>\n        <AlertDialogDescription>\n          The project and its files will be deleted for everyone.\n        </AlertDialogDescription>\n        <AlertDialogClose>Cancel</AlertDialogClose>\n        <AlertDialogClose value=\"confirm\">Delete</AlertDialogClose>\n      </AlertDialogContent>\n    </AlertDialog>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  AlertDialog,\n  AlertDialogClose,\n  AlertDialogContent,\n  AlertDialogDescription,\n  AlertDialogTitle,\n  AlertDialogTrigger,\n} from \"@ui-sdk/angular/alert-dialog\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    AlertDialog,\n    AlertDialogClose,\n    AlertDialogContent,\n    AlertDialogDescription,\n    AlertDialogTitle,\n    AlertDialogTrigger,\n  ],\n  template: `\n    <ng-container uiAlertDialog>\n      <button uiAlertDialogTrigger>Delete Project</button>\n      <div *uiAlertDialogContent>\n        <h2 uiAlertDialogTitle>Delete this project?</h2>\n        <p uiAlertDialogDescription>\n          The project and its files will be deleted for everyone.\n        </p>\n        <button uiAlertDialogClose>Cancel</button>\n        <button uiAlertDialogClose value=\"confirm\">Delete</button>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/alert-dialog\"\n</script>\n\n<ui-alert-dialog>\n  <ui-alert-dialog-trigger\n    ><button>Delete Project</button></ui-alert-dialog-trigger\n  >\n  <ui-alert-dialog-content hidden>\n    <ui-alert-dialog-title>Delete this project?</ui-alert-dialog-title>\n    <ui-alert-dialog-description\n      >The project and its files will be deleted for\n      everyone.</ui-alert-dialog-description\n    >\n    <ui-alert-dialog-close><button>Cancel</button></ui-alert-dialog-close>\n    <ui-alert-dialog-close value=\"confirm\"\n      ><button>Delete</button></ui-alert-dialog-close\n    >\n  </ui-alert-dialog-content>\n</ui-alert-dialog>"
+    }
+  },
+  "autocomplete": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Autocomplete,\n  AutocompleteContent,\n  AutocompleteInput,\n  AutocompleteItem,\n  AutocompleteLabel,\n  AutocompleteList,\n} from \"@ui-sdk/react/autocomplete\"\n\nfunction Example() {\n  return (\n    <Autocomplete>\n      <AutocompleteLabel>Fruit</AutocompleteLabel>\n      <AutocompleteInput placeholder=\"Type a fruit…\" />\n      <AutocompleteContent>\n        <AutocompleteList>\n          <AutocompleteItem value=\"Apple\">Apple</AutocompleteItem>\n          <AutocompleteItem value=\"Banana\">Banana</AutocompleteItem>\n        </AutocompleteList>\n      </AutocompleteContent>\n    </Autocomplete>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Autocomplete,\n  AutocompleteContent,\n  AutocompleteInput,\n  AutocompleteItem,\n  AutocompleteLabel,\n  AutocompleteList,\n} from \"@ui-sdk/vue/autocomplete\"\n</script>\n\n<template>\n  <Autocomplete>\n    <AutocompleteLabel>Fruit</AutocompleteLabel>\n    <AutocompleteInput placeholder=\"Type a fruit…\" />\n    <AutocompleteContent>\n      <AutocompleteList>\n        <AutocompleteItem value=\"Apple\">Apple</AutocompleteItem>\n        <AutocompleteItem value=\"Banana\">Banana</AutocompleteItem>\n      </AutocompleteList>\n    </AutocompleteContent>\n  </Autocomplete>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Autocomplete,\n    AutocompleteContent,\n    AutocompleteInput,\n    AutocompleteItem,\n    AutocompleteLabel,\n    AutocompleteList,\n  } from \"@ui-sdk/svelte/autocomplete\"\n</script>\n\n<Autocomplete>\n  <AutocompleteLabel>Fruit</AutocompleteLabel>\n  <AutocompleteInput placeholder=\"Type a fruit…\" />\n  <AutocompleteContent>\n    <AutocompleteList>\n      <AutocompleteItem value=\"Apple\">Apple</AutocompleteItem>\n      <AutocompleteItem value=\"Banana\">Banana</AutocompleteItem>\n    </AutocompleteList>\n  </AutocompleteContent>\n</Autocomplete>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Autocomplete,\n  AutocompleteContent,\n  AutocompleteInput,\n  AutocompleteItem,\n  AutocompleteLabel,\n  AutocompleteList,\n} from \"@ui-sdk/solid/autocomplete\"\n\nfunction Example() {\n  return (\n    <Autocomplete>\n      <AutocompleteLabel>Fruit</AutocompleteLabel>\n      <AutocompleteInput placeholder=\"Type a fruit…\" />\n      <AutocompleteContent>\n        <AutocompleteList>\n          <AutocompleteItem value=\"Apple\">Apple</AutocompleteItem>\n          <AutocompleteItem value=\"Banana\">Banana</AutocompleteItem>\n        </AutocompleteList>\n      </AutocompleteContent>\n    </Autocomplete>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Autocomplete,\n  AutocompleteContent,\n  AutocompleteInput,\n  AutocompleteItem,\n  AutocompleteLabel,\n  AutocompleteList,\n} from \"@ui-sdk/angular/autocomplete\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Autocomplete,\n    AutocompleteContent,\n    AutocompleteInput,\n    AutocompleteItem,\n    AutocompleteLabel,\n    AutocompleteList,\n  ],\n  template: `\n    <ng-container uiAutocomplete>\n      <label uiAutocompleteLabel>Fruit</label>\n      <input uiAutocompleteInput placeholder=\"Type a fruit…\" />\n      <div *uiAutocompleteContent>\n        <div uiAutocompleteList>\n          <div uiAutocompleteItem value=\"Apple\">Apple</div>\n          <div uiAutocompleteItem value=\"Banana\">Banana</div>\n        </div>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/autocomplete\"\n</script>\n\n<ui-autocomplete>\n  <ui-autocomplete-label>Fruit</ui-autocomplete-label>\n  <ui-autocomplete-input\n    ><input placeholder=\"Type a fruit…\"\n  /></ui-autocomplete-input>\n  <ui-autocomplete-content hidden>\n    <ui-autocomplete-list>\n      <ui-autocomplete-item value=\"Apple\">Apple</ui-autocomplete-item>\n      <ui-autocomplete-item value=\"Banana\">Banana</ui-autocomplete-item>\n    </ui-autocomplete-list>\n  </ui-autocomplete-content>\n</ui-autocomplete>"
+    }
+  },
+  "avatar": {
+    "react": {
+      "lang": "tsx",
+      "code": "<Avatar>\n  <AvatarImage src=\"/ada.png\" alt=\"Ada Lovelace\" />\n  <AvatarFallback>AL</AvatarFallback>\n</Avatar>"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Avatar, AvatarFallback, AvatarImage } from \"@ui-sdk/vue/avatar\"\n</script>\n\n<template>\n  <Avatar>\n    <AvatarImage src=\"/ada.png\" alt=\"Ada Lovelace\" />\n    <AvatarFallback>AL</AvatarFallback>\n  </Avatar>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Avatar, AvatarFallback, AvatarImage } from \"@ui-sdk/svelte/avatar\"\n</script>\n\n<Avatar>\n  <AvatarImage src=\"/ada.png\" alt=\"Ada Lovelace\" />\n  <AvatarFallback>AL</AvatarFallback>\n</Avatar>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Avatar, AvatarFallback, AvatarImage } from \"@ui-sdk/solid/avatar\"\n\nfunction Example() {\n  return (\n    <Avatar>\n      <AvatarImage src=\"/ada.png\" alt=\"Ada Lovelace\" />\n      <AvatarFallback>AL</AvatarFallback>\n    </Avatar>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Avatar, AvatarFallback, AvatarImage } from \"@ui-sdk/angular/avatar\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Avatar, AvatarFallback, AvatarImage],\n  template: `\n    <span uiAvatar>\n      <img uiAvatarImage src=\"/ada.png\" alt=\"Ada Lovelace\" />\n      <span *uiAvatarFallback>AL</span>\n    </span>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/avatar\"\n</script>\n\n<ui-avatar>\n  <img src=\"/ada.png\" alt=\"Ada Lovelace\" />\n  <ui-avatar-fallback>AL</ui-avatar-fallback>\n</ui-avatar>"
+    }
+  },
+  "button": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Button } from \"@ui-sdk/react/button\"\n\n;<Button onClick={() => save()}>Save</Button>"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Button } from \"@ui-sdk/vue/button\"\n</script>\n\n<template>\n  <Button @click=\"save()\">Save</Button>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Button } from \"@ui-sdk/svelte/button\"\n</script>\n\n<Button onclick={() => save()}>Save</Button>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Button } from \"@ui-sdk/solid/button\"\n\n;<Button onClick={() => save()}>Save</Button>"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Button } from \"@ui-sdk/angular/button\"\n\n@Component({\n  selector: \"app-save\",\n  imports: [Button],\n  template: `<button uiButton (action)=\"save()\">Save</button>`,\n})\nexport class Save {\n  save() {}\n}"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<ui-button><button>Save</button></ui-button>"
+    }
+  },
+  "calendar": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Calendar,\n  CalendarDay,\n  CalendarGrid,\n  CalendarHeading,\n  CalendarNext,\n  CalendarPrevious,\n  CalendarWeekday,\n  CalendarWeekdays,\n  CalendarWeeks,\n} from \"@ui-sdk/react/calendar\"\n\nfunction Example() {\n  return (\n    <Calendar defaultValue=\"2026-10-16\">\n      <CalendarPrevious />\n      <CalendarHeading />\n      <CalendarNext />\n      <CalendarGrid>\n        <CalendarWeekdays>\n          {(index) => <CalendarWeekday index={index} />}\n        </CalendarWeekdays>\n        <CalendarWeeks>\n          {(cell) => <CalendarDay value={cell.date} />}\n        </CalendarWeeks>\n      </CalendarGrid>\n    </Calendar>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Calendar,\n  CalendarDay,\n  CalendarGrid,\n  CalendarHeading,\n  CalendarNext,\n  CalendarPrevious,\n  CalendarWeekday,\n  CalendarWeekdays,\n  CalendarWeeks,\n} from \"@ui-sdk/vue/calendar\"\n</script>\n\n<template>\n  <Calendar default-value=\"2026-10-16\">\n    <CalendarPrevious />\n    <CalendarHeading />\n    <CalendarNext />\n    <CalendarGrid>\n      <CalendarWeekdays v-slot=\"{ index }\">\n        <CalendarWeekday :index=\"index\" />\n      </CalendarWeekdays>\n      <CalendarWeeks v-slot=\"{ cell }\">\n        <CalendarDay :value=\"cell.date\" />\n      </CalendarWeeks>\n    </CalendarGrid>\n  </Calendar>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Calendar,\n    CalendarDay,\n    CalendarGrid,\n    CalendarHeading,\n    CalendarNext,\n    CalendarPrevious,\n    CalendarWeekday,\n    CalendarWeekdays,\n    CalendarWeeks,\n  } from \"@ui-sdk/svelte/calendar\"\n</script>\n\n<Calendar defaultValue=\"2026-10-16\">\n  <CalendarPrevious />\n  <CalendarHeading />\n  <CalendarNext />\n  <CalendarGrid>\n    <CalendarWeekdays>\n      {#snippet children(index)}\n        <CalendarWeekday {index} />\n      {/snippet}\n    </CalendarWeekdays>\n    <CalendarWeeks>\n      {#snippet children(cell)}\n        <CalendarDay value={cell.date} />\n      {/snippet}\n    </CalendarWeeks>\n  </CalendarGrid>\n</Calendar>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Calendar,\n  CalendarDay,\n  CalendarGrid,\n  CalendarHeading,\n  CalendarNext,\n  CalendarPrevious,\n  CalendarWeekday,\n  CalendarWeekdays,\n  CalendarWeeks,\n} from \"@ui-sdk/solid/calendar\"\n\nfunction Example() {\n  return (\n    <Calendar defaultValue=\"2026-10-16\">\n      <CalendarPrevious />\n      <CalendarHeading />\n      <CalendarNext />\n      <CalendarGrid>\n        <CalendarWeekdays>\n          {(index) => <CalendarWeekday index={index} />}\n        </CalendarWeekdays>\n        <CalendarWeeks>\n          {(cell) => <CalendarDay value={cell.date} />}\n        </CalendarWeeks>\n      </CalendarGrid>\n    </Calendar>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Calendar,\n  CalendarDay,\n  CalendarGrid,\n  CalendarHeading,\n  CalendarNext,\n  CalendarPrevious,\n  CalendarWeekday,\n  CalendarWeekdays,\n  CalendarWeeks,\n} from \"@ui-sdk/angular/calendar\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Calendar,\n    CalendarDay,\n    CalendarGrid,\n    CalendarHeading,\n    CalendarNext,\n    CalendarPrevious,\n    CalendarWeekday,\n    CalendarWeekdays,\n    CalendarWeeks,\n  ],\n  template: `\n    <div uiCalendar defaultValue=\"2026-10-16\">\n      <button uiCalendarPrevious></button>\n      <h2 uiCalendarHeading></h2>\n      <button uiCalendarNext></button>\n      <table uiCalendarGrid>\n        <thead uiCalendarWeekdays>\n          <ng-template let-index>\n            <th uiCalendarWeekday [index]=\"index\"></th>\n          </ng-template>\n        </thead>\n        <tbody uiCalendarWeeks>\n          <ng-template let-cell>\n            <td uiCalendarDay [value]=\"cell.date\"></td>\n          </ng-template>\n        </tbody>\n      </table>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/calendar\"\n</script>\n\n<ui-calendar default-value=\"2026-10-16\">\n  <ui-calendar-previous><button>‹</button></ui-calendar-previous>\n  <ui-calendar-heading></ui-calendar-heading>\n  <ui-calendar-next><button>›</button></ui-calendar-next>\n  <ui-calendar-grid>\n    <ui-calendar-weekdays>\n      <template><ui-calendar-weekday></ui-calendar-weekday></template>\n    </ui-calendar-weekdays>\n    <ui-calendar-weeks>\n      <template><ui-calendar-day></ui-calendar-day></template>\n    </ui-calendar-weeks>\n  </ui-calendar-grid>\n</ui-calendar>"
+    }
+  },
+  "carousel": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  Carousel,\n  CarouselViewport,\n  CarouselContent,\n  CarouselItem,\n  CarouselPrevious,\n  CarouselNext,\n} from \"@ui-sdk/react/carousel\"\n\nfunction FeaturedSlides() {\n  return (\n    <Carousel aria-label=\"Featured\">\n      <CarouselViewport>\n        <CarouselContent>\n          <CarouselItem>First slide</CarouselItem>\n          <CarouselItem>Second slide</CarouselItem>\n        </CarouselContent>\n      </CarouselViewport>\n      <CarouselPrevious>Previous</CarouselPrevious>\n      <CarouselNext>Next</CarouselNext>\n    </Carousel>\n  )\n}\n\nexport { FeaturedSlides }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Carousel,\n  CarouselViewport,\n  CarouselContent,\n  CarouselItem,\n  CarouselPrevious,\n  CarouselNext,\n} from \"@ui-sdk/vue/carousel\"\n</script>\n\n<template>\n  <Carousel aria-label=\"Featured\">\n    <CarouselViewport>\n      <CarouselContent>\n        <CarouselItem>First slide</CarouselItem>\n        <CarouselItem>Second slide</CarouselItem>\n      </CarouselContent>\n    </CarouselViewport>\n    <CarouselPrevious>Previous</CarouselPrevious>\n    <CarouselNext>Next</CarouselNext>\n  </Carousel>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Carousel,\n    CarouselViewport,\n    CarouselContent,\n    CarouselItem,\n    CarouselPrevious,\n    CarouselNext,\n  } from \"@ui-sdk/svelte/carousel\"\n</script>\n\n<Carousel aria-label=\"Featured\">\n  <CarouselViewport>\n    <CarouselContent>\n      <CarouselItem>First slide</CarouselItem>\n      <CarouselItem>Second slide</CarouselItem>\n    </CarouselContent>\n  </CarouselViewport>\n  <CarouselPrevious>Previous</CarouselPrevious>\n  <CarouselNext>Next</CarouselNext>\n</Carousel>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Carousel,\n  CarouselViewport,\n  CarouselContent,\n  CarouselItem,\n  CarouselPrevious,\n  CarouselNext,\n} from \"@ui-sdk/solid/carousel\"\n\nfunction FeaturedSlides() {\n  return (\n    <Carousel aria-label=\"Featured\">\n      <CarouselViewport>\n        <CarouselContent>\n          <CarouselItem>First slide</CarouselItem>\n          <CarouselItem>Second slide</CarouselItem>\n        </CarouselContent>\n      </CarouselViewport>\n      <CarouselPrevious>Previous</CarouselPrevious>\n      <CarouselNext>Next</CarouselNext>\n    </Carousel>\n  )\n}\n\nexport { FeaturedSlides }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Carousel,\n  CarouselViewport,\n  CarouselContent,\n  CarouselItem,\n  CarouselPrevious,\n  CarouselNext,\n} from \"@ui-sdk/angular/carousel\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Carousel,\n    CarouselContent,\n    CarouselItem,\n    CarouselNext,\n    CarouselPrevious,\n    CarouselViewport,\n  ],\n  template: `\n    <div uiCarousel aria-label=\"Featured\">\n      <div *uiCarouselViewport>\n        <div *uiCarouselContent>\n          <div uiCarouselItem>First slide</div>\n          <div uiCarouselItem>Second slide</div>\n        </div>\n      </div>\n      <button uiCarouselPrevious>Previous</button>\n      <button uiCarouselNext>Next</button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/carousel\"\n</script>\n\n<ui-carousel aria-label=\"Featured\">\n  <ui-carousel-viewport>\n    <ui-carousel-content>\n      <ui-carousel-item>First slide</ui-carousel-item>\n      <ui-carousel-item>Second slide</ui-carousel-item>\n    </ui-carousel-content>\n  </ui-carousel-viewport>\n  <ui-carousel-previous><button>Previous</button></ui-carousel-previous>\n  <ui-carousel-next><button>Next</button></ui-carousel-next>\n</ui-carousel>"
+    }
+  },
+  "checkbox": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Checkbox, CheckboxIndicator } from \"@ui-sdk/react/checkbox\"\n\nfunction Example() {\n  return (\n    <label>\n      <Checkbox>\n        <CheckboxIndicator aria-hidden=\"true\">✓</CheckboxIndicator>\n      </Checkbox>\n      Accept terms and conditions\n    </label>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Checkbox, CheckboxIndicator } from \"@ui-sdk/vue/checkbox\"\n</script>\n\n<template>\n  <label>\n    <Checkbox>\n      <CheckboxIndicator aria-hidden=\"true\">✓</CheckboxIndicator>\n    </Checkbox>\n    Accept terms and conditions\n  </label>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Checkbox, CheckboxIndicator } from \"@ui-sdk/svelte/checkbox\"\n</script>\n\n<label>\n  <Checkbox>\n    <CheckboxIndicator aria-hidden=\"true\">✓</CheckboxIndicator>\n  </Checkbox>\n  Accept terms and conditions\n</label>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Checkbox, CheckboxIndicator } from \"@ui-sdk/solid/checkbox\"\n\nfunction Example() {\n  return (\n    <label>\n      <Checkbox>\n        <CheckboxIndicator aria-hidden=\"true\">✓</CheckboxIndicator>\n      </Checkbox>\n      Accept terms and conditions\n    </label>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Checkbox, CheckboxIndicator } from \"@ui-sdk/angular/checkbox\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Checkbox, CheckboxIndicator],\n  template: `\n    <label>\n      <button uiCheckbox>\n        <span uiCheckboxIndicator aria-hidden=\"true\">✓</span>\n      </button>\n      Accept terms and conditions\n    </label>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/checkbox\"\n</script>\n\n<label>\n  <ui-checkbox>\n    <ui-checkbox-indicator aria-hidden=\"true\">✓</ui-checkbox-indicator>\n  </ui-checkbox>\n  Accept terms and conditions\n</label>"
+    }
+  },
+  "collapsible": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Collapsible,\n  CollapsiblePanel,\n  CollapsibleTrigger,\n} from \"@ui-sdk/react/collapsible\"\n\nfunction Example() {\n  return (\n    <Collapsible>\n      <CollapsibleTrigger>Order details</CollapsibleTrigger>\n      <CollapsiblePanel>2 × Linen shirt</CollapsiblePanel>\n    </Collapsible>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Collapsible,\n  CollapsiblePanel,\n  CollapsibleTrigger,\n} from \"@ui-sdk/vue/collapsible\"\n</script>\n\n<template>\n  <Collapsible>\n    <CollapsibleTrigger>Order details</CollapsibleTrigger>\n    <CollapsiblePanel>2 × Linen shirt</CollapsiblePanel>\n  </Collapsible>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Collapsible,\n    CollapsiblePanel,\n    CollapsibleTrigger,\n  } from \"@ui-sdk/svelte/collapsible\"\n</script>\n\n<Collapsible>\n  <CollapsibleTrigger>Order details</CollapsibleTrigger>\n  <CollapsiblePanel>2 × Linen shirt</CollapsiblePanel>\n</Collapsible>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Collapsible,\n  CollapsiblePanel,\n  CollapsibleTrigger,\n} from \"@ui-sdk/solid/collapsible\"\n\nfunction Example() {\n  return (\n    <Collapsible>\n      <CollapsibleTrigger>Order details</CollapsibleTrigger>\n      <CollapsiblePanel>2 × Linen shirt</CollapsiblePanel>\n    </Collapsible>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Collapsible,\n  CollapsiblePanel,\n  CollapsibleTrigger,\n} from \"@ui-sdk/angular/collapsible\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Collapsible, CollapsiblePanel, CollapsibleTrigger],\n  template: `\n    <div uiCollapsible>\n      <button uiCollapsibleTrigger>Order details</button>\n      <div uiCollapsiblePanel>2 × Linen shirt</div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/collapsible\"\n</script>\n\n<ui-collapsible>\n  <ui-collapsible-trigger\n    ><button>Order details</button></ui-collapsible-trigger\n  >\n  <ui-collapsible-panel hidden>2 × Linen shirt</ui-collapsible-panel>\n</ui-collapsible>"
+    }
+  },
+  "color-picker": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  ColorPicker,\n  ColorPickerArea,\n  ColorPickerAreaThumb,\n  ColorPickerInput,\n  ColorPickerSlider,\n  ColorPickerSliderThumb,\n} from \"@ui-sdk/react/color-picker\"\n\nfunction BrandColor() {\n  return (\n    <ColorPicker aria-label=\"Brand color\" defaultValue=\"#0ea5e9\">\n      <ColorPickerArea>\n        <ColorPickerAreaThumb />\n      </ColorPickerArea>\n      <ColorPickerSlider channel=\"hue\">\n        <ColorPickerSliderThumb />\n      </ColorPickerSlider>\n      <ColorPickerInput aria-label=\"Hex\" />\n    </ColorPicker>\n  )\n}\n\nexport { BrandColor }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  ColorPicker,\n  ColorPickerArea,\n  ColorPickerAreaThumb,\n  ColorPickerInput,\n  ColorPickerSlider,\n  ColorPickerSliderThumb,\n} from \"@ui-sdk/vue/color-picker\"\n</script>\n\n<template>\n  <ColorPicker aria-label=\"Brand color\" default-value=\"#0ea5e9\">\n    <ColorPickerArea>\n      <ColorPickerAreaThumb />\n    </ColorPickerArea>\n    <ColorPickerSlider channel=\"hue\">\n      <ColorPickerSliderThumb />\n    </ColorPickerSlider>\n    <ColorPickerInput aria-label=\"Hex\" />\n  </ColorPicker>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    ColorPicker,\n    ColorPickerArea,\n    ColorPickerAreaThumb,\n    ColorPickerInput,\n    ColorPickerSlider,\n    ColorPickerSliderThumb,\n  } from \"@ui-sdk/svelte/color-picker\"\n</script>\n\n<ColorPicker aria-label=\"Brand color\" defaultValue=\"#0ea5e9\">\n  <ColorPickerArea>\n    <ColorPickerAreaThumb />\n  </ColorPickerArea>\n  <ColorPickerSlider channel=\"hue\">\n    <ColorPickerSliderThumb />\n  </ColorPickerSlider>\n  <ColorPickerInput aria-label=\"Hex\" />\n</ColorPicker>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  ColorPicker,\n  ColorPickerArea,\n  ColorPickerAreaThumb,\n  ColorPickerInput,\n  ColorPickerSlider,\n  ColorPickerSliderThumb,\n} from \"@ui-sdk/solid/color-picker\"\n\nfunction BrandColor() {\n  return (\n    <ColorPicker aria-label=\"Brand color\" defaultValue=\"#0ea5e9\">\n      <ColorPickerArea>\n        <ColorPickerAreaThumb />\n      </ColorPickerArea>\n      <ColorPickerSlider channel=\"hue\">\n        <ColorPickerSliderThumb />\n      </ColorPickerSlider>\n      <ColorPickerInput aria-label=\"Hex\" />\n    </ColorPicker>\n  )\n}\n\nexport { BrandColor }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  ColorPicker,\n  ColorPickerArea,\n  ColorPickerAreaThumb,\n  ColorPickerInput,\n  ColorPickerSlider,\n  ColorPickerSliderThumb,\n} from \"@ui-sdk/angular/color-picker\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    ColorPicker,\n    ColorPickerArea,\n    ColorPickerAreaThumb,\n    ColorPickerInput,\n    ColorPickerSlider,\n    ColorPickerSliderThumb,\n  ],\n  template: `\n    <div uiColorPicker aria-label=\"Brand color\" defaultValue=\"#0ea5e9\">\n      <div uiColorPickerArea>\n        <div uiColorPickerAreaThumb></div>\n      </div>\n      <div uiColorPickerSlider channel=\"hue\">\n        <div uiColorPickerSliderThumb></div>\n      </div>\n      <input uiColorPickerInput aria-label=\"Hex\" />\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/color-picker\"\n</script>\n\n<ui-color-picker aria-label=\"Brand color\" default-value=\"#0ea5e9\">\n  <ui-color-picker-area>\n    <ui-color-picker-area-thumb></ui-color-picker-area-thumb>\n  </ui-color-picker-area>\n  <ui-color-picker-slider channel=\"hue\">\n    <ui-color-picker-slider-thumb></ui-color-picker-slider-thumb>\n  </ui-color-picker-slider>\n  <ui-color-picker-input>\n    <input aria-label=\"Hex\" />\n  </ui-color-picker-input>\n</ui-color-picker>"
+    }
+  },
+  "combobox": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Combobox,\n  ComboboxContent,\n  ComboboxInput,\n  ComboboxItem,\n  ComboboxLabel,\n  ComboboxList,\n} from \"@ui-sdk/react/combobox\"\n\nfunction Example() {\n  return (\n    <Combobox>\n      <ComboboxLabel>Fruit</ComboboxLabel>\n      <ComboboxInput placeholder=\"Search fruits…\" />\n      <ComboboxContent>\n        <ComboboxList>\n          <ComboboxItem value=\"apple\">Apple</ComboboxItem>\n          <ComboboxItem value=\"banana\">Banana</ComboboxItem>\n        </ComboboxList>\n      </ComboboxContent>\n    </Combobox>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Combobox,\n  ComboboxContent,\n  ComboboxInput,\n  ComboboxItem,\n  ComboboxLabel,\n  ComboboxList,\n} from \"@ui-sdk/vue/combobox\"\n</script>\n\n<template>\n  <Combobox>\n    <ComboboxLabel>Fruit</ComboboxLabel>\n    <ComboboxInput placeholder=\"Search fruits…\" />\n    <ComboboxContent>\n      <ComboboxList>\n        <ComboboxItem value=\"apple\">Apple</ComboboxItem>\n        <ComboboxItem value=\"banana\">Banana</ComboboxItem>\n      </ComboboxList>\n    </ComboboxContent>\n  </Combobox>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Combobox,\n    ComboboxContent,\n    ComboboxInput,\n    ComboboxItem,\n    ComboboxLabel,\n    ComboboxList,\n  } from \"@ui-sdk/svelte/combobox\"\n</script>\n\n<Combobox>\n  <ComboboxLabel>Fruit</ComboboxLabel>\n  <ComboboxInput placeholder=\"Search fruits…\" />\n  <ComboboxContent>\n    <ComboboxList>\n      <ComboboxItem value=\"apple\">Apple</ComboboxItem>\n      <ComboboxItem value=\"banana\">Banana</ComboboxItem>\n    </ComboboxList>\n  </ComboboxContent>\n</Combobox>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Combobox,\n  ComboboxContent,\n  ComboboxInput,\n  ComboboxItem,\n  ComboboxLabel,\n  ComboboxList,\n} from \"@ui-sdk/solid/combobox\"\n\nfunction Example() {\n  return (\n    <Combobox>\n      <ComboboxLabel>Fruit</ComboboxLabel>\n      <ComboboxInput placeholder=\"Search fruits…\" />\n      <ComboboxContent>\n        <ComboboxList>\n          <ComboboxItem value=\"apple\">Apple</ComboboxItem>\n          <ComboboxItem value=\"banana\">Banana</ComboboxItem>\n        </ComboboxList>\n      </ComboboxContent>\n    </Combobox>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Combobox,\n  ComboboxContent,\n  ComboboxInput,\n  ComboboxItem,\n  ComboboxLabel,\n  ComboboxList,\n} from \"@ui-sdk/angular/combobox\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Combobox,\n    ComboboxContent,\n    ComboboxInput,\n    ComboboxItem,\n    ComboboxLabel,\n    ComboboxList,\n  ],\n  template: `\n    <ng-container uiCombobox>\n      <label uiComboboxLabel>Fruit</label>\n      <input uiComboboxInput placeholder=\"Search fruits…\" />\n      <div *uiComboboxContent>\n        <div uiComboboxList>\n          <div uiComboboxItem value=\"apple\">Apple</div>\n          <div uiComboboxItem value=\"banana\">Banana</div>\n        </div>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/combobox\"\n</script>\n\n<ui-combobox>\n  <ui-combobox-label>Fruit</ui-combobox-label>\n  <ui-combobox-input><input placeholder=\"Search fruits…\" /></ui-combobox-input>\n  <ui-combobox-content hidden>\n    <ui-combobox-list>\n      <ui-combobox-item value=\"apple\">Apple</ui-combobox-item>\n      <ui-combobox-item value=\"banana\">Banana</ui-combobox-item>\n    </ui-combobox-list>\n  </ui-combobox-content>\n</ui-combobox>"
+    }
+  },
+  "command": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Command,\n  CommandEmpty,\n  CommandInput,\n  CommandItem,\n  CommandList,\n} from \"@ui-sdk/react/command\"\n\nfunction Example() {\n  return (\n    <Command>\n      <CommandInput aria-label=\"Search commands\" />\n      <CommandEmpty>No commands found.</CommandEmpty>\n      <CommandList>\n        <CommandItem value=\"new-file\">New file</CommandItem>\n        <CommandItem value=\"new-folder\">New folder</CommandItem>\n      </CommandList>\n    </Command>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Command,\n  CommandEmpty,\n  CommandInput,\n  CommandItem,\n  CommandList,\n} from \"@ui-sdk/vue/command\"\n</script>\n\n<template>\n  <Command>\n    <CommandInput aria-label=\"Search commands\" />\n    <CommandEmpty>No commands found.</CommandEmpty>\n    <CommandList>\n      <CommandItem value=\"new-file\">New file</CommandItem>\n      <CommandItem value=\"new-folder\">New folder</CommandItem>\n    </CommandList>\n  </Command>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Command,\n    CommandEmpty,\n    CommandInput,\n    CommandItem,\n    CommandList,\n  } from \"@ui-sdk/svelte/command\"\n</script>\n\n<Command>\n  <CommandInput aria-label=\"Search commands\" />\n  <CommandEmpty>No commands found.</CommandEmpty>\n  <CommandList>\n    <CommandItem value=\"new-file\">New file</CommandItem>\n    <CommandItem value=\"new-folder\">New folder</CommandItem>\n  </CommandList>\n</Command>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Command,\n  CommandEmpty,\n  CommandInput,\n  CommandItem,\n  CommandList,\n} from \"@ui-sdk/solid/command\"\n\nfunction Example() {\n  return (\n    <Command>\n      <CommandInput aria-label=\"Search commands\" />\n      <CommandEmpty>No commands found.</CommandEmpty>\n      <CommandList>\n        <CommandItem value=\"new-file\">New file</CommandItem>\n        <CommandItem value=\"new-folder\">New folder</CommandItem>\n      </CommandList>\n    </Command>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Command,\n  CommandEmpty,\n  CommandInput,\n  CommandItem,\n  CommandList,\n} from \"@ui-sdk/angular/command\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Command, CommandEmpty, CommandInput, CommandItem, CommandList],\n  template: `\n    <div uiCommand>\n      <input uiCommandInput aria-label=\"Search commands\" />\n      <div uiCommandEmpty>No commands found.</div>\n      <div uiCommandList>\n        <div uiCommandItem value=\"new-file\">New file</div>\n        <div uiCommandItem value=\"new-folder\">New folder</div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/command\"\n</script>\n\n<ui-command>\n  <ui-command-input><input aria-label=\"Search commands\" /></ui-command-input>\n  <ui-command-empty>No commands found.</ui-command-empty>\n  <ui-command-list>\n    <ui-command-item value=\"new-file\">New file</ui-command-item>\n    <ui-command-item value=\"new-folder\">New folder</ui-command-item>\n  </ui-command-list>\n</ui-command>"
+    }
+  },
+  "date-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { DateInput } from \"@ui-sdk/react/date-input\"\nimport { Field, FieldLabel } from \"@ui-sdk/react/field\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Start date</FieldLabel>\n      <DateInput defaultValue=\"2026-11-02\" />\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { DateInput } from \"@ui-sdk/vue/date-input\"\nimport { Field, FieldLabel } from \"@ui-sdk/vue/field\"\n</script>\n\n<template>\n  <Field>\n    <FieldLabel>Start date</FieldLabel>\n    <DateInput default-value=\"2026-11-02\" />\n  </Field>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { DateInput } from \"@ui-sdk/svelte/date-input\"\n  import { Field, FieldLabel } from \"@ui-sdk/svelte/field\"\n</script>\n\n<Field>\n  <FieldLabel>Start date</FieldLabel>\n  <DateInput defaultValue=\"2026-11-02\" />\n</Field>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { DateInput } from \"@ui-sdk/solid/date-input\"\nimport { Field, FieldLabel } from \"@ui-sdk/solid/field\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Start date</FieldLabel>\n      <DateInput defaultValue=\"2026-11-02\" />\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { DateInput } from \"@ui-sdk/angular/date-input\"\nimport { Field, FieldLabel } from \"@ui-sdk/angular/field\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [DateInput, Field, FieldLabel],\n  template: `\n    <div uiField>\n      <label uiFieldLabel>Start date</label>\n      <div uiDateInput defaultValue=\"2026-11-02\"></div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/date-input\"\n  import \"@ui-sdk/web/field\"\n</script>\n\n<ui-field>\n  <ui-field-label>Start date</ui-field-label>\n  <ui-date-input default-value=\"2026-11-02\"></ui-date-input>\n</ui-field>"
+    }
+  },
+  "date-picker": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  DatePicker,\n  DatePickerContent,\n  DatePickerHint,\n  DatePickerInput,\n  DatePickerTrigger,\n} from \"@ui-sdk/react/date-picker\"\n\nfunction Example() {\n  return (\n    <DatePicker defaultValue=\"2026-10-16\">\n      <DatePickerInput aria-label=\"Due date\" />\n      <DatePickerTrigger>Choose date</DatePickerTrigger>\n      <DatePickerHint />\n      <DatePickerContent />\n    </DatePicker>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  DatePicker,\n  DatePickerContent,\n  DatePickerHint,\n  DatePickerInput,\n  DatePickerTrigger,\n} from \"@ui-sdk/vue/date-picker\"\n</script>\n\n<template>\n  <DatePicker default-value=\"2026-10-16\">\n    <DatePickerInput aria-label=\"Due date\" />\n    <DatePickerTrigger>Choose date</DatePickerTrigger>\n    <DatePickerHint />\n    <DatePickerContent />\n  </DatePicker>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    DatePicker,\n    DatePickerContent,\n    DatePickerHint,\n    DatePickerInput,\n    DatePickerTrigger,\n  } from \"@ui-sdk/svelte/date-picker\"\n</script>\n\n<DatePicker defaultValue=\"2026-10-16\">\n  <DatePickerInput aria-label=\"Due date\" />\n  <DatePickerTrigger>Choose date</DatePickerTrigger>\n  <DatePickerHint />\n  <DatePickerContent />\n</DatePicker>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  DatePicker,\n  DatePickerContent,\n  DatePickerHint,\n  DatePickerInput,\n  DatePickerTrigger,\n} from \"@ui-sdk/solid/date-picker\"\n\nfunction Example() {\n  return (\n    <DatePicker defaultValue=\"2026-10-16\">\n      <DatePickerInput aria-label=\"Due date\" />\n      <DatePickerTrigger>Choose date</DatePickerTrigger>\n      <DatePickerHint />\n      <DatePickerContent />\n    </DatePicker>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  DatePicker,\n  DatePickerContent,\n  DatePickerHint,\n  DatePickerInput,\n  DatePickerTrigger,\n} from \"@ui-sdk/angular/date-picker\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    DatePicker,\n    DatePickerContent,\n    DatePickerHint,\n    DatePickerInput,\n    DatePickerTrigger,\n  ],\n  template: `\n    <div uiDatePicker defaultValue=\"2026-10-16\">\n      <input uiDatePickerInput aria-label=\"Due date\" />\n      <button uiDatePickerTrigger>Choose date</button>\n      <span uiDatePickerHint></span>\n      <div *uiDatePickerContent></div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/date-picker\"\n</script>\n\n<ui-date-picker default-value=\"2026-10-16\">\n  <ui-date-picker-input><input aria-label=\"Due date\" /></ui-date-picker-input>\n  <ui-date-picker-trigger><button>Choose date</button></ui-date-picker-trigger>\n  <ui-date-picker-hint></ui-date-picker-hint>\n  <ui-date-picker-content hidden></ui-date-picker-content>\n</ui-date-picker>"
+    }
+  },
+  "dialog": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Dialog,\n  DialogBackdrop,\n  DialogClose,\n  DialogContent,\n  DialogDescription,\n  DialogTitle,\n  DialogTrigger,\n} from \"@ui-sdk/react/dialog\"\n\nfunction Example() {\n  return (\n    <Dialog>\n      <DialogTrigger>Open</DialogTrigger>\n      <DialogBackdrop />\n      <DialogContent>\n        <DialogTitle>Project details</DialogTitle>\n        <DialogDescription>\n          Review the details before continuing.\n        </DialogDescription>\n        <DialogClose>Close</DialogClose>\n      </DialogContent>\n    </Dialog>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Dialog,\n  DialogBackdrop,\n  DialogClose,\n  DialogContent,\n  DialogDescription,\n  DialogTitle,\n  DialogTrigger,\n} from \"@ui-sdk/vue/dialog\"\n</script>\n\n<template>\n  <Dialog>\n    <DialogTrigger>Open</DialogTrigger>\n    <DialogBackdrop />\n    <DialogContent>\n      <DialogTitle>Project details</DialogTitle>\n      <DialogDescription\n        >Review the details before continuing.</DialogDescription\n      >\n      <DialogClose>Close</DialogClose>\n    </DialogContent>\n  </Dialog>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Dialog,\n    DialogBackdrop,\n    DialogClose,\n    DialogContent,\n    DialogDescription,\n    DialogTitle,\n    DialogTrigger,\n  } from \"@ui-sdk/svelte/dialog\"\n</script>\n\n<Dialog>\n  <DialogTrigger>Open</DialogTrigger>\n  <DialogBackdrop />\n  <DialogContent>\n    <DialogTitle>Project details</DialogTitle>\n    <DialogDescription>Review the details before continuing.</DialogDescription>\n    <DialogClose>Close</DialogClose>\n  </DialogContent>\n</Dialog>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Dialog,\n  DialogBackdrop,\n  DialogClose,\n  DialogContent,\n  DialogDescription,\n  DialogTitle,\n  DialogTrigger,\n} from \"@ui-sdk/solid/dialog\"\n\nfunction Example() {\n  return (\n    <Dialog>\n      <DialogTrigger>Open</DialogTrigger>\n      <DialogBackdrop />\n      <DialogContent>\n        <DialogTitle>Project details</DialogTitle>\n        <DialogDescription>\n          Review the details before continuing.\n        </DialogDescription>\n        <DialogClose>Close</DialogClose>\n      </DialogContent>\n    </Dialog>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Dialog,\n  DialogBackdrop,\n  DialogClose,\n  DialogContent,\n  DialogDescription,\n  DialogTitle,\n  DialogTrigger,\n} from \"@ui-sdk/angular/dialog\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Dialog,\n    DialogBackdrop,\n    DialogClose,\n    DialogContent,\n    DialogDescription,\n    DialogTitle,\n    DialogTrigger,\n  ],\n  template: `\n    <ng-container uiDialog>\n      <button uiDialogTrigger>Open</button>\n      <div *uiDialogBackdrop></div>\n      <div *uiDialogContent>\n        <h2 uiDialogTitle>Project details</h2>\n        <p uiDialogDescription>Review the details before continuing.</p>\n        <button uiDialogClose>Close</button>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/dialog\"\n</script>\n\n<ui-dialog>\n  <ui-dialog-trigger><button>Open</button></ui-dialog-trigger>\n  <ui-dialog-backdrop hidden></ui-dialog-backdrop>\n  <ui-dialog-content hidden>\n    <ui-dialog-title>Project details</ui-dialog-title>\n    <ui-dialog-description\n      >Review the details before continuing.</ui-dialog-description\n    >\n    <ui-dialog-close><button>Close</button></ui-dialog-close>\n  </ui-dialog-content>\n</ui-dialog>"
+    }
+  },
+  "drawer": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Drawer,\n  DrawerBackdrop,\n  DrawerClose,\n  DrawerContent,\n  DrawerDescription,\n  DrawerTitle,\n  DrawerTrigger,\n} from \"@ui-sdk/react/drawer\"\n\nfunction Example() {\n  return (\n    <Drawer>\n      <DrawerTrigger>Filters</DrawerTrigger>\n      <DrawerBackdrop />\n      <DrawerContent>\n        <DrawerTitle>Filters</DrawerTitle>\n        <DrawerDescription>Narrow down the results.</DrawerDescription>\n        <DrawerClose>Done</DrawerClose>\n      </DrawerContent>\n    </Drawer>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Drawer,\n  DrawerBackdrop,\n  DrawerClose,\n  DrawerContent,\n  DrawerDescription,\n  DrawerTitle,\n  DrawerTrigger,\n} from \"@ui-sdk/vue/drawer\"\n</script>\n\n<template>\n  <Drawer>\n    <DrawerTrigger>Filters</DrawerTrigger>\n    <DrawerBackdrop />\n    <DrawerContent>\n      <DrawerTitle>Filters</DrawerTitle>\n      <DrawerDescription>Narrow down the results.</DrawerDescription>\n      <DrawerClose>Done</DrawerClose>\n    </DrawerContent>\n  </Drawer>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Drawer,\n    DrawerBackdrop,\n    DrawerClose,\n    DrawerContent,\n    DrawerDescription,\n    DrawerTitle,\n    DrawerTrigger,\n  } from \"@ui-sdk/svelte/drawer\"\n</script>\n\n<Drawer>\n  <DrawerTrigger>Filters</DrawerTrigger>\n  <DrawerBackdrop />\n  <DrawerContent>\n    <DrawerTitle>Filters</DrawerTitle>\n    <DrawerDescription>Narrow down the results.</DrawerDescription>\n    <DrawerClose>Done</DrawerClose>\n  </DrawerContent>\n</Drawer>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Drawer,\n  DrawerBackdrop,\n  DrawerClose,\n  DrawerContent,\n  DrawerDescription,\n  DrawerTitle,\n  DrawerTrigger,\n} from \"@ui-sdk/solid/drawer\"\n\nfunction Example() {\n  return (\n    <Drawer>\n      <DrawerTrigger>Filters</DrawerTrigger>\n      <DrawerBackdrop />\n      <DrawerContent>\n        <DrawerTitle>Filters</DrawerTitle>\n        <DrawerDescription>Narrow down the results.</DrawerDescription>\n        <DrawerClose>Done</DrawerClose>\n      </DrawerContent>\n    </Drawer>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Drawer,\n  DrawerBackdrop,\n  DrawerClose,\n  DrawerContent,\n  DrawerDescription,\n  DrawerTitle,\n  DrawerTrigger,\n} from \"@ui-sdk/angular/drawer\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Drawer,\n    DrawerBackdrop,\n    DrawerClose,\n    DrawerContent,\n    DrawerDescription,\n    DrawerTitle,\n    DrawerTrigger,\n  ],\n  template: `\n    <ng-container uiDrawer>\n      <button uiDrawerTrigger>Filters</button>\n      <div *uiDrawerBackdrop></div>\n      <div *uiDrawerContent>\n        <h2 uiDrawerTitle>Filters</h2>\n        <p uiDrawerDescription>Narrow down the results.</p>\n        <button uiDrawerClose>Done</button>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/drawer\"\n</script>\n\n<ui-drawer>\n  <ui-drawer-trigger><button>Filters</button></ui-drawer-trigger>\n  <ui-drawer-backdrop hidden></ui-drawer-backdrop>\n  <ui-drawer-content hidden>\n    <ui-drawer-title>Filters</ui-drawer-title>\n    <ui-drawer-description>Narrow down the results.</ui-drawer-description>\n    <ui-drawer-close><button>Done</button></ui-drawer-close>\n  </ui-drawer-content>\n</ui-drawer>"
+    }
+  },
+  "field": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Field,\n  FieldDescription,\n  FieldError,\n  FieldLabel,\n} from \"@ui-sdk/react/field\"\nimport { Input } from \"@ui-sdk/react/input\"\n\nfunction UsernameField() {\n  return (\n    <Field name=\"username\">\n      <FieldLabel>Username</FieldLabel>\n      <Input autoComplete=\"username\" required />\n      <FieldDescription>This is your public name.</FieldDescription>\n      <FieldError />\n    </Field>\n  )\n}\n\nexport { UsernameField }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Field,\n  FieldDescription,\n  FieldError,\n  FieldLabel,\n} from \"@ui-sdk/vue/field\"\nimport { Input } from \"@ui-sdk/vue/input\"\n</script>\n\n<template>\n  <Field name=\"username\">\n    <FieldLabel>Username</FieldLabel>\n    <Input autocomplete=\"username\" required />\n    <FieldDescription>This is your public name.</FieldDescription>\n    <FieldError />\n  </Field>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Field,\n    FieldDescription,\n    FieldError,\n    FieldLabel,\n  } from \"@ui-sdk/svelte/field\"\n  import { Input } from \"@ui-sdk/svelte/input\"\n</script>\n\n<Field name=\"username\">\n  <FieldLabel>Username</FieldLabel>\n  <Input autocomplete=\"username\" required />\n  <FieldDescription>This is your public name.</FieldDescription>\n  <FieldError />\n</Field>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Field,\n  FieldDescription,\n  FieldError,\n  FieldLabel,\n} from \"@ui-sdk/solid/field\"\nimport { Input } from \"@ui-sdk/solid/input\"\n\nfunction UsernameField() {\n  return (\n    <Field name=\"username\">\n      <FieldLabel>Username</FieldLabel>\n      <Input autocomplete=\"username\" required />\n      <FieldDescription>This is your public name.</FieldDescription>\n      <FieldError />\n    </Field>\n  )\n}\n\nexport { UsernameField }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Field,\n  FieldDescription,\n  FieldError,\n  FieldLabel,\n} from \"@ui-sdk/angular/field\"\nimport { Input } from \"@ui-sdk/angular/input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Field, FieldDescription, FieldError, FieldLabel, Input],\n  template: `\n    <div uiField name=\"username\">\n      <label uiFieldLabel>Username</label>\n      <input uiInput autocomplete=\"username\" required />\n      <p uiFieldDescription>This is your public name.</p>\n      <div *uiFieldError></div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/field\"\n  import \"@ui-sdk/web/input\"\n</script>\n\n<ui-field name=\"username\">\n  <ui-field-label>Username</ui-field-label>\n  <ui-input>\n    <input autocomplete=\"username\" required />\n  </ui-input>\n  <ui-field-description>This is your public name.</ui-field-description>\n  <ui-field-error></ui-field-error>\n</ui-field>"
+    }
+  },
+  "file-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  FileInput,\n  FileInputDropzone,\n  FileInputItem,\n  FileInputItemRemove,\n  FileInputList,\n  FileInputTrigger,\n  formatFileSize,\n} from \"@ui-sdk/react/file-input\"\nimport { XIcon } from \"lucide-react\"\n\nfunction Example() {\n  return (\n    <FileInput name=\"attachments\" multiple>\n      <FileInputDropzone>\n        <p>Drag and drop files here</p>\n        <FileInputTrigger>Browse Files</FileInputTrigger>\n      </FileInputDropzone>\n      <FileInputList aria-label=\"Files\">\n        <FileInputItem>\n          {({ file }) => (\n            <>\n              <span>{file.name}</span>\n              <span>{formatFileSize(file.size)}</span>\n              <FileInputItemRemove>\n                <XIcon aria-hidden=\"true\" />\n              </FileInputItemRemove>\n            </>\n          )}\n        </FileInputItem>\n      </FileInputList>\n    </FileInput>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { XIcon } from \"@lucide/vue\"\nimport {\n  FileInput,\n  FileInputDropzone,\n  FileInputItem,\n  FileInputItemRemove,\n  FileInputList,\n  FileInputTrigger,\n  formatFileSize,\n} from \"@ui-sdk/vue/file-input\"\n</script>\n\n<template>\n  <FileInput name=\"attachments\" multiple>\n    <FileInputDropzone>\n      <p>Drag and drop files here</p>\n      <FileInputTrigger>Browse Files</FileInputTrigger>\n    </FileInputDropzone>\n    <FileInputList aria-label=\"Files\">\n      <FileInputItem v-slot=\"{ state }\">\n        <span>{{ state.file.name }}</span>\n        <span>{{ formatFileSize(state.file.size) }}</span>\n        <FileInputItemRemove>\n          <XIcon aria-hidden=\"true\" />\n        </FileInputItemRemove>\n      </FileInputItem>\n    </FileInputList>\n  </FileInput>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { XIcon } from \"@lucide/svelte\"\n  import {\n    FileInput,\n    FileInputDropzone,\n    FileInputItem,\n    FileInputItemRemove,\n    FileInputList,\n    FileInputTrigger,\n    formatFileSize,\n  } from \"@ui-sdk/svelte/file-input\"\n</script>\n\n<FileInput name=\"attachments\" multiple>\n  <FileInputDropzone>\n    <p>Drag and drop files here</p>\n    <FileInputTrigger>Browse Files</FileInputTrigger>\n  </FileInputDropzone>\n  <FileInputList aria-label=\"Files\">\n    <FileInputItem>\n      {#snippet children({ file })}\n        <span>{file.name}</span>\n        <span>{formatFileSize(file.size)}</span>\n        <FileInputItemRemove>\n          <XIcon aria-hidden=\"true\" />\n        </FileInputItemRemove>\n      {/snippet}\n    </FileInputItem>\n  </FileInputList>\n</FileInput>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  FileInput,\n  FileInputDropzone,\n  FileInputItem,\n  FileInputItemRemove,\n  FileInputList,\n  FileInputTrigger,\n  formatFileSize,\n} from \"@ui-sdk/solid/file-input\"\n\nfunction Example() {\n  return (\n    <FileInput name=\"attachments\" multiple>\n      <FileInputDropzone>\n        <p>Drag and drop files here</p>\n        <FileInputTrigger>Browse Files</FileInputTrigger>\n      </FileInputDropzone>\n      <FileInputList aria-label=\"Files\">\n        <FileInputItem>\n          {({ file }) => (\n            <>\n              <span>{file.name}</span>\n              <span>{formatFileSize(file.size)}</span>\n              <FileInputItemRemove>\n                <svg aria-hidden=\"true\">…</svg>\n              </FileInputItemRemove>\n            </>\n          )}\n        </FileInputItem>\n      </FileInputList>\n    </FileInput>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { LucideX } from \"@lucide/angular\"\nimport {\n  FileInput,\n  FileInputDropzone,\n  FileInputItem,\n  FileInputItemRemove,\n  FileInputList,\n  FileInputTrigger,\n  formatFileSize,\n} from \"@ui-sdk/angular/file-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    FileInput,\n    FileInputDropzone,\n    FileInputItem,\n    FileInputItemRemove,\n    FileInputList,\n    FileInputTrigger,\n    LucideX,\n  ],\n  template: `\n    <div uiFileInput name=\"attachments\" multiple>\n      <div uiFileInputDropzone>\n        <p>Drag and drop files here</p>\n        <button uiFileInputTrigger>Browse Files</button>\n      </div>\n      <div uiFileInputList #list=\"uiFileInputList\" aria-label=\"Files\">\n        @for (file of list.state().value; track file) {\n          <div uiFileInputItem [file]=\"file\">\n            <span>{{ file.name }}</span>\n            <span>{{ formatFileSize(file.size) }}</span>\n            <button uiFileInputItemRemove>\n              <svg lucideX></svg>\n            </button>\n          </div>\n        }\n      </div>\n    </div>\n  `,\n})\nclass Example {\n  readonly formatFileSize = formatFileSize\n}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/file-input\"\n</script>\n\n<ui-file-input name=\"attachments\" multiple>\n  <ui-file-input-dropzone>\n    <p>Drag and drop files here</p>\n    <ui-file-input-trigger><button>Browse Files</button></ui-file-input-trigger>\n  </ui-file-input-dropzone>\n  <ui-file-input-list aria-label=\"Files\">\n    <template>\n      <ui-file-input-item>\n        <span data-file=\"name\"></span>\n        <span data-file=\"size\"></span>\n        <ui-file-input-item-remove>\n          <button type=\"button\"><svg aria-hidden=\"true\">…</svg></button>\n        </ui-file-input-item-remove>\n      </ui-file-input-item>\n    </template>\n  </ui-file-input-list>\n</ui-file-input>"
+    }
+  },
+  "hover-card": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  HoverCard,\n  HoverCardContent,\n  HoverCardTrigger,\n} from \"@ui-sdk/react/hover-card\"\n\nfunction Example() {\n  return (\n    <HoverCard>\n      <HoverCardTrigger href=\"/people/hollis\">@hollis</HoverCardTrigger>\n      <HoverCardContent>\n        <p>Hollis Grant</p>\n        <p>Design engineer on the payments team.</p>\n      </HoverCardContent>\n    </HoverCard>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  HoverCard,\n  HoverCardContent,\n  HoverCardTrigger,\n} from \"@ui-sdk/vue/hover-card\"\n</script>\n\n<template>\n  <HoverCard>\n    <HoverCardTrigger href=\"/people/hollis\">@hollis</HoverCardTrigger>\n    <HoverCardContent>\n      <p>Hollis Grant</p>\n      <p>Design engineer on the payments team.</p>\n    </HoverCardContent>\n  </HoverCard>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    HoverCard,\n    HoverCardContent,\n    HoverCardTrigger,\n  } from \"@ui-sdk/svelte/hover-card\"\n</script>\n\n<HoverCard>\n  <HoverCardTrigger href=\"/people/hollis\">@hollis</HoverCardTrigger>\n  <HoverCardContent>\n    <p>Hollis Grant</p>\n    <p>Design engineer on the payments team.</p>\n  </HoverCardContent>\n</HoverCard>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  HoverCard,\n  HoverCardContent,\n  HoverCardTrigger,\n} from \"@ui-sdk/solid/hover-card\"\n\nfunction Example() {\n  return (\n    <HoverCard>\n      <HoverCardTrigger href=\"/people/hollis\">@hollis</HoverCardTrigger>\n      <HoverCardContent>\n        <p>Hollis Grant</p>\n        <p>Design engineer on the payments team.</p>\n      </HoverCardContent>\n    </HoverCard>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  HoverCard,\n  HoverCardContent,\n  HoverCardTrigger,\n} from \"@ui-sdk/angular/hover-card\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [HoverCard, HoverCardContent, HoverCardTrigger],\n  template: `\n    <ng-container uiHoverCard>\n      <a uiHoverCardTrigger href=\"/people/hollis\">@hollis</a>\n      <div *uiHoverCardContent>\n        <p>Hollis Grant</p>\n        <p>Design engineer on the payments team.</p>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/hover-card\"\n</script>\n\n<ui-hover-card>\n  <ui-hover-card-trigger\n    ><a href=\"/people/hollis\">@hollis</a></ui-hover-card-trigger\n  >\n  <ui-hover-card-content hidden>\n    <p>Hollis Grant</p>\n    <p>Design engineer on the payments team.</p>\n  </ui-hover-card-content>\n</ui-hover-card>"
+    }
+  },
+  "image-cropper": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  ImageCropper,\n  ImageCropperHandle,\n  ImageCropperImage,\n  ImageCropperSelection,\n  ImageCropperViewport,\n} from \"@ui-sdk/react/image-cropper\"\n\nfunction CoverPhoto({ src }: { src: string }) {\n  return (\n    <ImageCropper aria-label=\"Cover photo\" src={src} aspectRatio={3}>\n      <ImageCropperViewport>\n        <ImageCropperImage alt=\"Your cover photo\" />\n        <ImageCropperSelection />\n        <ImageCropperHandle position=\"nw\" />\n        <ImageCropperHandle position=\"se\" />\n      </ImageCropperViewport>\n    </ImageCropper>\n  )\n}\n\nexport { CoverPhoto }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  ImageCropper,\n  ImageCropperHandle,\n  ImageCropperImage,\n  ImageCropperSelection,\n  ImageCropperViewport,\n} from \"@ui-sdk/vue/image-cropper\"\n\ndefineProps<{ src: string }>()\n</script>\n\n<template>\n  <ImageCropper aria-label=\"Cover photo\" :src=\"src\" :aspect-ratio=\"3\">\n    <ImageCropperViewport>\n      <ImageCropperImage alt=\"Your cover photo\" />\n      <ImageCropperSelection />\n      <ImageCropperHandle position=\"nw\" />\n      <ImageCropperHandle position=\"se\" />\n    </ImageCropperViewport>\n  </ImageCropper>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    ImageCropper,\n    ImageCropperHandle,\n    ImageCropperImage,\n    ImageCropperSelection,\n    ImageCropperViewport,\n  } from \"@ui-sdk/svelte/image-cropper\"\n\n  interface Props {\n    src: string\n  }\n\n  let { src }: Props = $props()\n</script>\n\n<ImageCropper aria-label=\"Cover photo\" {src} aspectRatio={3}>\n  <ImageCropperViewport>\n    <ImageCropperImage alt=\"Your cover photo\" />\n    <ImageCropperSelection />\n    <ImageCropperHandle position=\"nw\" />\n    <ImageCropperHandle position=\"se\" />\n  </ImageCropperViewport>\n</ImageCropper>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  ImageCropper,\n  ImageCropperHandle,\n  ImageCropperImage,\n  ImageCropperSelection,\n  ImageCropperViewport,\n} from \"@ui-sdk/solid/image-cropper\"\n\nfunction CoverPhoto(props: { src: string }) {\n  return (\n    <ImageCropper aria-label=\"Cover photo\" src={props.src} aspectRatio={3}>\n      <ImageCropperViewport>\n        <ImageCropperImage alt=\"Your cover photo\" />\n        <ImageCropperSelection />\n        <ImageCropperHandle position=\"nw\" />\n        <ImageCropperHandle position=\"se\" />\n      </ImageCropperViewport>\n    </ImageCropper>\n  )\n}\n\nexport { CoverPhoto }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component, input } from \"@angular/core\"\nimport {\n  ImageCropper,\n  ImageCropperHandle,\n  ImageCropperImage,\n  ImageCropperSelection,\n  ImageCropperViewport,\n} from \"@ui-sdk/angular/image-cropper\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    ImageCropper,\n    ImageCropperHandle,\n    ImageCropperImage,\n    ImageCropperSelection,\n    ImageCropperViewport,\n  ],\n  template: `\n    <div\n      uiImageCropper\n      aria-label=\"Cover photo\"\n      [src]=\"src()\"\n      [aspectRatio]=\"3\"\n    >\n      <div *uiImageCropperViewport>\n        <img uiImageCropperImage alt=\"Your cover photo\" />\n        <div uiImageCropperSelection></div>\n        <div uiImageCropperHandle position=\"nw\"></div>\n        <div uiImageCropperHandle position=\"se\"></div>\n      </div>\n    </div>\n  `,\n})\nclass Example {\n  readonly src = input.required<string>()\n}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/image-cropper\"\n</script>\n\n<ui-image-cropper aria-label=\"Cover photo\" src=\"cover.jpg\" aspect-ratio=\"3\">\n  <ui-image-cropper-viewport>\n    <ui-image-cropper-image>\n      <img alt=\"Your cover photo\" />\n    </ui-image-cropper-image>\n    <ui-image-cropper-selection></ui-image-cropper-selection>\n    <ui-image-cropper-handle position=\"nw\"></ui-image-cropper-handle>\n    <ui-image-cropper-handle position=\"se\"></ui-image-cropper-handle>\n  </ui-image-cropper-viewport>\n</ui-image-cropper>"
+    }
+  },
+  "input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Input, InputClear, InputGroup } from \"@ui-sdk/react/input\"\n\nfunction Example() {\n  return (\n    <InputGroup>\n      <Input type=\"search\" aria-label=\"Search\" />\n      <InputClear aria-label=\"Clear search\" />\n    </InputGroup>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Input, InputClear, InputGroup } from \"@ui-sdk/vue/input\"\n</script>\n\n<template>\n  <InputGroup>\n    <Input type=\"search\" aria-label=\"Search\" />\n    <InputClear aria-label=\"Clear search\" />\n  </InputGroup>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Input, InputClear, InputGroup } from \"@ui-sdk/svelte/input\"\n</script>\n\n<InputGroup>\n  <Input type=\"search\" aria-label=\"Search\" />\n  <InputClear aria-label=\"Clear search\" />\n</InputGroup>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Input, InputClear, InputGroup } from \"@ui-sdk/solid/input\"\n\nfunction Example() {\n  return (\n    <InputGroup>\n      <Input type=\"search\" aria-label=\"Search\" />\n      <InputClear aria-label=\"Clear search\" />\n    </InputGroup>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Input, InputClear, InputGroup } from \"@ui-sdk/angular/input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Input, InputClear, InputGroup],\n  template: `\n    <div uiInputGroup>\n      <input uiInput type=\"search\" aria-label=\"Search\" />\n      <button *uiInputClear aria-label=\"Clear search\"></button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/input\"\n</script>\n\n<ui-input-group>\n  <ui-input><input type=\"search\" aria-label=\"Search\" /></ui-input>\n  <ui-input-clear\n    ><button type=\"button\" aria-label=\"Clear search\"></button\n  ></ui-input-clear>\n</ui-input-group>"
+    }
+  },
+  "label": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Label } from \"@ui-sdk/react/label\"\nimport { Radio, RadioGroup } from \"@ui-sdk/react/radio\"\n\nfunction Plan() {\n  return (\n    <>\n      <Label htmlFor=\"plan\">Plan</Label>\n      <RadioGroup id=\"plan\" defaultValue=\"pro\">\n        <Radio value=\"free\">Free</Radio>\n        <Radio value=\"pro\">Pro</Radio>\n      </RadioGroup>\n    </>\n  )\n}\n\nexport { Plan }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Label } from \"@ui-sdk/vue/label\"\nimport { Radio, RadioGroup } from \"@ui-sdk/vue/radio\"\n</script>\n\n<template>\n  <Label for=\"plan\">Plan</Label>\n  <RadioGroup id=\"plan\" default-value=\"pro\">\n    <Radio value=\"free\">Free</Radio>\n    <Radio value=\"pro\">Pro</Radio>\n  </RadioGroup>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Label } from \"@ui-sdk/svelte/label\"\n  import { Radio, RadioGroup } from \"@ui-sdk/svelte/radio\"\n</script>\n\n<Label for=\"plan\">Plan</Label>\n<RadioGroup id=\"plan\" defaultValue=\"pro\">\n  <Radio value=\"free\">Free</Radio>\n  <Radio value=\"pro\">Pro</Radio>\n</RadioGroup>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Label } from \"@ui-sdk/solid/label\"\nimport { Radio, RadioGroup } from \"@ui-sdk/solid/radio\"\n\nfunction Plan() {\n  return (\n    <>\n      <Label for=\"plan\">Plan</Label>\n      <RadioGroup id=\"plan\" defaultValue=\"pro\">\n        <Radio value=\"free\">Free</Radio>\n        <Radio value=\"pro\">Pro</Radio>\n      </RadioGroup>\n    </>\n  )\n}\n\nexport { Plan }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Label } from \"@ui-sdk/angular/label\"\nimport { Radio, RadioGroup } from \"@ui-sdk/angular/radio\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Label, Radio, RadioGroup],\n  template: `\n    <label uiLabel for=\"plan\">Plan</label>\n    <div uiRadioGroup id=\"plan\" defaultValue=\"pro\">\n      <button uiRadio value=\"free\">Free</button>\n      <button uiRadio value=\"pro\">Pro</button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/label\"\n  import \"@ui-sdk/web/radio\"\n</script>\n\n<ui-label for=\"plan\">Plan</ui-label>\n<ui-radio-group id=\"plan\" default-value=\"pro\">\n  <ui-radio value=\"free\">Free</ui-radio>\n  <ui-radio value=\"pro\">Pro</ui-radio>\n</ui-radio-group>"
+    }
+  },
+  "listbox": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Listbox,\n  ListboxItem,\n  ListboxItemIndicator,\n} from \"@ui-sdk/react/listbox\"\n\nfunction Example() {\n  return (\n    <Listbox aria-label=\"Toppings\" defaultValue=\"basil\">\n      <ListboxItem value=\"basil\">\n        Basil\n        <ListboxItemIndicator>✓</ListboxItemIndicator>\n      </ListboxItem>\n      <ListboxItem value=\"olive\">\n        Olive\n        <ListboxItemIndicator>✓</ListboxItemIndicator>\n      </ListboxItem>\n    </Listbox>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Listbox, ListboxItem, ListboxItemIndicator } from \"@ui-sdk/vue/listbox\"\n</script>\n\n<template>\n  <Listbox aria-label=\"Toppings\" default-value=\"basil\">\n    <ListboxItem value=\"basil\">\n      Basil\n      <ListboxItemIndicator>✓</ListboxItemIndicator>\n    </ListboxItem>\n    <ListboxItem value=\"olive\">\n      Olive\n      <ListboxItemIndicator>✓</ListboxItemIndicator>\n    </ListboxItem>\n  </Listbox>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Listbox,\n    ListboxItem,\n    ListboxItemIndicator,\n  } from \"@ui-sdk/svelte/listbox\"\n</script>\n\n<Listbox aria-label=\"Toppings\" defaultValue=\"basil\">\n  <ListboxItem value=\"basil\">\n    Basil\n    <ListboxItemIndicator>✓</ListboxItemIndicator>\n  </ListboxItem>\n  <ListboxItem value=\"olive\">\n    Olive\n    <ListboxItemIndicator>✓</ListboxItemIndicator>\n  </ListboxItem>\n</Listbox>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Listbox,\n  ListboxItem,\n  ListboxItemIndicator,\n} from \"@ui-sdk/solid/listbox\"\n\nfunction Example() {\n  return (\n    <Listbox aria-label=\"Toppings\" defaultValue=\"basil\">\n      <ListboxItem value=\"basil\">\n        Basil\n        <ListboxItemIndicator>✓</ListboxItemIndicator>\n      </ListboxItem>\n      <ListboxItem value=\"olive\">\n        Olive\n        <ListboxItemIndicator>✓</ListboxItemIndicator>\n      </ListboxItem>\n    </Listbox>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Listbox,\n  ListboxItem,\n  ListboxItemIndicator,\n} from \"@ui-sdk/angular/listbox\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Listbox, ListboxItem, ListboxItemIndicator],\n  template: `\n    <div uiListbox aria-label=\"Toppings\" defaultValue=\"basil\">\n      <div uiListboxItem value=\"basil\">\n        Basil\n        <span *uiListboxItemIndicator>✓</span>\n      </div>\n      <div uiListboxItem value=\"olive\">\n        Olive\n        <span *uiListboxItemIndicator>✓</span>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/listbox\"\n</script>\n\n<ui-listbox aria-label=\"Toppings\" default-value=\"basil\">\n  <ui-listbox-item value=\"basil\">\n    Basil\n    <ui-listbox-item-indicator>✓</ui-listbox-item-indicator>\n  </ui-listbox-item>\n  <ui-listbox-item value=\"olive\">\n    Olive\n    <ui-listbox-item-indicator>✓</ui-listbox-item-indicator>\n  </ui-listbox-item>\n</ui-listbox>"
+    }
+  },
+  "menu": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/react/menu\"\n\nfunction Example() {\n  return (\n    <Menu>\n      <MenuTrigger>Actions</MenuTrigger>\n      <MenuContent>\n        <MenuItem value=\"rename\">Rename</MenuItem>\n        <MenuItem value=\"duplicate\">Duplicate</MenuItem>\n      </MenuContent>\n    </Menu>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/vue/menu\"\n</script>\n\n<template>\n  <Menu>\n    <MenuTrigger>Actions</MenuTrigger>\n    <MenuContent>\n      <MenuItem value=\"rename\">Rename</MenuItem>\n      <MenuItem value=\"duplicate\">Duplicate</MenuItem>\n    </MenuContent>\n  </Menu>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/svelte/menu\"\n</script>\n\n<Menu>\n  <MenuTrigger>Actions</MenuTrigger>\n  <MenuContent>\n    <MenuItem value=\"rename\">Rename</MenuItem>\n    <MenuItem value=\"duplicate\">Duplicate</MenuItem>\n  </MenuContent>\n</Menu>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/solid/menu\"\n\nfunction Example() {\n  return (\n    <Menu>\n      <MenuTrigger>Actions</MenuTrigger>\n      <MenuContent>\n        <MenuItem value=\"rename\">Rename</MenuItem>\n        <MenuItem value=\"duplicate\">Duplicate</MenuItem>\n      </MenuContent>\n    </Menu>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/angular/menu\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Menu, MenuContent, MenuItem, MenuTrigger],\n  template: `\n    <ng-container uiMenu>\n      <button uiMenuTrigger>Actions</button>\n      <div *uiMenuContent>\n        <div uiMenuItem value=\"rename\">Rename</div>\n        <div uiMenuItem value=\"duplicate\">Duplicate</div>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/menu\"\n</script>\n\n<ui-menu>\n  <ui-menu-trigger>\n    <button>Actions</button>\n  </ui-menu-trigger>\n  <ui-menu-content>\n    <ui-menu-item value=\"rename\">Rename</ui-menu-item>\n    <ui-menu-item value=\"duplicate\">Duplicate</ui-menu-item>\n  </ui-menu-content>\n</ui-menu>"
+    }
+  },
+  "menubar": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/react/menu\"\nimport { Menubar } from \"@ui-sdk/react/menubar\"\n\nfunction Example() {\n  return (\n    <Menubar aria-label=\"Application\">\n      <Menu>\n        <MenuTrigger>File</MenuTrigger>\n        <MenuContent>\n          <MenuItem>New file</MenuItem>\n          <MenuItem>Open file</MenuItem>\n        </MenuContent>\n      </Menu>\n      <Menu>\n        <MenuTrigger>Edit</MenuTrigger>\n        <MenuContent>\n          <MenuItem>Undo</MenuItem>\n          <MenuItem>Redo</MenuItem>\n        </MenuContent>\n      </Menu>\n    </Menubar>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/vue/menu\"\nimport { Menubar } from \"@ui-sdk/vue/menubar\"\n</script>\n\n<template>\n  <Menubar aria-label=\"Application\">\n    <Menu>\n      <MenuTrigger>File</MenuTrigger>\n      <MenuContent>\n        <MenuItem>New file</MenuItem>\n        <MenuItem>Open file</MenuItem>\n      </MenuContent>\n    </Menu>\n    <Menu>\n      <MenuTrigger>Edit</MenuTrigger>\n      <MenuContent>\n        <MenuItem>Undo</MenuItem>\n        <MenuItem>Redo</MenuItem>\n      </MenuContent>\n    </Menu>\n  </Menubar>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/svelte/menu\"\n  import { Menubar } from \"@ui-sdk/svelte/menubar\"\n</script>\n\n<Menubar aria-label=\"Application\">\n  <Menu>\n    <MenuTrigger>File</MenuTrigger>\n    <MenuContent>\n      <MenuItem>New file</MenuItem>\n      <MenuItem>Open file</MenuItem>\n    </MenuContent>\n  </Menu>\n  <Menu>\n    <MenuTrigger>Edit</MenuTrigger>\n    <MenuContent>\n      <MenuItem>Undo</MenuItem>\n      <MenuItem>Redo</MenuItem>\n    </MenuContent>\n  </Menu>\n</Menubar>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/solid/menu\"\nimport { Menubar } from \"@ui-sdk/solid/menubar\"\n\nfunction Example() {\n  return (\n    <Menubar aria-label=\"Application\">\n      <Menu>\n        <MenuTrigger>File</MenuTrigger>\n        <MenuContent>\n          <MenuItem>New file</MenuItem>\n          <MenuItem>Open file</MenuItem>\n        </MenuContent>\n      </Menu>\n      <Menu>\n        <MenuTrigger>Edit</MenuTrigger>\n        <MenuContent>\n          <MenuItem>Undo</MenuItem>\n          <MenuItem>Redo</MenuItem>\n        </MenuContent>\n      </Menu>\n    </Menubar>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Menu, MenuContent, MenuItem, MenuTrigger } from \"@ui-sdk/angular/menu\"\nimport { Menubar } from \"@ui-sdk/angular/menubar\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Menu, MenuContent, MenuItem, MenuTrigger, Menubar],\n  template: `\n    <div uiMenubar aria-label=\"Application\">\n      <ng-container uiMenu>\n        <button uiMenuTrigger>File</button>\n        <div *uiMenuContent>\n          <div uiMenuItem>New file</div>\n          <div uiMenuItem>Open file</div>\n        </div>\n      </ng-container>\n      <ng-container uiMenu>\n        <button uiMenuTrigger>Edit</button>\n        <div *uiMenuContent>\n          <div uiMenuItem>Undo</div>\n          <div uiMenuItem>Redo</div>\n        </div>\n      </ng-container>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/menubar\"\n  import \"@ui-sdk/web/menu\"\n</script>\n\n<ui-menubar aria-label=\"Application\">\n  <ui-menu>\n    <ui-menu-trigger>\n      <button>File</button>\n    </ui-menu-trigger>\n    <ui-menu-content>\n      <ui-menu-item>New file</ui-menu-item>\n      <ui-menu-item>Open file</ui-menu-item>\n    </ui-menu-content>\n  </ui-menu>\n  <ui-menu>\n    <ui-menu-trigger>\n      <button>Edit</button>\n    </ui-menu-trigger>\n    <ui-menu-content>\n      <ui-menu-item>Undo</ui-menu-item>\n      <ui-menu-item>Redo</ui-menu-item>\n    </ui-menu-content>\n  </ui-menu>\n</ui-menubar>"
+    }
+  },
+  "meter": {
+    "react": {
+      "lang": "tsx",
+      "code": "<Meter value={40}>\n  <MeterLabel />\n  <MeterValue />\n  <MeterTrack>\n    <MeterIndicator />\n  </MeterTrack>\n</Meter>"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Meter,\n  MeterIndicator,\n  MeterLabel,\n  MeterTrack,\n  MeterValue,\n} from \"@ui-sdk/vue/meter\"\n</script>\n\n<template>\n  <Meter :value=\"40\">\n    <MeterLabel />\n    <MeterValue />\n    <MeterTrack>\n      <MeterIndicator />\n    </MeterTrack>\n  </Meter>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Meter,\n    MeterIndicator,\n    MeterLabel,\n    MeterTrack,\n    MeterValue,\n  } from \"@ui-sdk/svelte/meter\"\n</script>\n\n<Meter value={40}>\n  <MeterLabel />\n  <MeterValue />\n  <MeterTrack>\n    <MeterIndicator />\n  </MeterTrack>\n</Meter>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Meter,\n  MeterIndicator,\n  MeterLabel,\n  MeterTrack,\n  MeterValue,\n} from \"@ui-sdk/solid/meter\"\n\nfunction Example() {\n  return (\n    <Meter value={40}>\n      <MeterLabel />\n      <MeterValue />\n      <MeterTrack>\n        <MeterIndicator />\n      </MeterTrack>\n    </Meter>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Meter,\n  MeterIndicator,\n  MeterLabel,\n  MeterTrack,\n  MeterValue,\n} from \"@ui-sdk/angular/meter\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Meter, MeterIndicator, MeterLabel, MeterTrack, MeterValue],\n  template: `\n    <div uiMeter [value]=\"40\">\n      <span uiMeterLabel></span>\n      <span uiMeterValue></span>\n      <div uiMeterTrack>\n        <div uiMeterIndicator></div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/meter\"\n</script>\n\n<ui-meter value=\"40\">\n  <ui-meter-label></ui-meter-label>\n  <ui-meter-value></ui-meter-value>\n  <ui-meter-track>\n    <ui-meter-indicator></ui-meter-indicator>\n  </ui-meter-track>\n</ui-meter>"
+    }
+  },
+  "navigation-menu": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  NavigationMenu,\n  NavigationMenuList,\n  NavigationMenuItem,\n  NavigationMenuTrigger,\n  NavigationMenuContent,\n  NavigationMenuLink,\n  NavigationMenuViewport,\n} from \"@ui-sdk/react/navigation-menu\"\n\nfunction Example() {\n  return (\n    <NavigationMenu aria-label=\"Main\">\n      <NavigationMenuList>\n        <NavigationMenuItem value=\"guides\">\n          <NavigationMenuTrigger>Guides</NavigationMenuTrigger>\n          <NavigationMenuContent>\n            <NavigationMenuLink href=\"/docs\">Introduction</NavigationMenuLink>\n          </NavigationMenuContent>\n        </NavigationMenuItem>\n      </NavigationMenuList>\n      <NavigationMenuViewport />\n    </NavigationMenu>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  NavigationMenu,\n  NavigationMenuList,\n  NavigationMenuItem,\n  NavigationMenuTrigger,\n  NavigationMenuContent,\n  NavigationMenuLink,\n  NavigationMenuViewport,\n} from \"@ui-sdk/vue/navigation-menu\"\n</script>\n\n<template>\n  <NavigationMenu aria-label=\"Main\">\n    <NavigationMenuList>\n      <NavigationMenuItem value=\"guides\">\n        <NavigationMenuTrigger>Guides</NavigationMenuTrigger>\n        <NavigationMenuContent>\n          <NavigationMenuLink href=\"/docs\">Introduction</NavigationMenuLink>\n        </NavigationMenuContent>\n      </NavigationMenuItem>\n    </NavigationMenuList>\n    <NavigationMenuViewport />\n  </NavigationMenu>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    NavigationMenu,\n    NavigationMenuList,\n    NavigationMenuItem,\n    NavigationMenuTrigger,\n    NavigationMenuContent,\n    NavigationMenuLink,\n    NavigationMenuViewport,\n  } from \"@ui-sdk/svelte/navigation-menu\"\n</script>\n\n<NavigationMenu aria-label=\"Main\">\n  <NavigationMenuList>\n    <NavigationMenuItem value=\"guides\">\n      <NavigationMenuTrigger>Guides</NavigationMenuTrigger>\n      <NavigationMenuContent>\n        <NavigationMenuLink href=\"/docs\">Introduction</NavigationMenuLink>\n      </NavigationMenuContent>\n    </NavigationMenuItem>\n  </NavigationMenuList>\n  <NavigationMenuViewport />\n</NavigationMenu>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  NavigationMenu,\n  NavigationMenuList,\n  NavigationMenuItem,\n  NavigationMenuTrigger,\n  NavigationMenuContent,\n  NavigationMenuLink,\n  NavigationMenuViewport,\n} from \"@ui-sdk/solid/navigation-menu\"\n\nfunction Example() {\n  return (\n    <NavigationMenu aria-label=\"Main\">\n      <NavigationMenuList>\n        <NavigationMenuItem value=\"guides\">\n          <NavigationMenuTrigger>Guides</NavigationMenuTrigger>\n          <NavigationMenuContent>\n            <NavigationMenuLink href=\"/docs\">Introduction</NavigationMenuLink>\n          </NavigationMenuContent>\n        </NavigationMenuItem>\n      </NavigationMenuList>\n      <NavigationMenuViewport />\n    </NavigationMenu>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  NavigationMenu,\n  NavigationMenuList,\n  NavigationMenuItem,\n  NavigationMenuTrigger,\n  NavigationMenuContent,\n  NavigationMenuLink,\n  NavigationMenuViewport,\n} from \"@ui-sdk/angular/navigation-menu\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    NavigationMenu,\n    NavigationMenuContent,\n    NavigationMenuItem,\n    NavigationMenuLink,\n    NavigationMenuList,\n    NavigationMenuTrigger,\n    NavigationMenuViewport,\n  ],\n  template: `\n    <nav uiNavigationMenu aria-label=\"Main\">\n      <ul uiNavigationMenuList>\n        <li uiNavigationMenuItem value=\"guides\">\n          <button uiNavigationMenuTrigger>Guides</button>\n          <div *uiNavigationMenuContent>\n            <a uiNavigationMenuLink href=\"/docs\">Introduction</a>\n          </div>\n        </li>\n      </ul>\n      <div *uiNavigationMenuViewport></div>\n    </nav>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/navigation-menu\"\n</script>\n\n<ui-navigation-menu aria-label=\"Main\">\n  <ui-navigation-menu-list>\n    <ui-navigation-menu-item value=\"guides\">\n      <ui-navigation-menu-trigger\n        ><button>Guides</button></ui-navigation-menu-trigger\n      >\n      <ui-navigation-menu-content>\n        <ui-navigation-menu-link\n          ><a href=\"/docs\">Introduction</a></ui-navigation-menu-link\n        >\n      </ui-navigation-menu-content>\n    </ui-navigation-menu-item>\n  </ui-navigation-menu-list>\n  <ui-navigation-menu-viewport></ui-navigation-menu-viewport>\n</ui-navigation-menu>"
+    }
+  },
+  "number-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  NumberInput,\n  NumberInputGroup,\n  NumberInputControl,\n  NumberInputDecrement,\n  NumberInputIncrement,\n} from \"@ui-sdk/react/number-input\"\n\nfunction Example() {\n  return (\n    <NumberInput defaultValue={1} min={0}>\n      <NumberInputGroup>\n        <NumberInputDecrement aria-label=\"Decrease\">−</NumberInputDecrement>\n        <NumberInputControl aria-label=\"Quantity\" />\n        <NumberInputIncrement aria-label=\"Increase\">+</NumberInputIncrement>\n      </NumberInputGroup>\n    </NumberInput>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  NumberInput,\n  NumberInputGroup,\n  NumberInputControl,\n  NumberInputDecrement,\n  NumberInputIncrement,\n} from \"@ui-sdk/vue/number-input\"\n</script>\n\n<template>\n  <NumberInput :default-value=\"1\" :min=\"0\">\n    <NumberInputGroup>\n      <NumberInputDecrement aria-label=\"Decrease\">−</NumberInputDecrement>\n      <NumberInputControl aria-label=\"Quantity\" />\n      <NumberInputIncrement aria-label=\"Increase\">+</NumberInputIncrement>\n    </NumberInputGroup>\n  </NumberInput>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    NumberInput,\n    NumberInputGroup,\n    NumberInputControl,\n    NumberInputDecrement,\n    NumberInputIncrement,\n  } from \"@ui-sdk/svelte/number-input\"\n</script>\n\n<NumberInput defaultValue={1} min={0}>\n  <NumberInputGroup>\n    <NumberInputDecrement aria-label=\"Decrease\">−</NumberInputDecrement>\n    <NumberInputControl aria-label=\"Quantity\" />\n    <NumberInputIncrement aria-label=\"Increase\">+</NumberInputIncrement>\n  </NumberInputGroup>\n</NumberInput>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  NumberInput,\n  NumberInputGroup,\n  NumberInputControl,\n  NumberInputDecrement,\n  NumberInputIncrement,\n} from \"@ui-sdk/solid/number-input\"\n\nfunction Example() {\n  return (\n    <NumberInput defaultValue={1} min={0}>\n      <NumberInputGroup>\n        <NumberInputDecrement aria-label=\"Decrease\">−</NumberInputDecrement>\n        <NumberInputControl aria-label=\"Quantity\" />\n        <NumberInputIncrement aria-label=\"Increase\">+</NumberInputIncrement>\n      </NumberInputGroup>\n    </NumberInput>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  NumberInput,\n  NumberInputGroup,\n  NumberInputControl,\n  NumberInputDecrement,\n  NumberInputIncrement,\n} from \"@ui-sdk/angular/number-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    NumberInput,\n    NumberInputControl,\n    NumberInputDecrement,\n    NumberInputGroup,\n    NumberInputIncrement,\n  ],\n  template: `\n    <div uiNumberInput [defaultValue]=\"1\" [min]=\"0\">\n      <div uiNumberInputGroup>\n        <button uiNumberInputDecrement aria-label=\"Decrease\">−</button>\n        <input uiNumberInputControl aria-label=\"Quantity\" />\n        <button uiNumberInputIncrement aria-label=\"Increase\">+</button>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/number-input\"\n</script>\n\n<ui-number-input default-value=\"1\" min=\"0\">\n  <ui-number-input-group>\n    <ui-number-input-decrement\n      ><button aria-label=\"Decrease\">−</button></ui-number-input-decrement\n    >\n    <ui-number-input-control\n      ><input aria-label=\"Quantity\"\n    /></ui-number-input-control>\n    <ui-number-input-increment\n      ><button aria-label=\"Increase\">+</button></ui-number-input-increment\n    >\n  </ui-number-input-group>\n</ui-number-input>"
+    }
+  },
+  "otp-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { OTPInput, OTPInputGroup, OTPInputSlot } from \"@ui-sdk/react/otp-input\"\n\nfunction Example() {\n  return (\n    <OTPInput maxLength={4} aria-label=\"Verification code\">\n      <OTPInputGroup>\n        <OTPInputSlot index={0} />\n        <OTPInputSlot index={1} />\n        <OTPInputSlot index={2} />\n        <OTPInputSlot index={3} />\n      </OTPInputGroup>\n    </OTPInput>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { OTPInput, OTPInputGroup, OTPInputSlot } from \"@ui-sdk/vue/otp-input\"\n</script>\n\n<template>\n  <OTPInput :max-length=\"4\" aria-label=\"Verification code\">\n    <OTPInputGroup>\n      <OTPInputSlot :index=\"0\" />\n      <OTPInputSlot :index=\"1\" />\n      <OTPInputSlot :index=\"2\" />\n      <OTPInputSlot :index=\"3\" />\n    </OTPInputGroup>\n  </OTPInput>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    OTPInput,\n    OTPInputGroup,\n    OTPInputSlot,\n  } from \"@ui-sdk/svelte/otp-input\"\n</script>\n\n<OTPInput maxLength={4} aria-label=\"Verification code\">\n  <OTPInputGroup>\n    <OTPInputSlot index={0} />\n    <OTPInputSlot index={1} />\n    <OTPInputSlot index={2} />\n    <OTPInputSlot index={3} />\n  </OTPInputGroup>\n</OTPInput>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { OTPInput, OTPInputGroup, OTPInputSlot } from \"@ui-sdk/solid/otp-input\"\n\nfunction Example() {\n  return (\n    <OTPInput maxLength={4} aria-label=\"Verification code\">\n      <OTPInputGroup>\n        <OTPInputSlot index={0} />\n        <OTPInputSlot index={1} />\n        <OTPInputSlot index={2} />\n        <OTPInputSlot index={3} />\n      </OTPInputGroup>\n    </OTPInput>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  OTPInput,\n  OTPInputGroup,\n  OTPInputSlot,\n} from \"@ui-sdk/angular/otp-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [OTPInput, OTPInputGroup, OTPInputSlot],\n  template: `\n    <div uiOTPInput [maxLength]=\"4\" aria-label=\"Verification code\">\n      <div uiOTPInputGroup>\n        <div uiOTPInputSlot [index]=\"0\"></div>\n        <div uiOTPInputSlot [index]=\"1\"></div>\n        <div uiOTPInputSlot [index]=\"2\"></div>\n        <div uiOTPInputSlot [index]=\"3\"></div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/otp-input\"\n</script>\n\n<ui-otp-input max-length=\"4\" aria-label=\"Verification code\">\n  <ui-otp-input-group>\n    <ui-otp-input-slot></ui-otp-input-slot>\n    <ui-otp-input-slot></ui-otp-input-slot>\n    <ui-otp-input-slot></ui-otp-input-slot>\n    <ui-otp-input-slot></ui-otp-input-slot>\n  </ui-otp-input-group>\n</ui-otp-input>"
+    }
+  },
+  "pagination": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  Pagination,\n  PaginationEllipsis,\n  PaginationItem,\n  PaginationLink,\n  PaginationList,\n  PaginationNext,\n  PaginationPrevious,\n} from \"@ui-sdk/react/pagination\"\n\nfunction PageNavigation() {\n  return (\n    <Pagination aria-label=\"Pagination\" pageCount={10}>\n      <PaginationList>\n        {({ items }) => (\n          <>\n            <PaginationItem>\n              <PaginationPrevious>Previous</PaginationPrevious>\n            </PaginationItem>\n            {items.map((item) => (\n              <PaginationItem key={item}>\n                {typeof item === \"number\" ? (\n                  <PaginationLink page={item} />\n                ) : (\n                  <PaginationEllipsis />\n                )}\n              </PaginationItem>\n            ))}\n            <PaginationItem>\n              <PaginationNext>Next</PaginationNext>\n            </PaginationItem>\n          </>\n        )}\n      </PaginationList>\n    </Pagination>\n  )\n}\n\nexport { PageNavigation }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Pagination,\n  PaginationEllipsis,\n  PaginationItem,\n  PaginationLink,\n  PaginationList,\n  PaginationNext,\n  PaginationPrevious,\n} from \"@ui-sdk/vue/pagination\"\n</script>\n\n<template>\n  <Pagination aria-label=\"Pagination\" :page-count=\"10\">\n    <PaginationList v-slot=\"{ state }\">\n      <PaginationItem>\n        <PaginationPrevious>Previous</PaginationPrevious>\n      </PaginationItem>\n      <PaginationItem v-for=\"item in state.items\" :key=\"item\">\n        <PaginationLink v-if=\"typeof item === 'number'\" :page=\"item\" />\n        <PaginationEllipsis v-else />\n      </PaginationItem>\n      <PaginationItem>\n        <PaginationNext>Next</PaginationNext>\n      </PaginationItem>\n    </PaginationList>\n  </Pagination>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Pagination,\n    PaginationEllipsis,\n    PaginationItem,\n    PaginationLink,\n    PaginationList,\n    PaginationNext,\n    PaginationPrevious,\n  } from \"@ui-sdk/svelte/pagination\"\n</script>\n\n<Pagination aria-label=\"Pagination\" pageCount={10}>\n  <PaginationList>\n    {#snippet children({ items })}\n      <PaginationItem>\n        <PaginationPrevious>Previous</PaginationPrevious>\n      </PaginationItem>\n      {#each items as item (item)}\n        <PaginationItem>\n          {#if typeof item === \"number\"}\n            <PaginationLink page={item} />\n          {:else}\n            <PaginationEllipsis />\n          {/if}\n        </PaginationItem>\n      {/each}\n      <PaginationItem>\n        <PaginationNext>Next</PaginationNext>\n      </PaginationItem>\n    {/snippet}\n  </PaginationList>\n</Pagination>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Pagination,\n  PaginationEllipsis,\n  PaginationItem,\n  PaginationLink,\n  PaginationList,\n  PaginationNext,\n  PaginationPrevious,\n} from \"@ui-sdk/solid/pagination\"\nimport { For } from \"solid-js\"\n\nfunction PageNavigation() {\n  return (\n    <Pagination aria-label=\"Pagination\" pageCount={10}>\n      <PaginationList>\n        {({ items }) => (\n          <>\n            <PaginationItem>\n              <PaginationPrevious>Previous</PaginationPrevious>\n            </PaginationItem>\n            <For each={items}>\n              {(item) => (\n                <PaginationItem>\n                  {typeof item === \"number\" ? (\n                    <PaginationLink page={item} />\n                  ) : (\n                    <PaginationEllipsis />\n                  )}\n                </PaginationItem>\n              )}\n            </For>\n            <PaginationItem>\n              <PaginationNext>Next</PaginationNext>\n            </PaginationItem>\n          </>\n        )}\n      </PaginationList>\n    </Pagination>\n  )\n}\n\nexport { PageNavigation }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Pagination,\n  PaginationEllipsis,\n  PaginationItem,\n  PaginationLink,\n  PaginationList,\n  PaginationNext,\n  PaginationPrevious,\n} from \"@ui-sdk/angular/pagination\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Pagination,\n    PaginationEllipsis,\n    PaginationItem,\n    PaginationLink,\n    PaginationList,\n    PaginationNext,\n    PaginationPrevious,\n  ],\n  template: `\n    <nav uiPagination aria-label=\"Pagination\" [pageCount]=\"10\">\n      <ul uiPaginationList #list=\"uiPaginationList\">\n        <li uiPaginationItem>\n          <button uiPaginationPrevious>Previous</button>\n        </li>\n        @for (item of list.state().items; track item) {\n          <li uiPaginationItem>\n            @if (typeof item === \"number\") {\n              <button uiPaginationLink [page]=\"item\"></button>\n            } @else {\n              <span uiPaginationEllipsis></span>\n            }\n          </li>\n        }\n        <li uiPaginationItem>\n          <button uiPaginationNext>Next</button>\n        </li>\n      </ul>\n    </nav>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/pagination\"\n</script>\n\n<ui-pagination aria-label=\"Pagination\" page-count=\"10\">\n  <ui-pagination-list>\n    <ui-pagination-item>\n      <ui-pagination-previous><button>Previous</button></ui-pagination-previous>\n    </ui-pagination-item>\n    <template>\n      <ui-pagination-item>\n        <ui-pagination-link><button></button></ui-pagination-link>\n      </ui-pagination-item>\n    </template>\n    <ui-pagination-item>\n      <ui-pagination-next><button>Next</button></ui-pagination-next>\n    </ui-pagination-item>\n  </ui-pagination-list>\n</ui-pagination>"
+    }
+  },
+  "password-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  PasswordInput,\n  PasswordInputControl,\n  PasswordInputToggle,\n} from \"@ui-sdk/react/password-input\"\n\nfunction Example() {\n  return (\n    <PasswordInput name=\"password\">\n      <PasswordInputControl aria-label=\"Password\" />\n      <PasswordInputToggle aria-label=\"Show password\">Show</PasswordInputToggle>\n    </PasswordInput>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  PasswordInput,\n  PasswordInputControl,\n  PasswordInputToggle,\n} from \"@ui-sdk/vue/password-input\"\n</script>\n\n<template>\n  <PasswordInput name=\"password\">\n    <PasswordInputControl aria-label=\"Password\" />\n    <PasswordInputToggle aria-label=\"Show password\">Show</PasswordInputToggle>\n  </PasswordInput>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    PasswordInput,\n    PasswordInputControl,\n    PasswordInputToggle,\n  } from \"@ui-sdk/svelte/password-input\"\n</script>\n\n<PasswordInput name=\"password\">\n  <PasswordInputControl aria-label=\"Password\" />\n  <PasswordInputToggle aria-label=\"Show password\">Show</PasswordInputToggle>\n</PasswordInput>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  PasswordInput,\n  PasswordInputControl,\n  PasswordInputToggle,\n} from \"@ui-sdk/solid/password-input\"\n\nfunction Example() {\n  return (\n    <PasswordInput name=\"password\">\n      <PasswordInputControl aria-label=\"Password\" />\n      <PasswordInputToggle aria-label=\"Show password\">Show</PasswordInputToggle>\n    </PasswordInput>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  PasswordInput,\n  PasswordInputControl,\n  PasswordInputToggle,\n} from \"@ui-sdk/angular/password-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [PasswordInput, PasswordInputControl, PasswordInputToggle],\n  template: `\n    <div uiPasswordInput name=\"password\">\n      <input uiPasswordInputControl aria-label=\"Password\" />\n      <button uiPasswordInputToggle aria-label=\"Show password\">Show</button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/password-input\"\n</script>\n\n<ui-password-input name=\"password\">\n  <input type=\"password\" aria-label=\"Password\" />\n  <ui-password-input-toggle>\n    <button aria-label=\"Show password\">Show</button>\n  </ui-password-input-toggle>\n</ui-password-input>"
+    }
+  },
+  "popover": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Popover,\n  PopoverClose,\n  PopoverContent,\n  PopoverDescription,\n  PopoverTitle,\n  PopoverTrigger,\n} from \"@ui-sdk/react/popover\"\n\nfunction Example() {\n  return (\n    <Popover>\n      <PopoverTrigger>Share</PopoverTrigger>\n      <PopoverContent>\n        <PopoverTitle>Share this document</PopoverTitle>\n        <PopoverDescription>\n          Anyone with the link can view it.\n        </PopoverDescription>\n        <PopoverClose>Done</PopoverClose>\n      </PopoverContent>\n    </Popover>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Popover,\n  PopoverClose,\n  PopoverContent,\n  PopoverDescription,\n  PopoverTitle,\n  PopoverTrigger,\n} from \"@ui-sdk/vue/popover\"\n</script>\n\n<template>\n  <Popover>\n    <PopoverTrigger>Share</PopoverTrigger>\n    <PopoverContent>\n      <PopoverTitle>Share this document</PopoverTitle>\n      <PopoverDescription>Anyone with the link can view it.</PopoverDescription>\n      <PopoverClose>Done</PopoverClose>\n    </PopoverContent>\n  </Popover>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Popover,\n    PopoverClose,\n    PopoverContent,\n    PopoverDescription,\n    PopoverTitle,\n    PopoverTrigger,\n  } from \"@ui-sdk/svelte/popover\"\n</script>\n\n<Popover>\n  <PopoverTrigger>Share</PopoverTrigger>\n  <PopoverContent>\n    <PopoverTitle>Share this document</PopoverTitle>\n    <PopoverDescription>Anyone with the link can view it.</PopoverDescription>\n    <PopoverClose>Done</PopoverClose>\n  </PopoverContent>\n</Popover>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Popover,\n  PopoverClose,\n  PopoverContent,\n  PopoverDescription,\n  PopoverTitle,\n  PopoverTrigger,\n} from \"@ui-sdk/solid/popover\"\n\nfunction Example() {\n  return (\n    <Popover>\n      <PopoverTrigger>Share</PopoverTrigger>\n      <PopoverContent>\n        <PopoverTitle>Share this document</PopoverTitle>\n        <PopoverDescription>\n          Anyone with the link can view it.\n        </PopoverDescription>\n        <PopoverClose>Done</PopoverClose>\n      </PopoverContent>\n    </Popover>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Popover,\n  PopoverClose,\n  PopoverContent,\n  PopoverDescription,\n  PopoverTitle,\n  PopoverTrigger,\n} from \"@ui-sdk/angular/popover\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Popover,\n    PopoverClose,\n    PopoverContent,\n    PopoverDescription,\n    PopoverTitle,\n    PopoverTrigger,\n  ],\n  template: `\n    <ng-container uiPopover>\n      <button uiPopoverTrigger>Share</button>\n      <div *uiPopoverContent>\n        <h2 uiPopoverTitle>Share this document</h2>\n        <p uiPopoverDescription>Anyone with the link can view it.</p>\n        <button uiPopoverClose>Done</button>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/popover\"\n</script>\n\n<ui-popover>\n  <ui-popover-trigger>\n    <button>Share</button>\n  </ui-popover-trigger>\n  <ui-popover-content>\n    <ui-popover-title>Share this document</ui-popover-title>\n    <ui-popover-description\n      >Anyone with the link can view it.</ui-popover-description\n    >\n    <ui-popover-close>\n      <button>Done</button>\n    </ui-popover-close>\n  </ui-popover-content>\n</ui-popover>"
+    }
+  },
+  "progress": {
+    "react": {
+      "lang": "tsx",
+      "code": "<Progress value={40}>\n  <ProgressLabel />\n  <ProgressValue />\n  <ProgressTrack>\n    <ProgressIndicator />\n  </ProgressTrack>\n</Progress>"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Progress,\n  ProgressIndicator,\n  ProgressLabel,\n  ProgressTrack,\n  ProgressValue,\n} from \"@ui-sdk/vue/progress\"\n</script>\n\n<template>\n  <Progress :value=\"40\">\n    <ProgressLabel />\n    <ProgressValue />\n    <ProgressTrack>\n      <ProgressIndicator />\n    </ProgressTrack>\n  </Progress>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<Progress value={40}>\n  <ProgressLabel />\n  <ProgressValue />\n  <ProgressTrack>\n    <ProgressIndicator />\n  </ProgressTrack>\n</Progress>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "<Progress value={40}>\n  <ProgressLabel />\n  <ProgressValue />\n  <ProgressTrack>\n    <ProgressIndicator />\n  </ProgressTrack>\n</Progress>"
+    },
+    "angular": {
+      "lang": "angular-html",
+      "code": "<div uiProgress [value]=\"40\">\n  <span uiProgressLabel></span>\n  <span uiProgressValue></span>\n  <div uiProgressTrack>\n    <div uiProgressIndicator></div>\n  </div>\n</div>"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<ui-progress value=\"40\">\n  <ui-progress-label></ui-progress-label>\n  <ui-progress-value></ui-progress-value>\n  <ui-progress-track>\n    <ui-progress-indicator></ui-progress-indicator>\n  </ui-progress-track>\n</ui-progress>"
+    }
+  },
+  "radio": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Field, FieldLabel } from \"@ui-sdk/react/field\"\nimport { Radio, RadioGroup, RadioIndicator } from \"@ui-sdk/react/radio\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Shipping speed</FieldLabel>\n      <RadioGroup defaultValue=\"standard\">\n        <label>\n          <Radio value=\"standard\">\n            <RadioIndicator />\n          </Radio>\n          Standard\n        </label>\n        <label>\n          <Radio value=\"express\">\n            <RadioIndicator />\n          </Radio>\n          Express\n        </label>\n      </RadioGroup>\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Field, FieldLabel } from \"@ui-sdk/vue/field\"\nimport { Radio, RadioGroup, RadioIndicator } from \"@ui-sdk/vue/radio\"\n</script>\n\n<template>\n  <Field>\n    <FieldLabel>Shipping speed</FieldLabel>\n    <RadioGroup default-value=\"standard\">\n      <label>\n        <Radio value=\"standard\">\n          <RadioIndicator />\n        </Radio>\n        Standard\n      </label>\n      <label>\n        <Radio value=\"express\">\n          <RadioIndicator />\n        </Radio>\n        Express\n      </label>\n    </RadioGroup>\n  </Field>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Field, FieldLabel } from \"@ui-sdk/svelte/field\"\n  import { Radio, RadioGroup, RadioIndicator } from \"@ui-sdk/svelte/radio\"\n</script>\n\n<Field>\n  <FieldLabel>Shipping speed</FieldLabel>\n  <RadioGroup defaultValue=\"standard\">\n    <label>\n      <Radio value=\"standard\">\n        <RadioIndicator />\n      </Radio>\n      Standard\n    </label>\n    <label>\n      <Radio value=\"express\">\n        <RadioIndicator />\n      </Radio>\n      Express\n    </label>\n  </RadioGroup>\n</Field>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Field, FieldLabel } from \"@ui-sdk/solid/field\"\nimport { Radio, RadioGroup, RadioIndicator } from \"@ui-sdk/solid/radio\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Shipping speed</FieldLabel>\n      <RadioGroup defaultValue=\"standard\">\n        <label>\n          <Radio value=\"standard\">\n            <RadioIndicator />\n          </Radio>\n          Standard\n        </label>\n        <label>\n          <Radio value=\"express\">\n            <RadioIndicator />\n          </Radio>\n          Express\n        </label>\n      </RadioGroup>\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Field, FieldLabel } from \"@ui-sdk/angular/field\"\nimport { Radio, RadioGroup, RadioIndicator } from \"@ui-sdk/angular/radio\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Field, FieldLabel, Radio, RadioGroup, RadioIndicator],\n  template: `\n    <div uiField>\n      <label uiFieldLabel>Shipping speed</label>\n      <div uiRadioGroup defaultValue=\"standard\">\n        <label>\n          <button uiRadio value=\"standard\">\n            <span uiRadioIndicator></span>\n          </button>\n          Standard\n        </label>\n        <label>\n          <button uiRadio value=\"express\">\n            <span uiRadioIndicator></span>\n          </button>\n          Express\n        </label>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/field\"\n  import \"@ui-sdk/web/radio\"\n</script>\n\n<ui-field>\n  <ui-field-label>Shipping speed</ui-field-label>\n  <ui-radio-group default-value=\"standard\">\n    <label>\n      <ui-radio value=\"standard\">\n        <ui-radio-indicator></ui-radio-indicator>\n      </ui-radio>\n      Standard\n    </label>\n    <label>\n      <ui-radio value=\"express\">\n        <ui-radio-indicator></ui-radio-indicator>\n      </ui-radio>\n      Express\n    </label>\n  </ui-radio-group>\n</ui-field>"
+    }
+  },
+  "rating": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Rating, RatingItem } from \"@ui-sdk/react/rating\"\nimport { StarIcon } from \"lucide-react\"\n\nfunction Example() {\n  return (\n    <Rating aria-label=\"Rating\" defaultValue={3}>\n      <RatingItem>\n        <StarIcon aria-hidden=\"true\" />\n      </RatingItem>\n    </Rating>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { StarIcon } from \"@lucide/vue\"\nimport { Rating, RatingItem } from \"@ui-sdk/vue/rating\"\n</script>\n\n<template>\n  <Rating aria-label=\"Rating\" :default-value=\"3\">\n    <RatingItem>\n      <StarIcon aria-hidden=\"true\" />\n    </RatingItem>\n  </Rating>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { StarIcon } from \"@lucide/svelte\"\n  import { Rating, RatingItem } from \"@ui-sdk/svelte/rating\"\n</script>\n\n<Rating aria-label=\"Rating\" defaultValue={3}>\n  <RatingItem>\n    <StarIcon aria-hidden=\"true\" />\n  </RatingItem>\n</Rating>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Rating, RatingItem } from \"@ui-sdk/solid/rating\"\n\nfunction Example() {\n  return (\n    <Rating aria-label=\"Rating\" defaultValue={3}>\n      <RatingItem>\n        <svg\n          viewBox=\"0 0 24 24\"\n          fill=\"none\"\n          stroke=\"currentColor\"\n          stroke-width=\"2\"\n          aria-hidden=\"true\"\n        >\n          <path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />\n        </svg>\n      </RatingItem>\n    </Rating>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { LucideStar } from \"@lucide/angular\"\nimport { Rating, RatingItem } from \"@ui-sdk/angular/rating\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Rating, RatingItem, LucideStar],\n  template: `\n    <div uiRating #rating=\"uiRating\" aria-label=\"Rating\" [defaultValue]=\"3\">\n      @for (index of rating.items(); track index) {\n        <span uiRatingItem [index]=\"index\">\n          <svg lucideStar></svg>\n        </span>\n      }\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/rating\"\n</script>\n\n<ui-rating aria-label=\"Rating\" default-value=\"3\">\n  <template>\n    <ui-rating-item>\n      <svg\n        viewBox=\"0 0 24 24\"\n        fill=\"none\"\n        stroke=\"currentColor\"\n        stroke-width=\"2\"\n        aria-hidden=\"true\"\n      >\n        <path\n          d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\"\n        />\n      </svg>\n    </ui-rating-item>\n  </template>\n</ui-rating>"
+    }
+  },
+  "resizable": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  Resizable,\n  ResizableHandle,\n  ResizablePanel,\n} from \"@ui-sdk/react/resizable\"\n\nfunction Example() {\n  return (\n    <Resizable>\n      <ResizablePanel defaultSize={30}>Files</ResizablePanel>\n      <ResizableHandle aria-label=\"Resize files\" />\n      <ResizablePanel>Editor</ResizablePanel>\n    </Resizable>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Resizable,\n  ResizableHandle,\n  ResizablePanel,\n} from \"@ui-sdk/vue/resizable\"\n</script>\n\n<template>\n  <Resizable>\n    <ResizablePanel :default-size=\"30\">Files</ResizablePanel>\n    <ResizableHandle aria-label=\"Resize files\" />\n    <ResizablePanel>Editor</ResizablePanel>\n  </Resizable>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Resizable,\n    ResizableHandle,\n    ResizablePanel,\n  } from \"@ui-sdk/svelte/resizable\"\n</script>\n\n<Resizable>\n  <ResizablePanel defaultSize={30}>Files</ResizablePanel>\n  <ResizableHandle aria-label=\"Resize files\" />\n  <ResizablePanel>Editor</ResizablePanel>\n</Resizable>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Resizable,\n  ResizableHandle,\n  ResizablePanel,\n} from \"@ui-sdk/solid/resizable\"\n\nfunction Example() {\n  return (\n    <Resizable>\n      <ResizablePanel defaultSize={30}>Files</ResizablePanel>\n      <ResizableHandle aria-label=\"Resize files\" />\n      <ResizablePanel>Editor</ResizablePanel>\n    </Resizable>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Resizable,\n  ResizableHandle,\n  ResizablePanel,\n} from \"@ui-sdk/angular/resizable\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Resizable, ResizableHandle, ResizablePanel],\n  template: `\n    <div uiResizable>\n      <div uiResizablePanel [defaultSize]=\"30\">Files</div>\n      <div uiResizableHandle aria-label=\"Resize files\"></div>\n      <div uiResizablePanel>Editor</div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/resizable\"\n</script>\n\n<ui-resizable>\n  <ui-resizable-panel default-size=\"30\">Files</ui-resizable-panel>\n  <ui-resizable-handle aria-label=\"Resize files\"></ui-resizable-handle>\n  <ui-resizable-panel>Editor</ui-resizable-panel>\n</ui-resizable>"
+    }
+  },
+  "scroll-area": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  ScrollArea,\n  ScrollAreaViewport,\n  ScrollAreaContent,\n  ScrollAreaScrollbar,\n  ScrollAreaThumb,\n} from \"@ui-sdk/react/scroll-area\"\n\nfunction ReleaseNotes() {\n  return (\n    <ScrollArea>\n      <ScrollAreaViewport role=\"region\" aria-label=\"Release notes\">\n        <ScrollAreaContent>Content to scroll</ScrollAreaContent>\n      </ScrollAreaViewport>\n      <ScrollAreaScrollbar orientation=\"vertical\">\n        <ScrollAreaThumb />\n      </ScrollAreaScrollbar>\n    </ScrollArea>\n  )\n}\n\nexport { ReleaseNotes }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  ScrollArea,\n  ScrollAreaViewport,\n  ScrollAreaContent,\n  ScrollAreaScrollbar,\n  ScrollAreaThumb,\n} from \"@ui-sdk/vue/scroll-area\"\n</script>\n\n<template>\n  <ScrollArea>\n    <ScrollAreaViewport role=\"region\" aria-label=\"Release notes\">\n      <ScrollAreaContent>Content to scroll</ScrollAreaContent>\n    </ScrollAreaViewport>\n    <ScrollAreaScrollbar orientation=\"vertical\">\n      <ScrollAreaThumb />\n    </ScrollAreaScrollbar>\n  </ScrollArea>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    ScrollArea,\n    ScrollAreaViewport,\n    ScrollAreaContent,\n    ScrollAreaScrollbar,\n    ScrollAreaThumb,\n  } from \"@ui-sdk/svelte/scroll-area\"\n</script>\n\n<ScrollArea>\n  <ScrollAreaViewport role=\"region\" aria-label=\"Release notes\">\n    <ScrollAreaContent>Content to scroll</ScrollAreaContent>\n  </ScrollAreaViewport>\n  <ScrollAreaScrollbar orientation=\"vertical\">\n    <ScrollAreaThumb />\n  </ScrollAreaScrollbar>\n</ScrollArea>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  ScrollArea,\n  ScrollAreaViewport,\n  ScrollAreaContent,\n  ScrollAreaScrollbar,\n  ScrollAreaThumb,\n} from \"@ui-sdk/solid/scroll-area\"\n\nfunction ReleaseNotes() {\n  return (\n    <ScrollArea>\n      <ScrollAreaViewport role=\"region\" aria-label=\"Release notes\">\n        <ScrollAreaContent>Content to scroll</ScrollAreaContent>\n      </ScrollAreaViewport>\n      <ScrollAreaScrollbar orientation=\"vertical\">\n        <ScrollAreaThumb />\n      </ScrollAreaScrollbar>\n    </ScrollArea>\n  )\n}\n\nexport { ReleaseNotes }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  ScrollArea,\n  ScrollAreaViewport,\n  ScrollAreaContent,\n  ScrollAreaScrollbar,\n  ScrollAreaThumb,\n} from \"@ui-sdk/angular/scroll-area\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    ScrollArea,\n    ScrollAreaContent,\n    ScrollAreaScrollbar,\n    ScrollAreaThumb,\n    ScrollAreaViewport,\n  ],\n  template: `\n    <div uiScrollArea>\n      <div *uiScrollAreaViewport role=\"region\" aria-label=\"Release notes\">\n        <div *uiScrollAreaContent>Content to scroll</div>\n      </div>\n      <div uiScrollAreaScrollbar orientation=\"vertical\">\n        <div uiScrollAreaThumb></div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/scroll-area\"\n</script>\n\n<ui-scroll-area>\n  <ui-scroll-area-viewport role=\"region\" aria-label=\"Release notes\">\n    <ui-scroll-area-content>Content to scroll</ui-scroll-area-content>\n  </ui-scroll-area-viewport>\n  <ui-scroll-area-scrollbar orientation=\"vertical\">\n    <ui-scroll-area-thumb></ui-scroll-area-thumb>\n  </ui-scroll-area-scrollbar>\n</ui-scroll-area>"
+    }
+  },
+  "segmented-control": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  SegmentedControl,\n  SegmentedControlIndicator,\n  SegmentedControlItem,\n} from \"@ui-sdk/react/segmented-control\"\n\nfunction Example() {\n  return (\n    <SegmentedControl aria-label=\"View\" defaultValue=\"list\">\n      <SegmentedControlIndicator />\n      <SegmentedControlItem value=\"list\">List</SegmentedControlItem>\n      <SegmentedControlItem value=\"grid\">Grid</SegmentedControlItem>\n    </SegmentedControl>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  SegmentedControl,\n  SegmentedControlIndicator,\n  SegmentedControlItem,\n} from \"@ui-sdk/vue/segmented-control\"\n</script>\n\n<template>\n  <SegmentedControl aria-label=\"View\" default-value=\"list\">\n    <SegmentedControlIndicator />\n    <SegmentedControlItem value=\"list\">List</SegmentedControlItem>\n    <SegmentedControlItem value=\"grid\">Grid</SegmentedControlItem>\n  </SegmentedControl>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    SegmentedControl,\n    SegmentedControlIndicator,\n    SegmentedControlItem,\n  } from \"@ui-sdk/svelte/segmented-control\"\n</script>\n\n<SegmentedControl aria-label=\"View\" defaultValue=\"list\">\n  <SegmentedControlIndicator />\n  <SegmentedControlItem value=\"list\">List</SegmentedControlItem>\n  <SegmentedControlItem value=\"grid\">Grid</SegmentedControlItem>\n</SegmentedControl>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  SegmentedControl,\n  SegmentedControlIndicator,\n  SegmentedControlItem,\n} from \"@ui-sdk/solid/segmented-control\"\n\nfunction Example() {\n  return (\n    <SegmentedControl aria-label=\"View\" defaultValue=\"list\">\n      <SegmentedControlIndicator />\n      <SegmentedControlItem value=\"list\">List</SegmentedControlItem>\n      <SegmentedControlItem value=\"grid\">Grid</SegmentedControlItem>\n    </SegmentedControl>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  SegmentedControl,\n  SegmentedControlIndicator,\n  SegmentedControlItem,\n} from \"@ui-sdk/angular/segmented-control\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [SegmentedControl, SegmentedControlIndicator, SegmentedControlItem],\n  template: `\n    <div uiSegmentedControl aria-label=\"View\" defaultValue=\"list\">\n      <span uiSegmentedControlIndicator></span>\n      <button uiSegmentedControlItem value=\"list\">List</button>\n      <button uiSegmentedControlItem value=\"grid\">Grid</button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/segmented-control\"\n</script>\n\n<ui-segmented-control aria-label=\"View\" default-value=\"list\">\n  <ui-segmented-control-indicator></ui-segmented-control-indicator>\n  <ui-segmented-control-item value=\"list\">List</ui-segmented-control-item>\n  <ui-segmented-control-item value=\"grid\">Grid</ui-segmented-control-item>\n</ui-segmented-control>"
+    }
+  },
+  "select": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Select,\n  SelectContent,\n  SelectItem,\n  SelectLabel,\n  SelectTrigger,\n  SelectValue,\n} from \"@ui-sdk/react/select\"\n\nfunction Example() {\n  return (\n    <Select placeholder=\"Select a role\">\n      <SelectLabel>Role</SelectLabel>\n      <SelectTrigger>\n        <SelectValue />\n      </SelectTrigger>\n      <SelectContent>\n        <SelectItem value=\"viewer\">Viewer</SelectItem>\n        <SelectItem value=\"editor\">Editor</SelectItem>\n      </SelectContent>\n    </Select>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Select,\n  SelectContent,\n  SelectItem,\n  SelectLabel,\n  SelectTrigger,\n  SelectValue,\n} from \"@ui-sdk/vue/select\"\n</script>\n\n<template>\n  <Select placeholder=\"Select a role\">\n    <SelectLabel>Role</SelectLabel>\n    <SelectTrigger>\n      <SelectValue />\n    </SelectTrigger>\n    <SelectContent>\n      <SelectItem value=\"viewer\">Viewer</SelectItem>\n      <SelectItem value=\"editor\">Editor</SelectItem>\n    </SelectContent>\n  </Select>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Select,\n    SelectContent,\n    SelectItem,\n    SelectLabel,\n    SelectTrigger,\n    SelectValue,\n  } from \"@ui-sdk/svelte/select\"\n</script>\n\n<Select placeholder=\"Select a role\">\n  <SelectLabel>Role</SelectLabel>\n  <SelectTrigger>\n    <SelectValue />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectItem value=\"viewer\">Viewer</SelectItem>\n    <SelectItem value=\"editor\">Editor</SelectItem>\n  </SelectContent>\n</Select>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Select,\n  SelectContent,\n  SelectItem,\n  SelectLabel,\n  SelectTrigger,\n  SelectValue,\n} from \"@ui-sdk/solid/select\"\n\nfunction Example() {\n  return (\n    <Select placeholder=\"Select a role\">\n      <SelectLabel>Role</SelectLabel>\n      <SelectTrigger>\n        <SelectValue />\n      </SelectTrigger>\n      <SelectContent>\n        <SelectItem value=\"viewer\">Viewer</SelectItem>\n        <SelectItem value=\"editor\">Editor</SelectItem>\n      </SelectContent>\n    </Select>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Select,\n  SelectContent,\n  SelectItem,\n  SelectLabel,\n  SelectTrigger,\n  SelectValue,\n} from \"@ui-sdk/angular/select\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Select,\n    SelectContent,\n    SelectItem,\n    SelectLabel,\n    SelectTrigger,\n    SelectValue,\n  ],\n  template: `\n    <ng-container uiSelect placeholder=\"Select a role\">\n      <div uiSelectLabel>Role</div>\n      <button uiSelectTrigger>\n        <span uiSelectValue></span>\n      </button>\n      <div *uiSelectContent>\n        <div uiSelectItem value=\"viewer\">Viewer</div>\n        <div uiSelectItem value=\"editor\">Editor</div>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/select\"\n</script>\n\n<ui-select placeholder=\"Select a role\">\n  <ui-select-label>Role</ui-select-label>\n  <ui-select-trigger>\n    <button>\n      <ui-select-value></ui-select-value>\n    </button>\n  </ui-select-trigger>\n  <ui-select-content>\n    <ui-select-item value=\"viewer\">Viewer</ui-select-item>\n    <ui-select-item value=\"editor\">Editor</ui-select-item>\n  </ui-select-content>\n</ui-select>"
+    }
+  },
+  "separator": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Separator } from \"@ui-sdk/react/separator\"\n\nfunction Profile() {\n  return (\n    <section>\n      <h2>Hollis Grant</h2>\n      <Separator />\n      <p>Designs the billing and onboarding flows.</p>\n    </section>\n  )\n}\n\nexport { Profile }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Separator } from \"@ui-sdk/vue/separator\"\n</script>\n\n<template>\n  <section>\n    <h2>Hollis Grant</h2>\n    <Separator />\n    <p>Designs the billing and onboarding flows.</p>\n  </section>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Separator } from \"@ui-sdk/svelte/separator\"\n</script>\n\n<section>\n  <h2>Hollis Grant</h2>\n  <Separator />\n  <p>Designs the billing and onboarding flows.</p>\n</section>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Separator } from \"@ui-sdk/solid/separator\"\n\nfunction Profile() {\n  return (\n    <section>\n      <h2>Hollis Grant</h2>\n      <Separator />\n      <p>Designs the billing and onboarding flows.</p>\n    </section>\n  )\n}\n\nexport { Profile }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Separator } from \"@ui-sdk/angular/separator\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Separator],\n  template: `\n    <section>\n      <h2>Hollis Grant</h2>\n      <div uiSeparator></div>\n      <p>Designs the billing and onboarding flows.</p>\n    </section>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/separator\"\n</script>\n\n<section>\n  <h2>Hollis Grant</h2>\n  <ui-separator></ui-separator>\n  <p>Designs the billing and onboarding flows.</p>\n</section>"
+    }
+  },
+  "slider": {
+    "react": {
+      "lang": "tsx",
+      "code": "\"use client\"\n\nimport {\n  Slider,\n  SliderValue,\n  SliderControl,\n  SliderTrack,\n  SliderIndicator,\n  SliderThumb,\n} from \"@ui-sdk/react/slider\"\n\nfunction VolumeSlider() {\n  return (\n    <Slider defaultValue={50}>\n      <SliderValue />\n      <SliderControl>\n        <SliderTrack>\n          <SliderIndicator />\n          <SliderThumb aria-label=\"Volume\" />\n        </SliderTrack>\n      </SliderControl>\n    </Slider>\n  )\n}\n\nexport { VolumeSlider }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Slider,\n  SliderValue,\n  SliderControl,\n  SliderTrack,\n  SliderIndicator,\n  SliderThumb,\n} from \"@ui-sdk/vue/slider\"\n</script>\n\n<template>\n  <Slider :default-value=\"50\">\n    <SliderValue />\n    <SliderControl>\n      <SliderTrack>\n        <SliderIndicator />\n        <SliderThumb aria-label=\"Volume\" />\n      </SliderTrack>\n    </SliderControl>\n  </Slider>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Slider,\n    SliderValue,\n    SliderControl,\n    SliderTrack,\n    SliderIndicator,\n    SliderThumb,\n  } from \"@ui-sdk/svelte/slider\"\n</script>\n\n<Slider defaultValue={50}>\n  <SliderValue />\n  <SliderControl>\n    <SliderTrack>\n      <SliderIndicator />\n      <SliderThumb aria-label=\"Volume\" />\n    </SliderTrack>\n  </SliderControl>\n</Slider>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Slider,\n  SliderValue,\n  SliderControl,\n  SliderTrack,\n  SliderIndicator,\n  SliderThumb,\n} from \"@ui-sdk/solid/slider\"\n\nfunction VolumeSlider() {\n  return (\n    <Slider defaultValue={50}>\n      <SliderValue />\n      <SliderControl>\n        <SliderTrack>\n          <SliderIndicator />\n          <SliderThumb aria-label=\"Volume\" />\n        </SliderTrack>\n      </SliderControl>\n    </Slider>\n  )\n}\n\nexport { VolumeSlider }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Slider,\n  SliderValue,\n  SliderControl,\n  SliderTrack,\n  SliderIndicator,\n  SliderThumb,\n} from \"@ui-sdk/angular/slider\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Slider,\n    SliderControl,\n    SliderIndicator,\n    SliderThumb,\n    SliderTrack,\n    SliderValue,\n  ],\n  template: `\n    <div uiSlider [defaultValue]=\"50\">\n      <output uiSliderValue></output>\n      <div uiSliderControl>\n        <div uiSliderTrack>\n          <div uiSliderIndicator></div>\n          <div uiSliderThumb aria-label=\"Volume\"></div>\n        </div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/slider\"\n</script>\n\n<ui-slider default-value=\"50\">\n  <ui-slider-value></ui-slider-value>\n  <ui-slider-control>\n    <ui-slider-track>\n      <ui-slider-indicator></ui-slider-indicator>\n      <ui-slider-thumb aria-label=\"Volume\"></ui-slider-thumb>\n    </ui-slider-track>\n  </ui-slider-control>\n</ui-slider>"
+    }
+  },
+  "switch": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Switch, SwitchThumb } from \"@ui-sdk/react/switch\"\n\nfunction Example() {\n  return (\n    <label>\n      Airplane mode\n      <Switch>\n        <SwitchThumb />\n      </Switch>\n    </label>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Switch, SwitchThumb } from \"@ui-sdk/vue/switch\"\n</script>\n\n<template>\n  <label>\n    Airplane mode\n    <Switch>\n      <SwitchThumb />\n    </Switch>\n  </label>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Switch, SwitchThumb } from \"@ui-sdk/svelte/switch\"\n</script>\n\n<label>\n  Airplane mode\n  <Switch>\n    <SwitchThumb />\n  </Switch>\n</label>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Switch, SwitchThumb } from \"@ui-sdk/solid/switch\"\n\nfunction Example() {\n  return (\n    <label>\n      Airplane mode\n      <Switch>\n        <SwitchThumb />\n      </Switch>\n    </label>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Switch, SwitchThumb } from \"@ui-sdk/angular/switch\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Switch, SwitchThumb],\n  template: `\n    <label>\n      Airplane mode\n      <button uiSwitch>\n        <span uiSwitchThumb></span>\n      </button>\n    </label>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/switch\"\n</script>\n\n<label>\n  Airplane mode\n  <ui-switch>\n    <ui-switch-thumb></ui-switch-thumb>\n  </ui-switch>\n</label>"
+    }
+  },
+  "tabs": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Tabs, TabsList, TabsPanel, TabsTab } from \"@ui-sdk/react/tabs\"\n\nfunction Example() {\n  return (\n    <Tabs defaultValue=\"account\">\n      <TabsList aria-label=\"Settings\">\n        <TabsTab value=\"account\">Account</TabsTab>\n        <TabsTab value=\"password\">Password</TabsTab>\n      </TabsList>\n      <TabsPanel value=\"account\">Manage your profile.</TabsPanel>\n      <TabsPanel value=\"password\">Choose a new password.</TabsPanel>\n    </Tabs>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Tabs, TabsList, TabsPanel, TabsTab } from \"@ui-sdk/vue/tabs\"\n</script>\n\n<template>\n  <Tabs default-value=\"account\">\n    <TabsList aria-label=\"Settings\">\n      <TabsTab value=\"account\">Account</TabsTab>\n      <TabsTab value=\"password\">Password</TabsTab>\n    </TabsList>\n    <TabsPanel value=\"account\">Manage your profile.</TabsPanel>\n    <TabsPanel value=\"password\">Choose a new password.</TabsPanel>\n  </Tabs>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Tabs, TabsList, TabsPanel, TabsTab } from \"@ui-sdk/svelte/tabs\"\n</script>\n\n<Tabs defaultValue=\"account\">\n  <TabsList aria-label=\"Settings\">\n    <TabsTab value=\"account\">Account</TabsTab>\n    <TabsTab value=\"password\">Password</TabsTab>\n  </TabsList>\n  <TabsPanel value=\"account\">Manage your profile.</TabsPanel>\n  <TabsPanel value=\"password\">Choose a new password.</TabsPanel>\n</Tabs>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Tabs, TabsList, TabsPanel, TabsTab } from \"@ui-sdk/solid/tabs\"\n\nfunction Example() {\n  return (\n    <Tabs defaultValue=\"account\">\n      <TabsList aria-label=\"Settings\">\n        <TabsTab value=\"account\">Account</TabsTab>\n        <TabsTab value=\"password\">Password</TabsTab>\n      </TabsList>\n      <TabsPanel value=\"account\">Manage your profile.</TabsPanel>\n      <TabsPanel value=\"password\">Choose a new password.</TabsPanel>\n    </Tabs>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Tabs, TabsList, TabsPanel, TabsTab } from \"@ui-sdk/angular/tabs\"\n\n@Component({\n  selector: \"app-settings\",\n  imports: [Tabs, TabsList, TabsPanel, TabsTab],\n  template: `\n    <div uiTabs defaultValue=\"account\">\n      <div uiTabsList aria-label=\"Settings\">\n        <button uiTabsTab value=\"account\">Account</button>\n        <button uiTabsTab value=\"password\">Password</button>\n      </div>\n      <div uiTabsPanel value=\"account\">Manage your profile.</div>\n      <div uiTabsPanel value=\"password\">Choose a new password.</div>\n    </div>\n  `,\n})\nexport class Settings {}"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/tabs\"\n</script>\n\n<ui-tabs default-value=\"account\">\n  <ui-tabs-list aria-label=\"Settings\">\n    <ui-tabs-tab value=\"account\"\n      ><button type=\"button\">Account</button></ui-tabs-tab\n    >\n    <ui-tabs-tab value=\"password\"\n      ><button type=\"button\">Password</button></ui-tabs-tab\n    >\n  </ui-tabs-list>\n  <ui-tabs-panel value=\"account\">Manage your profile.</ui-tabs-panel>\n  <ui-tabs-panel value=\"password\">Choose a new password.</ui-tabs-panel>\n</ui-tabs>"
+    }
+  },
+  "textarea": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Textarea } from \"@ui-sdk/react/textarea\"\n\nfunction Example() {\n  return <Textarea aria-label=\"Message\" placeholder=\"Type your message here…\" />\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Textarea } from \"@ui-sdk/vue/textarea\"\n</script>\n\n<template>\n  <Textarea aria-label=\"Message\" placeholder=\"Type your message here…\" />\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Textarea } from \"@ui-sdk/svelte/textarea\"\n</script>\n\n<Textarea aria-label=\"Message\" placeholder=\"Type your message here…\" />"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Textarea } from \"@ui-sdk/solid/textarea\"\n\nfunction Example() {\n  return <Textarea aria-label=\"Message\" placeholder=\"Type your message here…\" />\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Textarea } from \"@ui-sdk/angular/textarea\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Textarea],\n  template: `\n    <textarea\n      uiTextarea\n      aria-label=\"Message\"\n      placeholder=\"Type your message here…\"\n    ></textarea>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/textarea\"\n</script>\n\n<ui-textarea>\n  <textarea\n    aria-label=\"Message\"\n    placeholder=\"Type your message here…\"\n  ></textarea>\n</ui-textarea>"
+    }
+  },
+  "time-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Field, FieldLabel } from \"@ui-sdk/react/field\"\nimport { TimeInput } from \"@ui-sdk/react/time-input\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Meeting time</FieldLabel>\n      <TimeInput defaultValue=\"09:30\" />\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Field, FieldLabel } from \"@ui-sdk/vue/field\"\nimport { TimeInput } from \"@ui-sdk/vue/time-input\"\n</script>\n\n<template>\n  <Field>\n    <FieldLabel>Meeting time</FieldLabel>\n    <TimeInput default-value=\"09:30\" />\n  </Field>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { Field, FieldLabel } from \"@ui-sdk/svelte/field\"\n  import { TimeInput } from \"@ui-sdk/svelte/time-input\"\n</script>\n\n<Field>\n  <FieldLabel>Meeting time</FieldLabel>\n  <TimeInput defaultValue=\"09:30\" />\n</Field>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Field, FieldLabel } from \"@ui-sdk/solid/field\"\nimport { TimeInput } from \"@ui-sdk/solid/time-input\"\n\nfunction Example() {\n  return (\n    <Field>\n      <FieldLabel>Meeting time</FieldLabel>\n      <TimeInput defaultValue=\"09:30\" />\n    </Field>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { Field, FieldLabel } from \"@ui-sdk/angular/field\"\nimport { TimeInput } from \"@ui-sdk/angular/time-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Field, FieldLabel, TimeInput],\n  template: `\n    <div uiField>\n      <label uiFieldLabel>Meeting time</label>\n      <div uiTimeInput defaultValue=\"09:30\"></div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/time-input\"\n  import \"@ui-sdk/web/field\"\n</script>\n\n<ui-field>\n  <ui-field-label>Meeting time</ui-field-label>\n  <ui-time-input default-value=\"09:30\"></ui-time-input>\n</ui-field>"
+    }
+  },
+  "timeline": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Timeline,\n  TimelineConnector,\n  TimelineDescription,\n  TimelineItem,\n  TimelineMarker,\n  TimelineTime,\n  TimelineTitle,\n} from \"@ui-sdk/react/timeline\"\n\nfunction Example() {\n  return (\n    <Timeline aria-label=\"Activity\">\n      <TimelineItem>\n        <TimelineMarker />\n        <TimelineConnector />\n        <TimelineTitle>Deployed to production</TimelineTitle>\n        <TimelineTime dateTime=\"2026-11-10T14:32\">2:32 PM</TimelineTime>\n        <TimelineDescription>Version 2.4.1 is live.</TimelineDescription>\n      </TimelineItem>\n    </Timeline>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Timeline,\n  TimelineConnector,\n  TimelineDescription,\n  TimelineItem,\n  TimelineMarker,\n  TimelineTime,\n  TimelineTitle,\n} from \"@ui-sdk/vue/timeline\"\n</script>\n\n<template>\n  <Timeline aria-label=\"Activity\">\n    <TimelineItem>\n      <TimelineMarker />\n      <TimelineConnector />\n      <TimelineTitle>Deployed to production</TimelineTitle>\n      <TimelineTime datetime=\"2026-11-10T14:32\">2:32 PM</TimelineTime>\n      <TimelineDescription>Version 2.4.1 is live.</TimelineDescription>\n    </TimelineItem>\n  </Timeline>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Timeline,\n    TimelineConnector,\n    TimelineDescription,\n    TimelineItem,\n    TimelineMarker,\n    TimelineTime,\n    TimelineTitle,\n  } from \"@ui-sdk/svelte/timeline\"\n</script>\n\n<Timeline aria-label=\"Activity\">\n  <TimelineItem>\n    <TimelineMarker />\n    <TimelineConnector />\n    <TimelineTitle>Deployed to production</TimelineTitle>\n    <TimelineTime datetime=\"2026-11-10T14:32\">2:32 PM</TimelineTime>\n    <TimelineDescription>Version 2.4.1 is live.</TimelineDescription>\n  </TimelineItem>\n</Timeline>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Timeline,\n  TimelineConnector,\n  TimelineDescription,\n  TimelineItem,\n  TimelineMarker,\n  TimelineTime,\n  TimelineTitle,\n} from \"@ui-sdk/solid/timeline\"\n\nfunction Example() {\n  return (\n    <Timeline aria-label=\"Activity\">\n      <TimelineItem>\n        <TimelineMarker />\n        <TimelineConnector />\n        <TimelineTitle>Deployed to production</TimelineTitle>\n        <TimelineTime datetime=\"2026-11-10T14:32\">2:32 PM</TimelineTime>\n        <TimelineDescription>Version 2.4.1 is live.</TimelineDescription>\n      </TimelineItem>\n    </Timeline>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Timeline,\n  TimelineConnector,\n  TimelineDescription,\n  TimelineItem,\n  TimelineMarker,\n  TimelineTime,\n  TimelineTitle,\n} from \"@ui-sdk/angular/timeline\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    Timeline,\n    TimelineConnector,\n    TimelineDescription,\n    TimelineItem,\n    TimelineMarker,\n    TimelineTime,\n    TimelineTitle,\n  ],\n  template: `\n    <div uiTimeline aria-label=\"Activity\">\n      <div uiTimelineItem>\n        <div uiTimelineMarker></div>\n        <div uiTimelineConnector></div>\n        <div uiTimelineTitle>Deployed to production</div>\n        <time uiTimelineTime datetime=\"2026-11-10T14:32\">2:32 PM</time>\n        <div uiTimelineDescription>Version 2.4.1 is live.</div>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/timeline\"\n</script>\n\n<ui-timeline aria-label=\"Activity\">\n  <ui-timeline-item>\n    <ui-timeline-marker></ui-timeline-marker>\n    <ui-timeline-connector></ui-timeline-connector>\n    <ui-timeline-title>Deployed to production</ui-timeline-title>\n    <ui-timeline-time>\n      <time datetime=\"2026-11-10T14:32\">2:32 PM</time>\n    </ui-timeline-time>\n    <ui-timeline-description>Version 2.4.1 is live.</ui-timeline-description>\n  </ui-timeline-item>\n</ui-timeline>"
+    }
+  },
+  "toast": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Toast,\n  ToastDescription,\n  ToastRegion,\n  ToastTitle,\n  toast,\n} from \"@ui-sdk/react/toast\"\n\nfunction Example() {\n  return (\n    <>\n      <button\n        type=\"button\"\n        onClick={() =>\n          toast(\"Event created\", { description: \"Friday at 10:00 AM\" })\n        }\n      >\n        Create Event\n      </button>\n      <ToastRegion>\n        {() => (\n          <Toast>\n            <ToastTitle />\n            <ToastDescription />\n          </Toast>\n        )}\n      </ToastRegion>\n    </>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Toast,\n  ToastDescription,\n  ToastRegion,\n  ToastTitle,\n  toast,\n} from \"@ui-sdk/vue/toast\"\n</script>\n\n<template>\n  <button\n    type=\"button\"\n    @click=\"toast('Event created', { description: 'Friday at 10:00 AM' })\"\n  >\n    Create Event\n  </button>\n  <ToastRegion>\n    <Toast>\n      <ToastTitle />\n      <ToastDescription />\n    </Toast>\n  </ToastRegion>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Toast,\n    ToastDescription,\n    ToastRegion,\n    ToastTitle,\n    toast,\n  } from \"@ui-sdk/svelte/toast\"\n</script>\n\n<button\n  type=\"button\"\n  onclick={() => toast(\"Event created\", { description: \"Friday at 10:00 AM\" })}\n>\n  Create Event\n</button>\n<ToastRegion>\n  <Toast>\n    <ToastTitle />\n    <ToastDescription />\n  </Toast>\n</ToastRegion>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Toast,\n  ToastDescription,\n  ToastRegion,\n  ToastTitle,\n  toast,\n} from \"@ui-sdk/solid/toast\"\n\nfunction Example() {\n  return (\n    <>\n      <button\n        type=\"button\"\n        onClick={() =>\n          toast(\"Event created\", { description: \"Friday at 10:00 AM\" })\n        }\n      >\n        Create Event\n      </button>\n      <ToastRegion>\n        {() => (\n          <Toast>\n            <ToastTitle />\n            <ToastDescription />\n          </Toast>\n        )}\n      </ToastRegion>\n    </>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Toast,\n  ToastDescription,\n  ToastRegion,\n  ToastTitle,\n  toast,\n} from \"@ui-sdk/angular/toast\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Toast, ToastDescription, ToastRegion, ToastTitle],\n  template: `\n    <button\n      type=\"button\"\n      (click)=\"toast('Event created', { description: 'Friday at 10:00 AM' })\"\n    >\n      Create Event\n    </button>\n    <section uiToastRegion #region=\"uiToastRegion\">\n      @for (item of region.state().toasts; track item.toast.id) {\n        <li [uiToast]=\"item.toast\">\n          <div uiToastTitle></div>\n          <div uiToastDescription></div>\n        </li>\n      }\n    </section>\n  `,\n})\nclass Example {\n  readonly toast = toast\n}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import { toast } from \"@ui-sdk/web/toast\"\n\n  document\n    .querySelector(\"#create-event\")\n    .addEventListener(\"click\", () =>\n      toast(\"Event created\", { description: \"Friday at 10:00 AM\" })\n    )\n</script>\n\n<button id=\"create-event\" type=\"button\">Create Event</button>\n<ui-toast-region>\n  <template>\n    <ui-toast>\n      <ui-toast-title></ui-toast-title>\n      <ui-toast-description></ui-toast-description>\n    </ui-toast>\n  </template>\n</ui-toast-region>"
+    }
+  },
+  "toggle": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Toggle, ToggleIcon } from \"@ui-sdk/react/toggle\"\nimport { StarIcon } from \"lucide-react\"\n\nfunction Example() {\n  return (\n    <Toggle aria-label=\"Star\">\n      <ToggleIcon>\n        <StarIcon />\n      </ToggleIcon>\n    </Toggle>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { StarIcon } from \"@lucide/vue\"\nimport { Toggle, ToggleIcon } from \"@ui-sdk/vue/toggle\"\n</script>\n\n<template>\n  <Toggle aria-label=\"Star\">\n    <ToggleIcon>\n      <StarIcon />\n    </ToggleIcon>\n  </Toggle>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import { StarIcon } from \"@lucide/svelte\"\n  import { Toggle, ToggleIcon } from \"@ui-sdk/svelte/toggle\"\n</script>\n\n<Toggle aria-label=\"Star\">\n  <ToggleIcon>\n    <StarIcon />\n  </ToggleIcon>\n</Toggle>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Toggle, ToggleIcon } from \"@ui-sdk/solid/toggle\"\n\nfunction Example() {\n  return (\n    <Toggle aria-label=\"Star\">\n      <ToggleIcon>\n        <svg aria-hidden=\"true\">…</svg>\n      </ToggleIcon>\n    </Toggle>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport { LucideStar } from \"@lucide/angular\"\nimport { Toggle, ToggleIcon } from \"@ui-sdk/angular/toggle\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Toggle, ToggleIcon, LucideStar],\n  template: `\n    <button uiToggle aria-label=\"Star\">\n      <span uiToggleIcon>\n        <svg lucideStar></svg>\n      </span>\n    </button>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/toggle\"\n</script>\n\n<ui-toggle>\n  <button aria-label=\"Star\">\n    <ui-toggle-icon><svg aria-hidden=\"true\">…</svg></ui-toggle-icon>\n  </button>\n</ui-toggle>"
+    }
+  },
+  "token-input": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  TokenInput,\n  TokenInputEditor,\n  type TokenInputValue,\n} from \"@ui-sdk/react/token-input\"\n\nconst draft: TokenInputValue = [\n  \"Explain \",\n  { type: \"file\", value: \"src/routes.ts\", label: \"routes.ts\" },\n]\n\nfunction Example() {\n  return (\n    <TokenInput defaultValue={draft}>\n      <TokenInputEditor aria-label=\"Prompt\" />\n    </TokenInput>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  TokenInput,\n  TokenInputEditor,\n  type TokenInputValue,\n} from \"@ui-sdk/vue/token-input\"\n\nconst draft: TokenInputValue = [\n  \"Explain \",\n  { type: \"file\", value: \"src/routes.ts\", label: \"routes.ts\" },\n]\n</script>\n\n<template>\n  <TokenInput :default-value=\"draft\">\n    <TokenInputEditor aria-label=\"Prompt\" />\n  </TokenInput>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    TokenInput,\n    TokenInputEditor,\n    type TokenInputValue,\n  } from \"@ui-sdk/svelte/token-input\"\n\n  const draft: TokenInputValue = [\n    \"Explain \",\n    { type: \"file\", value: \"src/routes.ts\", label: \"routes.ts\" },\n  ]\n</script>\n\n<TokenInput defaultValue={draft}>\n  <TokenInputEditor aria-label=\"Prompt\" />\n</TokenInput>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  TokenInput,\n  TokenInputEditor,\n  type TokenInputValue,\n} from \"@ui-sdk/solid/token-input\"\n\nconst draft: TokenInputValue = [\n  \"Explain \",\n  { type: \"file\", value: \"src/routes.ts\", label: \"routes.ts\" },\n]\n\nfunction Example() {\n  return (\n    <TokenInput defaultValue={draft}>\n      <TokenInputEditor aria-label=\"Prompt\" />\n    </TokenInput>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  TokenInput,\n  TokenInputEditor,\n  type TokenInputValue,\n} from \"@ui-sdk/angular/token-input\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [TokenInput, TokenInputEditor],\n  template: `\n    <div uiTokenInput [defaultValue]=\"draft\">\n      <div uiTokenInputEditor aria-label=\"Prompt\"></div>\n    </div>\n  `,\n})\nclass Example {\n  readonly draft: TokenInputValue = [\n    \"Explain \",\n    { type: \"file\", value: \"src/routes.ts\", label: \"routes.ts\" },\n  ]\n}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/token-input\"\n</script>\n\n<ui-token-input value=\"Explain [@routes.ts](file:src/routes.ts)\">\n  <ui-token-input-editor aria-label=\"Prompt\"></ui-token-input-editor>\n</ui-token-input>"
+    }
+  },
+  "toolbar": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Toolbar, ToolbarButton, ToolbarSeparator } from \"@ui-sdk/react/toolbar\"\n\nfunction Example() {\n  return (\n    <Toolbar aria-label=\"Formatting\">\n      <ToolbarButton>Undo</ToolbarButton>\n      <ToolbarButton>Redo</ToolbarButton>\n      <ToolbarSeparator />\n      <ToolbarButton>Insert Link</ToolbarButton>\n    </Toolbar>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Toolbar, ToolbarButton, ToolbarSeparator } from \"@ui-sdk/vue/toolbar\"\n</script>\n\n<template>\n  <Toolbar aria-label=\"Formatting\">\n    <ToolbarButton>Undo</ToolbarButton>\n    <ToolbarButton>Redo</ToolbarButton>\n    <ToolbarSeparator />\n    <ToolbarButton>Insert Link</ToolbarButton>\n  </Toolbar>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Toolbar,\n    ToolbarButton,\n    ToolbarSeparator,\n  } from \"@ui-sdk/svelte/toolbar\"\n</script>\n\n<Toolbar aria-label=\"Formatting\">\n  <ToolbarButton>Undo</ToolbarButton>\n  <ToolbarButton>Redo</ToolbarButton>\n  <ToolbarSeparator />\n  <ToolbarButton>Insert Link</ToolbarButton>\n</Toolbar>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Toolbar, ToolbarButton, ToolbarSeparator } from \"@ui-sdk/solid/toolbar\"\n\nfunction Example() {\n  return (\n    <Toolbar aria-label=\"Formatting\">\n      <ToolbarButton>Undo</ToolbarButton>\n      <ToolbarButton>Redo</ToolbarButton>\n      <ToolbarSeparator />\n      <ToolbarButton>Insert Link</ToolbarButton>\n    </Toolbar>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Toolbar,\n  ToolbarButton,\n  ToolbarSeparator,\n} from \"@ui-sdk/angular/toolbar\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Toolbar, ToolbarButton, ToolbarSeparator],\n  template: `\n    <div uiToolbar aria-label=\"Formatting\">\n      <button uiToolbarButton>Undo</button>\n      <button uiToolbarButton>Redo</button>\n      <div uiToolbarSeparator></div>\n      <button uiToolbarButton>Insert Link</button>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/toolbar\"\n</script>\n\n<ui-toolbar aria-label=\"Formatting\">\n  <ui-toolbar-button><button>Undo</button></ui-toolbar-button>\n  <ui-toolbar-button><button>Redo</button></ui-toolbar-button>\n  <ui-toolbar-separator></ui-toolbar-separator>\n  <ui-toolbar-button><button>Insert Link</button></ui-toolbar-button>\n</ui-toolbar>"
+    }
+  },
+  "tooltip": {
+    "react": {
+      "lang": "tsx",
+      "code": "import { Tooltip, TooltipContent, TooltipTrigger } from \"@ui-sdk/react/tooltip\"\n\nfunction Example() {\n  return (\n    <Tooltip>\n      <TooltipTrigger>Share</TooltipTrigger>\n      <TooltipContent>Anyone with the link can view</TooltipContent>\n    </Tooltip>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport { Tooltip, TooltipContent, TooltipTrigger } from \"@ui-sdk/vue/tooltip\"\n</script>\n\n<template>\n  <Tooltip>\n    <TooltipTrigger>Share</TooltipTrigger>\n    <TooltipContent>Anyone with the link can view</TooltipContent>\n  </Tooltip>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Tooltip,\n    TooltipContent,\n    TooltipTrigger,\n  } from \"@ui-sdk/svelte/tooltip\"\n</script>\n\n<Tooltip>\n  <TooltipTrigger>Share</TooltipTrigger>\n  <TooltipContent>Anyone with the link can view</TooltipContent>\n</Tooltip>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import { Tooltip, TooltipContent, TooltipTrigger } from \"@ui-sdk/solid/tooltip\"\n\nfunction Example() {\n  return (\n    <Tooltip>\n      <TooltipTrigger>Share</TooltipTrigger>\n      <TooltipContent>Anyone with the link can view</TooltipContent>\n    </Tooltip>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Tooltip,\n  TooltipContent,\n  TooltipTrigger,\n} from \"@ui-sdk/angular/tooltip\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Tooltip, TooltipContent, TooltipTrigger],\n  template: `\n    <ng-container uiTooltip>\n      <button uiTooltipTrigger>Share</button>\n      <div *uiTooltipContent>Anyone with the link can view</div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/tooltip\"\n</script>\n\n<ui-tooltip>\n  <ui-tooltip-trigger><button>Share</button></ui-tooltip-trigger>\n  <ui-tooltip-content>Anyone with the link can view</ui-tooltip-content>\n</ui-tooltip>"
+    }
+  },
+  "tree": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Tree,\n  TreeGroup,\n  TreeItem,\n  TreeItemIndicator,\n  TreeItemLabel,\n} from \"@ui-sdk/react/tree\"\n\nfunction Example() {\n  return (\n    <Tree aria-label=\"Project files\">\n      <TreeItem value=\"src\">\n        <TreeItemLabel>\n          <TreeItemIndicator>›</TreeItemIndicator>\n          src\n        </TreeItemLabel>\n        <TreeGroup>\n          <TreeItem value=\"src/index.ts\">\n            <TreeItemLabel>index.ts</TreeItemLabel>\n          </TreeItem>\n        </TreeGroup>\n      </TreeItem>\n      <TreeItem value=\"package.json\">\n        <TreeItemLabel>package.json</TreeItemLabel>\n      </TreeItem>\n    </Tree>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Tree,\n  TreeGroup,\n  TreeItem,\n  TreeItemIndicator,\n  TreeItemLabel,\n} from \"@ui-sdk/vue/tree\"\n</script>\n\n<template>\n  <Tree aria-label=\"Project files\">\n    <TreeItem value=\"src\">\n      <TreeItemLabel>\n        <TreeItemIndicator>›</TreeItemIndicator>\n        src\n      </TreeItemLabel>\n      <TreeGroup>\n        <TreeItem value=\"src/index.ts\">\n          <TreeItemLabel>index.ts</TreeItemLabel>\n        </TreeItem>\n      </TreeGroup>\n    </TreeItem>\n    <TreeItem value=\"package.json\">\n      <TreeItemLabel>package.json</TreeItemLabel>\n    </TreeItem>\n  </Tree>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Tree,\n    TreeGroup,\n    TreeItem,\n    TreeItemIndicator,\n    TreeItemLabel,\n  } from \"@ui-sdk/svelte/tree\"\n</script>\n\n<Tree aria-label=\"Project files\">\n  <TreeItem value=\"src\">\n    <TreeItemLabel>\n      <TreeItemIndicator>›</TreeItemIndicator>\n      src\n    </TreeItemLabel>\n    <TreeGroup>\n      <TreeItem value=\"src/index.ts\">\n        <TreeItemLabel>index.ts</TreeItemLabel>\n      </TreeItem>\n    </TreeGroup>\n  </TreeItem>\n  <TreeItem value=\"package.json\">\n    <TreeItemLabel>package.json</TreeItemLabel>\n  </TreeItem>\n</Tree>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Tree,\n  TreeGroup,\n  TreeItem,\n  TreeItemIndicator,\n  TreeItemLabel,\n} from \"@ui-sdk/solid/tree\"\n\nfunction Example() {\n  return (\n    <Tree aria-label=\"Project files\">\n      <TreeItem value=\"src\">\n        <TreeItemLabel>\n          <TreeItemIndicator>›</TreeItemIndicator>\n          src\n        </TreeItemLabel>\n        <TreeGroup>\n          <TreeItem value=\"src/index.ts\">\n            <TreeItemLabel>index.ts</TreeItemLabel>\n          </TreeItem>\n        </TreeGroup>\n      </TreeItem>\n      <TreeItem value=\"package.json\">\n        <TreeItemLabel>package.json</TreeItemLabel>\n      </TreeItem>\n    </Tree>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Tree,\n  TreeGroup,\n  TreeItem,\n  TreeItemIndicator,\n  TreeItemLabel,\n} from \"@ui-sdk/angular/tree\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Tree, TreeGroup, TreeItem, TreeItemIndicator, TreeItemLabel],\n  template: `\n    <div uiTree aria-label=\"Project files\">\n      <div uiTreeItem value=\"src\">\n        <span uiTreeItemLabel>\n          <span uiTreeItemIndicator>›</span>\n          src\n        </span>\n        <div uiTreeGroup>\n          <div uiTreeItem value=\"src/index.ts\">\n            <span uiTreeItemLabel>index.ts</span>\n          </div>\n        </div>\n      </div>\n      <div uiTreeItem value=\"package.json\">\n        <span uiTreeItemLabel>package.json</span>\n      </div>\n    </div>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/tree\"\n</script>\n\n<ui-tree aria-label=\"Project files\">\n  <ui-tree-item value=\"src\">\n    <ui-tree-item-label>\n      <ui-tree-item-indicator>›</ui-tree-item-indicator>\n      src\n    </ui-tree-item-label>\n    <ui-tree-group>\n      <ui-tree-item value=\"src/index.ts\">\n        <ui-tree-item-label>index.ts</ui-tree-item-label>\n      </ui-tree-item>\n    </ui-tree-group>\n  </ui-tree-item>\n  <ui-tree-item value=\"package.json\">\n    <ui-tree-item-label>package.json</ui-tree-item-label>\n  </ui-tree-item>\n</ui-tree>"
+    }
+  },
+  "trigger-menu": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  TriggerMenu,\n  TriggerMenuContent,\n  TriggerMenuInput,\n  TriggerMenuItem,\n  TriggerMenuList,\n} from \"@ui-sdk/react/trigger-menu\"\n\nfunction Example() {\n  return (\n    <TriggerMenu triggers={[{ char: \"@\" }]}>\n      <TriggerMenuInput\n        aria-label=\"Message\"\n        placeholder=\"Type @ to mention someone…\"\n      />\n      <TriggerMenuContent>\n        <TriggerMenuList>\n          <TriggerMenuItem value=\"hollis\" label=\"Hollis Grant\">\n            Hollis Grant\n          </TriggerMenuItem>\n          <TriggerMenuItem value=\"ines\" label=\"Inès Moreau\">\n            Inès Moreau\n          </TriggerMenuItem>\n        </TriggerMenuList>\n      </TriggerMenuContent>\n    </TriggerMenu>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  TriggerMenu,\n  TriggerMenuContent,\n  TriggerMenuInput,\n  TriggerMenuItem,\n  TriggerMenuList,\n} from \"@ui-sdk/vue/trigger-menu\"\n</script>\n\n<template>\n  <TriggerMenu :triggers=\"[{ char: '@' }]\">\n    <TriggerMenuInput\n      aria-label=\"Message\"\n      placeholder=\"Type @ to mention someone…\"\n    />\n    <TriggerMenuContent>\n      <TriggerMenuList>\n        <TriggerMenuItem value=\"hollis\" label=\"Hollis Grant\"\n          >Hollis Grant</TriggerMenuItem\n        >\n        <TriggerMenuItem value=\"ines\" label=\"Inès Moreau\"\n          >Inès Moreau</TriggerMenuItem\n        >\n      </TriggerMenuList>\n    </TriggerMenuContent>\n  </TriggerMenu>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    TriggerMenu,\n    TriggerMenuContent,\n    TriggerMenuInput,\n    TriggerMenuItem,\n    TriggerMenuList,\n  } from \"@ui-sdk/svelte/trigger-menu\"\n</script>\n\n<TriggerMenu triggers={[{ char: \"@\" }]}>\n  <TriggerMenuInput\n    aria-label=\"Message\"\n    placeholder=\"Type @ to mention someone…\"\n  />\n  <TriggerMenuContent>\n    <TriggerMenuList>\n      <TriggerMenuItem value=\"hollis\" label=\"Hollis Grant\">\n        Hollis Grant\n      </TriggerMenuItem>\n      <TriggerMenuItem value=\"ines\" label=\"Inès Moreau\">\n        Inès Moreau\n      </TriggerMenuItem>\n    </TriggerMenuList>\n  </TriggerMenuContent>\n</TriggerMenu>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  TriggerMenu,\n  TriggerMenuContent,\n  TriggerMenuInput,\n  TriggerMenuItem,\n  TriggerMenuList,\n} from \"@ui-sdk/solid/trigger-menu\"\n\nfunction Example() {\n  return (\n    <TriggerMenu triggers={[{ char: \"@\" }]}>\n      <TriggerMenuInput\n        aria-label=\"Message\"\n        placeholder=\"Type @ to mention someone…\"\n      />\n      <TriggerMenuContent>\n        <TriggerMenuList>\n          <TriggerMenuItem value=\"hollis\" label=\"Hollis Grant\">\n            Hollis Grant\n          </TriggerMenuItem>\n          <TriggerMenuItem value=\"ines\" label=\"Inès Moreau\">\n            Inès Moreau\n          </TriggerMenuItem>\n        </TriggerMenuList>\n      </TriggerMenuContent>\n    </TriggerMenu>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  TriggerMenu,\n  TriggerMenuContent,\n  TriggerMenuInput,\n  TriggerMenuItem,\n  TriggerMenuList,\n} from \"@ui-sdk/angular/trigger-menu\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [\n    TriggerMenu,\n    TriggerMenuContent,\n    TriggerMenuInput,\n    TriggerMenuItem,\n    TriggerMenuList,\n  ],\n  template: `\n    <ng-container uiTriggerMenu [triggers]=\"[{ char: '@' }]\">\n      <textarea\n        uiTriggerMenuInput\n        aria-label=\"Message\"\n        placeholder=\"Type @ to mention someone…\"\n      ></textarea>\n      <div *uiTriggerMenuContent>\n        <div uiTriggerMenuList>\n          <div uiTriggerMenuItem value=\"hollis\" label=\"Hollis Grant\">\n            Hollis Grant\n          </div>\n          <div uiTriggerMenuItem value=\"ines\" label=\"Inès Moreau\">\n            Inès Moreau\n          </div>\n        </div>\n      </div>\n    </ng-container>\n  `,\n})\nclass Example {}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<script type=\"module\">\n  import \"@ui-sdk/web/trigger-menu\"\n\n  document.querySelector(\"ui-trigger-menu\").triggers = [{ char: \"@\" }]\n</script>\n\n<ui-trigger-menu>\n  <ui-trigger-menu-input>\n    <textarea\n      aria-label=\"Message\"\n      placeholder=\"Type @ to mention someone…\"\n    ></textarea>\n  </ui-trigger-menu-input>\n  <ui-trigger-menu-content>\n    <ui-trigger-menu-list>\n      <ui-trigger-menu-item value=\"hollis\" label=\"Hollis Grant\"\n        >Hollis Grant</ui-trigger-menu-item\n      >\n      <ui-trigger-menu-item value=\"ines\" label=\"Inès Moreau\"\n        >Inès Moreau</ui-trigger-menu-item\n      >\n    </ui-trigger-menu-list>\n  </ui-trigger-menu-content>\n</ui-trigger-menu>"
+    }
+  },
+  "waterfall": {
+    "react": {
+      "lang": "tsx",
+      "code": "import {\n  Waterfall,\n  WaterfallBar,\n  WaterfallRow,\n  WaterfallRowHeader,\n  type WaterfallData,\n} from \"@ui-sdk/react/waterfall\"\n\nconst requests: WaterfallData = [\n  { value: \"document\", label: \"/\", start: 0, duration: 182 },\n  { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n]\n\nfunction Example() {\n  return (\n    <Waterfall aria-label=\"Network requests\" items={requests}>\n      {requests.map((request) => (\n        <WaterfallRow key={request.value} value={request.value}>\n          <WaterfallRowHeader>{request.label}</WaterfallRowHeader>\n          <WaterfallBar />\n        </WaterfallRow>\n      ))}\n    </Waterfall>\n  )\n}\n\nexport { Example }"
+    },
+    "vue": {
+      "lang": "vue",
+      "code": "<script setup lang=\"ts\">\nimport {\n  Waterfall,\n  WaterfallBar,\n  WaterfallRow,\n  WaterfallRowHeader,\n  type WaterfallData,\n} from \"@ui-sdk/vue/waterfall\"\n\nconst requests: WaterfallData = [\n  { value: \"document\", label: \"/\", start: 0, duration: 182 },\n  { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n]\n</script>\n\n<template>\n  <Waterfall aria-label=\"Network requests\" :items=\"requests\">\n    <WaterfallRow\n      v-for=\"request in requests\"\n      :key=\"request.value\"\n      :value=\"request.value\"\n    >\n      <WaterfallRowHeader>{{ request.label }}</WaterfallRowHeader>\n      <WaterfallBar />\n    </WaterfallRow>\n  </Waterfall>\n</template>"
+    },
+    "svelte": {
+      "lang": "svelte",
+      "code": "<script lang=\"ts\">\n  import {\n    Waterfall,\n    WaterfallBar,\n    WaterfallRow,\n    WaterfallRowHeader,\n    type WaterfallData,\n  } from \"@ui-sdk/svelte/waterfall\"\n\n  const requests: WaterfallData = [\n    { value: \"document\", label: \"/\", start: 0, duration: 182 },\n    { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n  ]\n</script>\n\n<Waterfall aria-label=\"Network requests\" items={requests}>\n  {#each requests as request (request.value)}\n    <WaterfallRow value={request.value}>\n      <WaterfallRowHeader>{request.label}</WaterfallRowHeader>\n      <WaterfallBar />\n    </WaterfallRow>\n  {/each}\n</Waterfall>"
+    },
+    "solid": {
+      "lang": "tsx",
+      "code": "import {\n  Waterfall,\n  WaterfallBar,\n  WaterfallRow,\n  WaterfallRowHeader,\n  type WaterfallData,\n} from \"@ui-sdk/solid/waterfall\"\nimport { For } from \"solid-js\"\n\nconst requests: WaterfallData = [\n  { value: \"document\", label: \"/\", start: 0, duration: 182 },\n  { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n]\n\nfunction Example() {\n  return (\n    <Waterfall aria-label=\"Network requests\" items={requests}>\n      <For each={requests}>\n        {(request) => (\n          <WaterfallRow value={request.value}>\n            <WaterfallRowHeader>{request.label}</WaterfallRowHeader>\n            <WaterfallBar />\n          </WaterfallRow>\n        )}\n      </For>\n    </Waterfall>\n  )\n}\n\nexport { Example }"
+    },
+    "angular": {
+      "lang": "ts",
+      "code": "import { Component } from \"@angular/core\"\nimport {\n  Waterfall,\n  WaterfallBar,\n  WaterfallRow,\n  WaterfallRowHeader,\n  type WaterfallData,\n} from \"@ui-sdk/angular/waterfall\"\n\n@Component({\n  selector: \"app-example\",\n  imports: [Waterfall, WaterfallBar, WaterfallRow, WaterfallRowHeader],\n  template: `\n    <div uiWaterfall aria-label=\"Network requests\" [items]=\"requests\">\n      @for (request of requests; track request.value) {\n        <div uiWaterfallRow [value]=\"request.value\">\n          <div uiWaterfallRowHeader>{{ request.label }}</div>\n          <div uiWaterfallBar></div>\n        </div>\n      }\n    </div>\n  `,\n})\nclass Example {\n  readonly requests: WaterfallData = [\n    { value: \"document\", label: \"/\", start: 0, duration: 182 },\n    { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n  ]\n}\n\nexport { Example }"
+    },
+    "web": {
+      "lang": "html",
+      "code": "<ui-waterfall aria-label=\"Network requests\">\n  <ui-waterfall-row value=\"document\">\n    <ui-waterfall-row-header>/</ui-waterfall-row-header>\n    <ui-waterfall-bar></ui-waterfall-bar>\n  </ui-waterfall-row>\n  <ui-waterfall-row value=\"script\">\n    <ui-waterfall-row-header>app.js</ui-waterfall-row-header>\n    <ui-waterfall-bar></ui-waterfall-bar>\n  </ui-waterfall-row>\n</ui-waterfall>\n\n<script type=\"module\">\n  import \"@ui-sdk/web/waterfall\"\n\n  document.querySelector(\"ui-waterfall\").items = [\n    { value: \"document\", label: \"/\", start: 0, duration: 182 },\n    { value: \"script\", label: \"app.js\", start: 192, duration: 410 },\n  ]\n</script>"
+    }
+  }
+}

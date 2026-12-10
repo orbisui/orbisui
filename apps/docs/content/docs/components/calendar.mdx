@@ -1,0 +1,28 @@
+---
+title: Calendar
+description: A month grid for picking one date, several, or a range.
+---
+
+<Preview name="CalendarDemo" />
+
+## Usage
+
+<Usage component="calendar" />
+
+Previous and next are ghost buttons. Set `--calendar-day` to size the cells.
+
+## Range
+
+<Preview name="CalendarRangeDemo" />
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `calendar` | `data-mode` `data-readonly` `data-disabled` |
+| `calendar-previous` | `data-disabled` |
+| `calendar-next` | `data-disabled` |
+| `calendar-heading` |  |
+| `calendar-grid` | `data-disabled` |
+| `calendar-weekday` |  |
+| `calendar-day` | `data-selected` `data-today` `data-outside` `data-unavailable` `data-disabled` `data-range-start` `data-range-middle` `data-range-end` `data-preview` |

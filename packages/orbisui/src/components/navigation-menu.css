@@ -1,0 +1,55 @@
+/*
+ * UI SDK measures the open panel into --viewport-width/--viewport-height and the hovered
+ * item into --active-item-*; this sizes the viewport, slides panels and moves the indicator.
+ */
+[data-slot="navigation-menu-list"][data-orientation="vertical"] {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+[data-slot="navigation-menu-viewport"] {
+  width: var(--viewport-width);
+  max-width: calc(100vw - 1rem);
+  height: var(--viewport-height);
+}
+
+[data-slot="navigation-menu-viewport"] [data-slot="navigation-menu-content"]:not([popover]) {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  transition:
+    opacity 150ms ease,
+    translate 150ms ease;
+
+  &:is([data-starting-style], [data-ending-style])[data-motion] {
+    opacity: 0;
+  }
+
+  &:is([data-motion="from-end"][data-starting-style], [data-motion="to-end"][data-ending-style]) {
+    translate: 2rem 0;
+  }
+
+  &:is(
+      [data-motion="from-start"][data-starting-style],
+      [data-motion="to-start"][data-ending-style]
+    ) {
+    translate: -2rem 0;
+  }
+}
+
+[data-slot="navigation-menu-indicator"] {
+  position: absolute;
+  top: calc(var(--active-item-top) + var(--active-item-height));
+
+  /* UI SDK measures the active item from the left edge. */
+  /* stylelint-disable-next-line property-disallowed-list */
+  left: var(--active-item-left);
+  width: var(--active-item-width);
+  transition-property: top, left, width, opacity;
+  transition-duration: 150ms;
+  opacity: 0;
+
+  &[data-visible] {
+    opacity: 1;
+  }
+}

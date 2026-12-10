@@ -1,0 +1,52 @@
+/* Toolbar: a bar of ghost buttons, links, toggles and a small input. */
+[data-slot="toolbar"] {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  max-width: 100%;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background-color: var(--background);
+  box-shadow: var(--shadow-xs);
+
+  &[data-orientation="vertical"] {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+[data-slot="toolbar-input"] {
+  width: 9rem;
+}
+
+[data-slot="toolbar-group"],
+[data-slot="toolbar"] [data-slot="toggle-group"] {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  border: 0;
+
+  &[data-orientation="vertical"] {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+[data-slot="toolbar-separator"] {
+  flex-shrink: 0;
+  align-self: stretch;
+  background-color: var(--border);
+
+  &[data-orientation="vertical"] {
+    width: 1px;
+    margin-block: 0.25rem;
+  }
+
+  &[data-orientation="horizontal"] {
+    height: 1px;
+    margin-inline: 0.25rem;
+  }
+}

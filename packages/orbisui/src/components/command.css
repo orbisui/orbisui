@@ -1,0 +1,25 @@
+/* UI SDK's command input sits beside its icon in one row, shadcn/ui's command-input-wrapper. */
+[data-slot="command"] > :has(> [data-slot="command-input"]) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  & > svg {
+    flex-shrink: 0;
+    width: 1rem;
+    height: 1rem;
+    opacity: 0.5;
+  }
+}
+
+[data-slot="command-list"] {
+  overscroll-behavior: contain;
+
+  &[data-has-icons] [data-slot="command-item"]:not([data-has-icon]) {
+    padding-inline-start: 2rem;
+  }
+}
+
+[data-slot="command-item"][data-pending] {
+  cursor: progress;
+}

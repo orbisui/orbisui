@@ -1,0 +1,43 @@
+---
+title: Styles
+description: All eight of shadcn/ui's styles, for shape and density. Pick one; any theme works with it.
+---
+
+Themes set colors. **Styles** set shape and density: how tall controls are, how round their corners, whether fields are outlined or filled, whether things cast a shadow, and how much room menus, popups, dialogs and cards leave inside. They are shadcn/ui's styles, so an OrbisUI app matches a shadcn/ui project that uses the same one.
+
+<Preview name="StylesDemo" />
+
+## Pick a style
+
+```css title="app.css"
+@plugin "orbisui" {
+  style: nova;
+}
+```
+
+| Style | |
+| --- | --- |
+| `vega` | The default. shadcn/ui's classic look: `h-9` controls, `md` corners, light shadows. |
+| `nova` | Compact: `h-8` controls, rounder corners, no shadows, tighter menus, dialogs and cards. |
+| `luma` | Soft: pill controls on filled, borderless fields, deeply rounded surfaces, soft shadows. |
+| `lyra` | Boxy: square corners everywhere, `h-8` controls with small text. Pairs well with a monospace font. |
+| `maia` | Rounded: pill controls on lightly filled fields, generous menu rows, thick tracks. |
+| `mira` | Dense: `h-7` controls with small text, for data-heavy screens. |
+| `rhea` | Friendly: `h-8` rounded controls on filled, borderless fields, large rounded surfaces. |
+| `sera` | Editorial: tall square controls, uppercase buttons, underlined fields, roomy cards. |
+
+Each style is compiled from shadcn/ui's own style file (`style-nova.css` and so on), so a part looks exactly as it does in a shadcn/ui project with that style. It changes no colors, so it works with every [base color and theme](/docs/theming), and an unknown name falls back to `vega` with a warning.
+
+## Change one part of a style
+
+Every rule OrbisUI emits has zero specificity, so a Tailwind class or a line of your own CSS wins, as a `className` does on a shadcn/ui component:
+
+```html
+<Button className="rounded-full">Pill</Button>
+```
+
+```css
+[data-slot="dialog-content"] {
+  max-width: 32rem;
+}
+```

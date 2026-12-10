@@ -1,0 +1,23 @@
+---
+title: Alert
+description: A callout for important information.
+---
+
+<Preview name="AlertDemo" />
+
+UI SDK has no alert primitive, so this one is plain HTML with classes. It works in any framework, ships only if you use it, and follows the theme. An optional icon goes first, then a title and a description. Add `role="alert"` for urgent messages, `role="status"` for the rest.
+
+```html
+<div class="alert alert-destructive" role="alert">
+  <svg>…</svg>
+  <p class="alert-title">Couldn't save your changes</p>
+  <p class="alert-description">Check your connection and try again.</p>
+</div>
+```
+
+## Reference
+
+| Class | shadcn/ui |
+| --- | --- |
+| `alert` `alert-title` `alert-description` `alert-action` | `Alert` and its parts |
+| `alert-destructive` | `variant="destructive"` |

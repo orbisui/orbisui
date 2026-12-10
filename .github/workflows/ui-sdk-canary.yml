@@ -1,0 +1,30 @@
+name: ui-sdk canary
+
+# Nightly: run the cross-framework suite against ui-sdk's newest beta, so renamed slots or
+# changed state attributes show up here before users hit them.
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Upgrade ui-sdk to the newest beta
+        run: pnpm -r update "@ui-sdk/*@beta"
+      - run: pnpm --filter orbisui build
+      - run: pnpm --filter orbisui-tests exec playwright install --with-deps chromium
+      - run: pnpm test:visual
+        env:
+          CI: "true"

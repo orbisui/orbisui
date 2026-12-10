@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/orbisui/orbisui/discussions
+    about: Ask how to do something, or share an idea, in Discussions.
+  - name: Security vulnerability
+    url: https://github.com/orbisui/orbisui/security/advisories/new
+    about: Report it privately, not in a public issue.
+  - name: A UI SDK behavior bug
+    url: https://github.com/vercel-labs/ui/issues
+    about: If a component behaves wrong without OrbisUI too, report it to UI SDK.

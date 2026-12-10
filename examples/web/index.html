@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrbisUI · Web Components</title>
+  </head>
+  <body>
+    <!-- Keep in sync with every other example: the visual tests compare them pixel for pixel. -->
+    <main>
+      <h1>OrbisUI kitchen sink</h1>
+      <section class="demo-row" data-testid="buttons">
+        <ui-button><button type="button">Default</button></ui-button>
+        <ui-button><button type="button" class="btn-secondary">Secondary</button></ui-button>
+        <ui-button><button type="button" class="btn-outline">Outline</button></ui-button>
+        <ui-button><button type="button" class="btn-ghost">Ghost</button></ui-button>
+        <ui-button><button type="button" class="btn-destructive">Destructive</button></ui-button>
+        <ui-button><button type="button" class="btn-xs">Extra small</button></ui-button>
+        <ui-button><button type="button" class="btn-link">Link</button></ui-button>
+        <ui-button><button type="button" class="btn-sm">Small</button></ui-button>
+        <ui-button><button type="button" class="btn-lg btn-outline">Large</button></ui-button>
+        <ui-button disabled><button type="button">Disabled</button></ui-button>
+      </section>
+      <section data-testid="fields">
+        <ui-field>
+          <ui-field-label>Email</ui-field-label>
+          <ui-input><input placeholder="you@example.com" /></ui-input>
+          <ui-field-description>We never share it.</ui-field-description>
+        </ui-field>
+      </section>
+      <section data-testid="dialog">
+        <ui-dialog>
+          <ui-dialog-trigger><button type="button">Share</button></ui-dialog-trigger>
+          <ui-dialog-backdrop hidden></ui-dialog-backdrop>
+          <ui-dialog-content hidden>
+            <div data-slot="stack">
+              <ui-dialog-title>Share link</ui-dialog-title>
+              <ui-dialog-description>Anyone who has this link will be able to view this.</ui-dialog-description>
+            </div>
+            <ui-field>
+              <ui-field-label>Link</ui-field-label>
+              <ui-input><input value="https://example.com/project" readonly /></ui-input>
+            </ui-field>
+            <div data-slot="row">
+              <ui-dialog-close><button type="button" data-variant="solid">Done</button></ui-dialog-close>
+            </div>
+            <ui-dialog-close><button type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></ui-dialog-close>
+          </ui-dialog-content>
+        </ui-dialog>
+      </section>
+      <section class="demo-row" data-testid="choices">
+        <label>
+          <ui-checkbox default-checked><ui-checkbox-indicator></ui-checkbox-indicator></ui-checkbox>
+          Remember me
+        </label>
+        <ui-radio-group default-value="email" aria-label="Contact">
+          <label>
+            <ui-radio value="email"><ui-radio-indicator></ui-radio-indicator></ui-radio>
+            Email
+          </label>
+          <label>
+            <ui-radio value="sms"><ui-radio-indicator></ui-radio-indicator></ui-radio>
+            SMS
+          </label>
+        </ui-radio-group>
+        <label>
+          <ui-switch default-checked><ui-switch-thumb></ui-switch-thumb></ui-switch>
+          Notifications
+        </label>
+      </section>
+      <section data-testid="select">
+        <ui-select placeholder="Select a role">
+          <ui-select-label>Role</ui-select-label>
+          <ui-select-trigger><button type="button"><ui-select-value></ui-select-value></button></ui-select-trigger>
+          <ui-select-content>
+            <ui-select-item value="viewer">Viewer<ui-select-item-indicator></ui-select-item-indicator></ui-select-item>
+            <ui-select-item value="editor">Editor<ui-select-item-indicator></ui-select-item-indicator></ui-select-item>
+            <ui-select-item value="owner">Owner<ui-select-item-indicator></ui-select-item-indicator></ui-select-item>
+          </ui-select-content>
+        </ui-select>
+      </section>
+      <section data-testid="tabs">
+        <ui-tabs default-value="account">
+          <ui-tabs-list aria-label="Settings">
+            <ui-tabs-tab value="account"><button type="button">Account</button></ui-tabs-tab>
+            <ui-tabs-tab value="password"><button type="button">Password</button></ui-tabs-tab>
+            <ui-tabs-indicator></ui-tabs-indicator>
+          </ui-tabs-list>
+          <ui-tabs-panel value="account">Manage your profile.</ui-tabs-panel>
+          <ui-tabs-panel value="password">Choose a new password.</ui-tabs-panel>
+        </ui-tabs>
+      </section>
+      <section data-testid="progress">
+        <ui-progress value="60">
+          <ui-progress-label>Upload</ui-progress-label>
+          <ui-progress-value></ui-progress-value>
+          <ui-progress-track><ui-progress-indicator></ui-progress-indicator></ui-progress-track>
+        </ui-progress>
+      </section>
+      <section data-testid="elements">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Pro plan</h2>
+            <p class="card-description">Billed yearly.</p>
+          </div>
+          <span class="badge badge-secondary">New</span>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

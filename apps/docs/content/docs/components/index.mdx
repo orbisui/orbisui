@@ -1,0 +1,33 @@
+---
+title: Components overview
+description: Every UI SDK component OrbisUI styles.
+---
+
+Every UI SDK component, in the same order and at the same names as [UI SDK's own list](https://ui-sdk.dev/docs/react/components). OrbisUI styles them as soon as UI SDK renders them, in all six frameworks, with no classes: it targets the `data-slot` and state attributes UI SDK puts on every part. Classes are only for shadcn/ui's variants (`btn-outline`, `btn-sm`).
+
+Every UI SDK component that renders parts is styled. For cards, badges, tables and other things UI SDK has no behavior for, see [Elements](/docs/elements).
+
+<Catalog kind="components" />
+
+## How they're styled
+
+Each part gets the classes shadcn/ui's own UI SDK components give it, compiled from your chosen [style](/docs/styles). Parts shadcn/ui has no component for take the look of the nearest one:
+
+- **Input:** number, password, date and time inputs, the token input and the date picker's input are shadcn/ui's InputGroup.
+- **Button:** every trigger and close button is a Button, in the variant shadcn/ui would give it (outline for dialog triggers, ghost for calendar arrows).
+- **Select and Combobox:** listboxes are a select's list; autocompletes are a combobox.
+- **Dropdown Menu:** trigger menus.
+- **Tabs:** segmented controls.
+- **Progress:** meters.
+
+## Icons
+
+Where UI SDK expects an icon you didn't provide (a select's chevron, a checkbox's check, a number input's − and +), OrbisUI draws one from UI SDK's `--ui-icon-*` variables. Put your own `<svg>` (or text) inside the part to replace it, or override a variable to swap an icon everywhere:
+
+```css
+:root {
+  --ui-icon-check: url("data:image/svg+xml,…");
+}
+```
+
+Variables: `--ui-icon-chevron`, `--ui-icon-check`, `--ui-icon-minus`, `--ui-icon-plus`, `--ui-icon-x`, `--ui-icon-loader`, `--ui-icon-eye`, `--ui-icon-eye-off`, `--ui-icon-calendar`, `--ui-icon-pipette`, `--ui-icon-star`.

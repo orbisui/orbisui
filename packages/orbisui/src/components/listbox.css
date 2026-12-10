@@ -1,0 +1,10 @@
+/* UI SDK's listbox shows its options in place; shadcn/ui has none, so it takes a select's list. */
+[data-slot="listbox"] {
+  display: flex;
+  flex-direction: column;
+  max-height: 20rem;
+
+  &[data-orientation="horizontal"] {
+    flex-direction: row;
+  }
+}

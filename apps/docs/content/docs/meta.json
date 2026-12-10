@@ -1,0 +1,19 @@
+{
+  "title": "OrbisUI",
+  "pages": [
+    "---Get started---",
+    "index",
+    "installation",
+    "frameworks",
+    "---Foundations---",
+    "plugin",
+    "tokens",
+    "theming",
+    "styles",
+    "utilities",
+    "---Components---",
+    "...components",
+    "---Elements---",
+    "...elements"
+  ]
+}

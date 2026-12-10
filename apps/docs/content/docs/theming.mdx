@@ -1,0 +1,61 @@
+---
+title: Theming
+description: Colors come from themes built on shadcn/ui's tokens. Pick built-in ones, or set the variables yourself.
+---
+
+`@plugin "orbisui"` on its own gives you shadcn/ui's default colors: the `neutral` base color, light on `:root` and dark on `.dark`, token for token. Pick another base color and a theme the way shadcn/ui's create page does, or set shadcn/ui's variables yourself. Shape and density are a separate choice: see [Styles](/docs/styles).
+
+## Base color and theme
+
+```css
+@plugin "orbisui" {
+  baseColor: zinc;
+  theme: blue;
+}
+```
+
+| Option | Values |
+| --- | --- |
+| `baseColor` | `neutral` (default) `zinc` `stone` `mauve` `olive` `mist` `taupe` |
+| `theme` | `amber` `blue` `cyan` `emerald` `fuchsia` `green` `indigo` `lime` `orange` `pink` `purple` `red` `rose` `sky` `teal` `violet` `yellow` |
+
+A base color sets every token, light and dark. A theme then swaps the primary, secondary, chart and sidebar-primary colors and keeps the rest, as shadcn/ui's themes do.
+
+<Preview name="ThemeGalleryDemo" />
+
+The gallery shows every combination at once; that's a docs-only preview. An app emits the one base color and theme it picks.
+
+## Dark mode
+
+Dark mode is the `.dark` class, as in shadcn/ui: the light values go on `:root`, the dark ones on `.dark`, and Tailwind's `dark:` variant follows the same class. Put `class="dark"` on `<html>`, which is what next-themes and shadcn/ui's theme toggle do, or on any element to darken just that part of the page.
+
+```html
+<html class="dark">
+  …
+</html>
+```
+
+To follow the operating system, let next-themes (or your own script) set the class from `prefers-color-scheme`.
+
+## Your own colors
+
+Set shadcn/ui's variables after the plugin, exactly as in a shadcn/ui project. The names are the same, so a theme from shadcn/ui's or [tweakcn](https://tweakcn.com)'s editor pastes in unchanged. Any variable you leave out keeps the built-in value.
+
+```css title="app.css"
+@layer ui-sdk;
+@import "tailwindcss";
+@plugin "orbisui";
+
+:root {
+  --primary: oklch(0.488 0.243 264.376);
+  --primary-foreground: oklch(0.97 0.014 254.604);
+  --radius: 0.5rem;
+}
+
+.dark {
+  --primary: oklch(0.7 0.16 264);
+  --primary-foreground: oklch(0.145 0 0);
+}
+```
+
+[Tokens](/docs/tokens) lists every variable.

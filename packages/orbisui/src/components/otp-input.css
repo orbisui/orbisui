@@ -1,0 +1,26 @@
+/* UI SDK draws a fake caret in the active slot; shadcn/ui's caret: a blinking 1px line. */
+@keyframes orbisui-caret-blink {
+  0%,
+  70%,
+  100% {
+    opacity: 1;
+  }
+
+  20%,
+  50% {
+    opacity: 0;
+  }
+}
+
+[data-slot="otp-input-slot"] {
+  font-variant-numeric: tabular-nums;
+
+  &[data-fake-caret]::after {
+    position: absolute;
+    width: 1px;
+    height: 1rem;
+    background-color: var(--foreground);
+    content: "";
+    animation: orbisui-caret-blink 1.25s ease-out infinite;
+  }
+}

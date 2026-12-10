@@ -1,0 +1,153 @@
+/*
+ * Waterfall: rows of spans on a shared time axis. --waterfall-name and --waterfall-column size
+ * the leading columns, --waterfall-c colors the bars.
+ */
+[data-slot="waterfall"] {
+  --waterfall-name: 11rem;
+  --waterfall-column: 5rem;
+
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-sm, 0.875rem);
+}
+
+[data-slot="waterfall-header-row"],
+[data-slot="waterfall-row"] {
+  display: flex;
+  align-items: stretch;
+  min-height: calc(var(--spacing, 0.25rem) * 8);
+
+  & > * {
+    display: flex;
+    flex: 0 0 var(--waterfall-column, 5rem);
+    align-items: center;
+    min-width: 0;
+    padding-inline: 0.75rem;
+    white-space: nowrap;
+  }
+
+  & > :first-child {
+    flex-basis: var(--waterfall-name, 11rem);
+    gap: 0.25rem;
+  }
+
+  & > :last-child {
+    position: relative;
+    flex: 1;
+    margin-inline: 0.75rem;
+    padding-inline: 0;
+  }
+}
+
+[data-slot="waterfall-header-row"] {
+  border-block-end: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+[data-slot="waterfall-row"] {
+  cursor: pointer;
+
+  &:hover {
+    background-color: color-mix(in oklab, var(--accent) 50%, transparent);
+  }
+
+  &[data-selected] {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+
+  @media (forced-colors: active) {
+    &[data-selected] {
+      outline: 1px solid Highlight;
+    }
+  }
+}
+
+[data-slot="waterfall-row-header"] {
+  padding-inline-start: calc(0.75rem + (var(--waterfall-level, 1) - 1) * 1rem);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+[data-slot="waterfall-indicator"] {
+  --slot-icon-size: 0.875rem;
+
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 0.875rem;
+  rotate: -90deg;
+  color: var(--muted-foreground);
+
+  &:dir(rtl) {
+    rotate: 90deg;
+  }
+
+  &[data-expanded] {
+    rotate: 0deg;
+  }
+
+  &:not([data-branch]) {
+    visibility: hidden;
+  }
+}
+
+[data-slot="waterfall-cell"] {
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-slot="waterfall-bar"]::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--waterfall-start, 0%);
+  width: max(2px, var(--waterfall-size, 0%));
+  height: 0.5rem;
+  margin-block: auto;
+  border-radius: 9999px;
+  background-color: var(--waterfall-c, var(--primary));
+
+  @media (forced-colors: active) {
+    background-color: Highlight;
+  }
+}
+
+[data-slot="waterfall-axis"] {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+}
+
+[data-slot="waterfall-tick"] {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: var(--waterfall-tick);
+  translate: 0 -50%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+}
+
+/* A moment drawn through every row. The root clips the line. */
+[data-slot="waterfall-mark"] {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: var(--waterfall-mark);
+  height: 100vh;
+  padding-inline-start: 0.25rem;
+  border-inline-start: 1px dashed var(--muted-foreground);
+  font-size: 0.625rem;
+  pointer-events: none;
+
+  &[data-outside] {
+    display: none;
+  }
+}

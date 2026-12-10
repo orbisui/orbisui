@@ -1,0 +1,32 @@
+---
+title: Frameworks
+description: One plugin for every framework UI SDK supports.
+---
+
+UI SDK's behavior lives in `@ui-sdk/core`, and core is where the `data-slot` attributes come from. Each framework package renders those same attributes, so OrbisUI needs no per-framework code.
+
+| Framework | Package | Notes |
+| --- | --- | --- |
+| React | `@ui-sdk/react` | Pass variant classes with `className`. |
+| Vue | `@ui-sdk/vue` | `class` falls through to the part. |
+| Svelte | `@ui-sdk/svelte` | Pass `class`. |
+| Solid | `@ui-sdk/solid` | Pass `class`. Solid 2. |
+| Angular | `@ui-sdk/angular` | Parts are directives on your own elements, so put `class` on that element. See the note below. |
+| Web Components | `@ui-sdk/web` | Wrappers like `<ui-button>` display as `contents`. Put classes on the inner native element. |
+
+## How this is tested
+
+The OrbisUI repository has the same kitchen-sink page in all six frameworks. It covers a sample of the components (button, input, field, dialog, checkbox, radio, switch, select, tabs and progress) and two elements (card and badge), not all of them yet. On every change, Playwright checks four things:
+
+1. Every framework renders the same `data-slot` and state attributes.
+2. Computed styles match the expected tokens.
+3. Each framework's screenshots match React's, pixel for pixel.
+4. axe finds no accessibility violations.
+
+## Angular
+
+`@ui-sdk/angular` ships partially compiled directives outside Angular's usual package layout. The Angular CLI links them. If you build with Vite through `@analogjs/vite-plugin-angular`, add a linker step for `@ui-sdk/angular`. The [example app's Vite config](https://github.com/orbisui/orbisui/blob/main/examples/angular/vite.config.ts) shows how.
+
+## Web Components
+
+Custom elements upgrade after the first paint, so for a moment the native elements inside them have no `data-slot` and no OrbisUI styles. Load UI SDK's element definitions early, in a module script in `<head>`, to keep that moment short.

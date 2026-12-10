@@ -1,0 +1,30 @@
+---
+title: Drawer
+description: A sheet that slides in from an edge and follows your drag.
+---
+
+<Preview name="DrawerDemo" />
+
+## Usage
+
+<Usage component="drawer" />
+
+UI SDK animates the drawer as you drag it, so OrbisUI only draws shadcn/ui's Drawer surfaces: a rounded sheet with a handle from the bottom by default, or a full-height panel from the side.
+
+## Sides
+
+Set `side` on the drawer. Side drawers are three quarters of the screen wide, up to `max-w-sm`, as in shadcn/ui.
+
+<Preview name="DrawerSideDemo" />
+
+## Reference
+
+| Slot | States |
+| --- | --- |
+| `drawer-trigger` |  |
+| `drawer-backdrop` | `data-hidden` |
+| `drawer-viewport` | `data-side` |
+| `drawer-content` | `data-side` |
+| `drawer-title` |  |
+| `drawer-description` |  |
+| `drawer-close` |  |

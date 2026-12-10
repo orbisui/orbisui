@@ -1,0 +1,13 @@
+{
+  "name": "orbisui-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:visual": "pnpm run baseline && playwright test",
+    "baseline": "FRAMEWORKS=react playwright test -g \"looks the same|the same way\" --update-snapshots=all"
+  },
+  "devDependencies": {
+    "@playwright/test": "catalog:",
+    "@axe-core/playwright": "^4.11.0"
+  }
+}

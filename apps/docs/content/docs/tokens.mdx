@@ -1,0 +1,57 @@
+---
+title: Tokens
+description: Every CSS variable OrbisUI's components read.
+---
+
+OrbisUI's components read shadcn/ui's CSS variables. Change a variable and everything that uses it follows: no rebuild, no class changes, no JavaScript. There are two kinds:
+
+| Kind | What it holds | Example |
+| --- | --- | --- |
+| **Color** | shadcn/ui's color tokens, set by the base color and theme | `--primary` |
+| **Shape** | Radius, plus Tailwind's own theme | `--radius`, `--spacing` |
+
+Sizes, padding and shadows are not variables: they're the classes of the [style](/docs/styles) you pick, as in shadcn/ui.
+
+## Color tokens
+
+The names and meanings are [shadcn/ui's](https://ui.shadcn.com/docs/theming), so a theme from shadcn's or [tweakcn](https://tweakcn.com)'s editor pastes in unchanged. The default colors are shadcn/ui's `neutral` base color, token for token.
+
+| Token | Used for |
+| --- | --- |
+| `--background` / `--foreground` | The page |
+| `--card` / `--card-foreground` | Cards, dialogs, drawers |
+| `--popover` / `--popover-foreground` | Menus, select lists, popovers, tooltips |
+| `--primary` / `--primary-foreground` | Default buttons, checked controls, the selected tab |
+| `--secondary` / `--secondary-foreground` | `btn-secondary`, quieter fills |
+| `--muted` / `--muted-foreground` | Tracks, placeholders, hints, descriptions |
+| `--accent` / `--accent-foreground` | Hover and highlighted rows |
+| `--destructive` | Dangerous actions, invalid fields |
+| `--border` | Dividers and surface borders |
+| `--input` | Field and control borders |
+| `--ring` | Focus rings |
+| `--chart-1` … `--chart-5` | Charts |
+| `--sidebar-*` | App sidebars |
+
+That is the whole set: OrbisUI adds no color tokens of its own. As in shadcn/ui, `border-border`, the focus outline color and the page's background and text colors are applied globally.
+
+## Shape tokens
+
+`--radius` (default `0.625rem`) is the one shape token. [shadcn/ui's scale](/docs/utilities#radii) derives from it.
+
+Everything else comes from Tailwind's theme, as in shadcn/ui's components, so your `@theme` values apply:
+
+| Tailwind variable | Controls |
+| --- | --- |
+| `--spacing` | Heights of buttons, inputs, rows, checkboxes (`h-9` is `--spacing × 9`) |
+| `--text-sm` | Text inside controls |
+| `--shadow-xs` … `--shadow-lg` | Shadows on controls, cards, popups and dialogs |
+| `--font-sans` | The font, which controls inherit from the page |
+| `--default-transition-duration`, `--default-transition-timing-function` | Hover and focus transitions |
+
+### Icons
+
+Where UI SDK expects an icon you didn't provide, OrbisUI draws one from UI SDK's variables: `--ui-icon-chevron`, `--ui-icon-check`, `--ui-icon-minus`, `--ui-icon-plus`, `--ui-icon-x`, `--ui-icon-loader`, `--ui-icon-eye`, `--ui-icon-eye-off`, `--ui-icon-calendar`, `--ui-icon-pipette`, `--ui-icon-star`. Each is an SVG `url()`, painted as a mask in the text color.
+
+## UI SDK's tokens
+
+UI SDK's own `--ui-*` tokens point at shadcn/ui's, so anything UI SDK draws itself matches: `--ui-background` is `--background`, `--ui-radius` is `--radius-md`, `--ui-font-sans` is Tailwind's `--font-sans`, and so on. You don't set these; change shadcn/ui's tokens instead.

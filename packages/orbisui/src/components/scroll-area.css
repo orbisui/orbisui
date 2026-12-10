@@ -1,0 +1,33 @@
+/* UI SDK's scrollbars show while the area is hovered or scrolled, or always if it says so. */
+[data-slot="scroll-area"] {
+  overflow: hidden;
+}
+
+[data-slot="scroll-area-scrollbar"] {
+  opacity: 0;
+  transition: opacity 150ms ease;
+
+  &:is([data-visible], [data-hovering], [data-scrolling]),
+  [data-hovering] > &,
+  [data-scrolling] > & {
+    opacity: 1;
+  }
+}
+
+[data-slot="scroll-area-thumb"] {
+  [data-orientation="vertical"] > & {
+    width: 100%;
+  }
+
+  [data-orientation="horizontal"] > & {
+    height: 100%;
+  }
+}
+
+[data-slot="scroll-area-scroll-to-end"] {
+  position: absolute;
+  inset-block-end: 0.5rem;
+  inset-inline: 0;
+  width: fit-content;
+  margin-inline: auto;
+}

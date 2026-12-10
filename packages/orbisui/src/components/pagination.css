@@ -1,0 +1,7 @@
+[data-slot="pagination-ellipsis"]:empty::before {
+  content: "…";
+}
+
+[data-slot="pagination-link"] {
+  font-variant-numeric: tabular-nums;
+}

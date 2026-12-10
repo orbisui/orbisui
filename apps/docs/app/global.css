@@ -1,0 +1,329 @@
+/* UI SDK's runtime layer must come first, then Tailwind, then OrbisUI. */
+@layer ui-sdk;
+@import "tailwindcss";
+@import "fumadocs-ui/css/shadcn.css";
+@import "fumadocs-ui/css/preset.css";
+
+@plugin "orbisui";
+
+/* Docs only: every base color and theme under [data-theme], for previews. The styles under
+   [data-style] load only with the Styles demo (components/demos/styles.css). */
+@plugin "../lib/themes-plugin.mjs";
+
+/* dark: also follows a dark [data-theme] preview, not just the site's .dark switch. */
+@custom-variant dark (&:is(.dark *, [data-theme$="dark"] *, [data-theme$="dark"]));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-brand-graphite: var(--brand-graphite);
+  --color-brand-lime: var(--brand-lime);
+  --color-brand-lime-ink: var(--brand-lime-ink);
+  --color-brand-structure: var(--brand-structure);
+}
+
+/*
+ * The site is drawn square, but OrbisUI's components keep their theme's radius. Both use the
+ * same shadcn/ui scale, so the site can't zero the scale itself: it squares whatever carries
+ * a `rounded-*` class (its own chrome and Fumadocs') and is not a UI SDK part. Unlayered, to
+ * beat the utilities. rounded-full stays round, for dots, pills and avatars.
+ */
+:where([class*="rounded"]:not([data-slot], [class*="rounded-full"])),
+:where([class*="*:rounded"] > :not([data-slot], [class*="rounded-full"])) {
+  border-radius: 0;
+}
+
+/* Fumadocs' search button and theme switch are pills; square them with what's inside. */
+[data-search-full],
+[data-theme-toggle],
+[data-theme-toggle] > * {
+  border-radius: 0;
+}
+
+/*
+ * OrbisUI brand tokens (design system: Graphite & Lime). Graphite is the surface, lime is the
+ * seam and the only saturated colour, structure grey draws UI SDK's dashes.
+ * Lime is a fill, never text on light: use --brand-lime-ink for lime text.
+ * These belong to the OrbisUI website only. The library's themes carry no brand color.
+ */
+:root,
+[data-theme="light"] {
+  --brand-graphite: #18181b;
+  --brand-lime: #bef264;
+  --brand-lime-ink: #4d7c0f;
+  --brand-structure: #a1a1aa;
+  --selection: #d9f99d;
+}
+
+.dark,
+[data-theme="dark"] {
+  --brand-graphite: #fafafa;
+  --brand-lime: #a3e635;
+  --brand-lime-ink: #bef264;
+  --brand-structure: #71717a;
+  --selection: #3f6212;
+}
+
+::selection {
+  background: var(--selection);
+}
+
+@source "../components";
+@source "../content";
+
+/*
+ * Surfaces. No dot grids: structure is drawn with hairlines, the way a drawing is framed.
+ * - frame: a centered column with hairline rails, inside a full-width row with a top rule.
+ *   Crosshair ticks mark where the row's rule meets the rails.
+ * - hatch: fine diagonal lines for empty or "not yet" areas.
+ * - ruler: a strip of vertical ticks, like a measuring edge.
+ */
+@utility frame {
+  position: relative;
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  border-inline: 1px solid var(--border);
+}
+
+@utility ticks {
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    z-index: 1;
+    width: 9px;
+    height: 9px;
+    background:
+      linear-gradient(var(--tick), var(--tick)) center / 1px 100% no-repeat,
+      linear-gradient(var(--tick), var(--tick)) center / 100% 1px no-repeat;
+    pointer-events: none;
+  }
+
+  &::before {
+    left: -5px;
+  }
+
+  &::after {
+    right: -5px;
+  }
+}
+
+@utility hatch {
+  background-image: repeating-linear-gradient(-45deg, var(--border) 0 1px, transparent 1px 7px);
+}
+
+@utility ruler {
+  background-image: repeating-linear-gradient(90deg, var(--border) 0 1px, transparent 1px 8px);
+}
+
+:root {
+  --tick: color-mix(in oklab, var(--foreground) 45%, transparent);
+}
+
+/*
+ * Docs pages, drawn like the landing page. Unlayered, so these beat Fumadocs' utilities.
+ * - #nd-page is the content column: hairline rails from md up.
+ * - The page header and every h2 are cut off by a full-bleed rule, with crosshair ticks
+ *   where the rule meets the rails. --page-px mirrors #nd-page's own padding.
+ * - Previews, code and tables sit in a nested frame: the card, a muted mat, a hairline.
+ */
+#nd-page {
+  --page-px: 1rem;
+  padding-top: 0;
+}
+
+#nd-sidebar {
+  background: var(--color-fd-background);
+}
+
+@media (min-width: 768px) {
+  #nd-page {
+    --page-px: 1.5rem;
+    border-inline: 1px solid var(--color-fd-border);
+  }
+}
+
+@media (min-width: 1280px) {
+  #nd-page {
+    --page-px: 2rem;
+  }
+}
+
+.doc-head,
+#nd-page > .prose > h2,
+#nd-page > .prose + div {
+  position: relative;
+  margin-inline: calc(var(--page-px) * -1);
+  padding-inline: var(--page-px);
+}
+
+.doc-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-fd-border);
+}
+
+.doc-ruler {
+  height: 0.625rem;
+  margin-inline: calc(var(--page-px) * -1);
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--color-fd-border);
+}
+
+#nd-page > .prose > h2 {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--color-fd-border);
+}
+
+#nd-page > .prose + div {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-fd-border);
+}
+
+/*
+ * Code reads like UI SDK's docs: Geist Mono at 13px with a 1.7 line height. Set on the
+ * elements themselves, so code in portals (search, popovers) gets it too.
+ */
+html {
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+pre,
+code,
+kbd,
+samp {
+  font-family: var(--font-geist-mono), ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+  font-variant-ligatures: none;
+}
+
+figure.shiki pre {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* The code tab of a preview: the code block sits flush inside the frame. */
+.preview-code > figure {
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* Inline code is square too (Fumadocs' prose gives it a fixed radius). */
+.prose :not(pre) > code {
+  border-radius: 0;
+}
+
+/* Crosshairs where a rule meets the rails (the same mark as the `ticks` utility). */
+@media (min-width: 768px) {
+  .doc-head::before,
+  .doc-head::after,
+  #nd-page > .prose > h2::before,
+  #nd-page > .prose > h2::after {
+    content: "";
+    position: absolute;
+    left: -5px;
+    width: 9px;
+    height: 9px;
+    background:
+      linear-gradient(var(--tick), var(--tick)) center / 1px 100% no-repeat,
+      linear-gradient(var(--tick), var(--tick)) center / 100% 1px no-repeat;
+    pointer-events: none;
+  }
+
+  .doc-head::after,
+  #nd-page > .prose > h2::after {
+    left: auto;
+    right: -5px;
+  }
+
+  .doc-head::before,
+  .doc-head::after {
+    bottom: -5px;
+  }
+
+  #nd-page > .prose > h2::before,
+  #nd-page > .prose > h2::after {
+    top: -5px;
+  }
+}
+
+.nest,
+#nd-page > .prose > figure.shiki,
+#nd-page > .prose > div:has(> [role="tablist"]),
+#nd-page > .prose > div:has(> table) {
+  margin-block: 1.75rem;
+  box-shadow: 0 0 0 5px var(--color-fd-muted);
+  outline: 1px solid var(--color-fd-border);
+  outline-offset: 5px;
+}
+
+#nd-page > .prose > div:has(> table) {
+  border: 1px solid var(--color-fd-border);
+}
+
+#nd-page > .prose > div:has(> table) > table {
+  margin: 0;
+  border: 0;
+}
+
+/* Draws the eye to the "Structure" switch until it's used. */
+@keyframes pulse-ring {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--brand-lime) 80%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--brand-lime) 0%, transparent);
+  }
+}
+
+@utility animate-pulse-ring {
+  animation: pulse-ring 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-ring {
+    animation: none;
+  }
+}
+
+/* Small press feedback for the site's own buttons and links styled as buttons. */
+.press {
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.press:active {
+  transform: scale(0.97);
+}
+
+/* "structure" in the headline: hollow type, the left half of the mark. */
+.text-hollow {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .press {
+    transition: none;
+  }
+}
+
+/* Brand colors for a mark drawn on an inverted (foreground-colored) surface. */
+.brand-inverse {
+  --brand-graphite: #fafafa;
+  --brand-lime: #a3e635;
+  --brand-structure: #71717a;
+}
+
+.dark .brand-inverse {
+  --brand-graphite: #18181b;
+  --brand-lime: #bef264;
+  --brand-structure: #a1a1aa;
+}

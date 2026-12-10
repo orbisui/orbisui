@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # Matches minimumReleaseAge in pnpm-workspace.yaml.
+    cooldown:
+      default-days: 2
+    # ui-sdk betas are tracked by the nightly canary and upgraded on purpose.
+    ignore:
+      - dependency-name: "@ui-sdk/*"
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

@@ -1,0 +1,80 @@
+/* File input: a dashed drop zone that shows what a drop would do, and the chosen files. */
+[data-slot="file-input"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 24rem;
+  font-size: var(--text-sm, 0.875rem);
+}
+
+[data-slot="file-input-dropzone"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 2rem 1.5rem;
+  border: 1px dashed var(--input);
+  border-radius: var(--radius-lg);
+  /* stylelint-disable-next-line property-disallowed-list -- centered either way round */
+  text-align: center;
+  transition:
+    border-color var(--default-transition-duration, 150ms)
+    var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1)),
+    background-color var(--default-transition-duration, 150ms)
+    var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1));
+
+  & [data-slot="hint"] {
+    color: var(--muted-foreground);
+  }
+
+  & [data-slot="file-input-trigger"] {
+    margin-block-start: 0.75rem;
+  }
+
+  &:is([data-dragging], [data-drag-accept]) {
+    border-color: var(--ring);
+    background-color: var(--accent);
+  }
+
+  &[data-drag-reject] {
+    border-color: var(--destructive);
+    background-color: color-mix(in oklab, var(--destructive) 8%, transparent);
+  }
+
+  &[data-disabled] {
+    opacity: 0.5;
+  }
+}
+
+[data-slot="file-input-list"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &:not(:has([data-slot="file-input-item"])) {
+    display: none;
+  }
+}
+
+[data-slot="file-input-item"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: calc(var(--spacing, 0.25rem) * 10);
+  padding-inline: 0.75rem 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+
+  &[data-disabled] {
+    opacity: 0.5;
+  }
+}
+
+[data-slot="file-input-item-remove"] {
+  margin-inline-start: auto;
+}

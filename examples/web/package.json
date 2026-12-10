@@ -1,0 +1,20 @@
+{
+  "name": "example-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5106 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5106 --strictPort"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "catalog:",
+    "@ui-sdk/web": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:",
+    "orbisui": "workspace:*",
+    "tailwindcss": "catalog:",
+    "vite": "catalog:"
+  }
+}

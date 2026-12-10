@@ -1,0 +1,41 @@
+---
+title: Introduction
+description: The Tailwind CSS v4 plugin for UI SDK components.
+---
+
+[UI SDK](https://ui-sdk.dev) gives you components with behavior, accessibility and keyboard support, and no styles. OrbisUI is the styles, as a Tailwind CSS v4 plugin: add `@plugin "orbisui"` and those components look finished.
+
+<Preview name="ButtonVariantsDemo" />
+
+## How it works
+
+Every part UI SDK renders carries a `data-slot` attribute, and its state as attributes:
+
+```html
+<button data-slot="dialog-trigger" data-open>Share</button>
+<div data-slot="dialog-content" data-open data-presentation="dialog">…</div>
+```
+
+OrbisUI styles those attributes. That's why it needs no wrapper components and no classes, and why one plugin works in React, Vue, Svelte, Solid, Angular and Web Components: UI SDK renders the same attributes in all of them.
+
+When you want something other than the default look, add a class:
+
+```tsx
+<Button className="btn-outline btn-sm">Cancel</Button>
+```
+
+## What you get
+
+- **Automatic styling.** No wrappers, no copy-paste, no runtime JavaScript.
+- **Variant classes are Tailwind classes.** shadcn/ui's variant names: `btn-outline`, `btn-destructive`, `btn-lg`, `badge-secondary`. Tailwind ships only the ones you use, and prefixes work: `md:btn-lg`, `dark:btn-secondary`.
+- **Theme utilities.** `bg-primary`, `text-muted-foreground`, `rounded-xl` and the rest come from the active theme.
+- **Configured in CSS.** Pick a style, base color and theme, trim components and prefix classes in the [plugin options](/docs/plugin).
+- **shadcn/ui tokens.** `--primary`, `--muted`, `--ring` and the rest, so shadcn and tweakcn themes paste in unchanged.
+- **Themes.** shadcn/ui's themes or your own, switchable on any element.
+- **Styles.** All eight of shadcn/ui's styles (`vega`, `nova`, `luma`, `lyra`, `maia`, `mira`, `rhea`, `sera`) for shape and density, with any theme. See [Styles](/docs/styles).
+- **Accessible.** Focus rings, reduced motion, forced colors and RTL. A sample page is checked with axe in every framework.
+- **Small.** Everything, with every class used, is about 19 kB compressed; `include: button` alone is about 4 kB.
+
+<Callout title="Early days">
+  OrbisUI v0.1 styles every UI SDK component that renders parts, 54 in all, and ships 7 class-based [elements](/docs/elements); see the [component overview](/docs/components). UI SDK itself is in beta.
+</Callout>
